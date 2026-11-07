@@ -1,0 +1,41 @@
+{
+  "source_file": "IdealpointestimatesFP_2026FP.csv",
+  "years": [
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "n_country_years": 4607,
+  "n_dyads": 439517,
+  "include_2025": true,
+  "dyad_validation_sample": {
+    "n_checked": 498,
+    "max_abs_diff": 0.85001152,
+    "mean_abs_diff": 0.036064432569477896
+  },
+  "outputs": {
+    "country_year": "unga_country_year.parquet",
+    "vote_dyad_year": "vote_dyad_year.parquet"
+  }
+}

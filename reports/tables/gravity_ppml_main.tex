@@ -1,0 +1,28 @@
+% Requires: \usepackage{booktabs} \usepackage{makecell}
+\begin{table}[htbp]
+\centering
+\caption{PPML gravity estimates: trade flows and lagged UNGA political alignment}
+\label{tab:gravity_ppml_main}
+\begin{tabular}{lcccccc}
+\toprule
+ & (1) & (2) & (3) & (4) & (5) & (6) \\
+\midrule
+Ln(GDP) exporter & \makecell[l]{0.834*** \\ (<0.001)} & \makecell[l]{0.835*** \\ (<0.001)} & --- & --- & --- & --- \\
+Ln(GDP) importer & \makecell[l]{0.834*** \\ (<0.001)} & \makecell[l]{0.835*** \\ (<0.001)} & --- & --- & --- & --- \\
+VoteAlign$_{ij,t-1}$ & --- & --- & --- & --- & --- & --- \\
+VoteAlign$_{ij,t-2}$ & --- & --- & --- & --- & --- & --- \\
+Agreement$_{ij,t-1}$ & --- & \makecell[l]{0.055 \\ (0.560)} & \makecell[l]{0.226*** \\ (<0.001)} & \makecell[l]{0.054 \\ (0.221)} & \makecell[l]{0.226*** \\ (<0.001)} & --- \\
+Agreement$_{ij,t-2}$ & --- & --- & --- & --- & --- & \makecell[l]{0.215*** \\ (<0.001)} \\
+Ln(dist) & \makecell[l]{-0.685*** \\ (<0.001)} & \makecell[l]{-0.681*** \\ (<0.001)} & \makecell[l]{-0.749*** \\ (<0.001)} & \makecell[l]{-0.763*** \\ (<0.001)} & \makecell[l]{-0.749*** \\ (<0.001)} & \makecell[l]{-0.749*** \\ (<0.001)} \\
+Border & \makecell[l]{0.418*** \\ (<0.001)} & \makecell[l]{0.418*** \\ (<0.001)} & \makecell[l]{0.353*** \\ (<0.001)} & \makecell[l]{0.367*** \\ (<0.001)} & \makecell[l]{0.353*** \\ (<0.001)} & \makecell[l]{0.354*** \\ (<0.001)} \\
+Common language & \makecell[l]{0.080*** \\ (0.003)} & \makecell[l]{0.082*** \\ (0.003)} & \makecell[l]{0.087*** \\ (<0.001)} & \makecell[l]{0.104*** \\ (<0.001)} & \makecell[l]{0.087*** \\ (<0.001)} & \makecell[l]{0.087*** \\ (<0.001)} \\
+Exporter fixed effect & no & no & yes & yes & yes & yes \\
+Importer fixed effect & no & no & yes & yes & yes & yes \\
+$n$ & 254193 & 251940 & 346424 & 548191 & 346433 & 342618 \\
+Deviance & 1.221e+14 & 1.221e+14 & 1.054e+14 & 1.513e+14 & 1.054e+14 & 1.053e+14 \\
+\midrule
+\multicolumn{7}{p{\linewidth}}{\footnotesize \textbf{Note:} PPML on export levels (not $\ln F$). Cols.\ (1)--(2): textbook dyad terms $\ln GDP_i$, $\ln GDP_j$, $\ln dist$, border, language; cols.\ (3)--(6): same dyad controls plus lagged VoteAlign with exporter- and importer$\times$year FEs (GDP omitted). Primary sample 2012--2024 except col.\ (4) 2002--2024. Parentheses are two-sided $p$-values ($<0.001$ when reported). $^{*}p<0.10$, $^{**}p<0.05$, $^{***}p<0.01$.}} \\\\
+\multicolumn{7}{p{\linewidth}}{\footnotesize \textbf{Variables:} \textbf{Dependent variable}: Bilateral exports $F_{ij,t}$ (USD, CEPII BACI dyad totals). \textbf{Ln(GDP) exporter / importer}: $\ln GDP_{i,t}$, $\ln GDP_{j,t}$ from CEPII Gravity (\texttt{gdp\_o}, \texttt{gdp\_d}); shown in cols.\ (1)--(2) only. \textbf{Ln(dist)}: $\ln$(harmonic distance, \texttt{distw\_harmonic}). \textbf{Border}: Dummy $=1$ if countries share a land border (\texttt{contig}). \textbf{Common language}: Dummy $=1$ if common official language (\texttt{comlang\_off}). \textbf{VoteAlign}: $1-\mathrm{PolDist}_{ij,t}/\max_t(\mathrm{PolDist}_t)$ from UNGA ideal-point distance; lagged as in row label. \textbf{Exporter / importer FE}: Country$\times$year fixed effects (cols.\ (3)--(6)); absorb $\ln GDP$ and multilateral resistance.} \\
+\bottomrule
+\end{tabular}
+\end{table}

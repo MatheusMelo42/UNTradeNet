@@ -1,0 +1,7 @@
+spec_id,label,include_vote,include_gdp,lag,fe_exporter_year,fe_importer_year,panel,sample_id,formula,n_obs,deviance
+(1),Baseline gravity,False,True,1,False,False,primary,ppml_ready,exports_usd ~ log_gdp_exporter + log_gdp_importer + log_distw_harmonic + contig + comlang_off | 1,254193,122140733753382.48
+(2),+ Political alignment,True,True,1,False,False,primary,ppml_ready,exports_usd ~ log_gdp_exporter + log_gdp_importer + agree_fp_lag1 + log_distw_harmonic + contig + comlang_off | 1,251940,122100668521604.78
+(3),Full PPML (main),True,False,1,True,True,primary,ppml_ready,exports_usd ~ agree_fp_lag1 + log_distw_harmonic + contig + comlang_off | iso3_exporter^year + iso3_importer^year,346424,105367684848573.5
+(4),Long panel,True,False,1,True,True,full,ppml_ready,exports_usd ~ agree_fp_lag1 + log_distw_harmonic + contig + comlang_off | iso3_exporter^year + iso3_importer^year,548191,151307174857972.28
+(5),Core UNGA,True,False,1,True,True,primary,core_unga,exports_usd ~ agree_fp_lag1 + log_distw_harmonic + contig + comlang_off | iso3_exporter^year + iso3_importer^year,346433,105367778249760.73
+(6),Lag t-2,True,False,2,True,True,primary,ppml_ready,exports_usd ~ agree_fp_lag2 + log_distw_harmonic + contig + comlang_off | iso3_exporter^year + iso3_importer^year,342618,105336368996716.14

@@ -1,0 +1,3 @@
+scenario_id,political_col,note,ppml_term,ppml_coef,ppml_p_value,ppml_n_obs,mrqap_mean_partial_r,mrqap_median_partial_r
+legacy_vote_align,vote_align,Ideal-point VoteAlign (previous default),vote_align_lag1,0.14036437115608588,0.0007820419049049399,341714,-0.08579537924607676,-0.09034948412668518
+current_agree_fp,agree_fp,Voeten FP agree (production config),agree_fp_lag1,0.22623624203847842,2.9689757394812943e-05,346424,-0.1108265250372648,-0.11932692500670525

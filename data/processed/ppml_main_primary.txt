@@ -1,0 +1,13 @@
+                  term  Estimate  Std. Error    t value   p_value      2.5%     97.5% spec_id  label  include_vote  include_gdp  lag  fe_exporter_year  fe_importer_year    panel   sample_id   n_obs      deviance
+0        agree_fp_lag1  0.226236    0.054178   4.175833  0.000030  0.120050  0.332422    lag1  Lag 1          True        False    1              True              True  primary  ppml_ready  346424  1.053677e+14
+1   log_distw_harmonic -0.749031    0.008223 -91.093987  0.000000 -0.765147 -0.732915    lag1  Lag 1          True        False    1              True              True  primary  ppml_ready  346424  1.053677e+14
+2               contig  0.352879    0.021901  16.112219  0.000000  0.309953  0.395805    lag1  Lag 1          True        False    1              True              True  primary  ppml_ready  346424  1.053677e+14
+3          comlang_off  0.086992    0.019316   4.503612  0.000007  0.049133  0.124851    lag1  Lag 1          True        False    1              True              True  primary  ppml_ready  346424  1.053677e+14
+4        agree_fp_lag2  0.214672    0.054176   3.962488  0.000074  0.108489  0.320855    lag2  Lag 2          True        False    2              True              True  primary  ppml_ready  342618  1.053364e+14
+5   log_distw_harmonic -0.749137    0.008250 -90.809822  0.000000 -0.765305 -0.732968    lag2  Lag 2          True        False    2              True              True  primary  ppml_ready  342618  1.053364e+14
+6               contig  0.354451    0.021997  16.113798  0.000000  0.311338  0.397563    lag2  Lag 2          True        False    2              True              True  primary  ppml_ready  342618  1.053364e+14
+7          comlang_off  0.086853    0.019283   4.504124  0.000007  0.049059  0.124647    lag2  Lag 2          True        False    2              True              True  primary  ppml_ready  342618  1.053364e+14
+8        agree_fp_lag3  0.172693    0.054430   3.172784  0.001510  0.066013  0.279373    lag3  Lag 3          True        False    3              True              True  primary  ppml_ready  338038  1.052845e+14
+9   log_distw_harmonic -0.750286    0.008282 -90.586936  0.000000 -0.766520 -0.734053    lag3  Lag 3          True        False    3              True              True  primary  ppml_ready  338038  1.052845e+14
+10              contig  0.357066    0.022041  16.200238  0.000000  0.313867  0.400266    lag3  Lag 3          True        False    3              True              True  primary  ppml_ready  338038  1.052845e+14
+11         comlang_off  0.088710    0.019240   4.610807  0.000004  0.051001  0.126419    lag3  Lag 3          True        False    3              True              True  primary  ppml_ready  338038  1.052845e+14

@@ -1,0 +1,8 @@
+variable,definition
+Dependent variable,"Bilateral exports $F_{ij,t}$ (USD, CEPII BACI dyad totals)."
+Ln(GDP) exporter / importer,"$\ln GDP_{i,t}$, $\ln GDP_{j,t}$ from CEPII Gravity (\texttt{gdp\_o}, \texttt{gdp\_d}); shown in cols.\ (1)--(2) only."
+Ln(dist),"$\ln$(harmonic distance, \texttt{distw\_harmonic})."
+Border,Dummy $=1$ if countries share a land border (\texttt{contig}).
+Common language,Dummy $=1$ if common official language (\texttt{comlang\_off}).
+VoteAlign,"$1-\mathrm{PolDist}_{ij,t}/\max_t(\mathrm{PolDist}_t)$ from UNGA ideal-point distance; lagged as in row label."
+Exporter / importer FE,Country$\times$year fixed effects (cols.\ (3)--(6)); absorb $\ln GDP$ and multilateral resistance.

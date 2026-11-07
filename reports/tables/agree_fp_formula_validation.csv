@@ -1,0 +1,6 @@
+check,value,note
+spearman_agree_fp_vs_rollcall_signed,0.9231670430950134,Voeten agree vs (agree-disagree)/mutual on all UNGA roll calls in raw CSV
+spearman_agree_fp_vs_rollcall_unit,0.9231670430950134,Same if agree_fp is (VoteSimilarity+1)/2
+mean_abs_diff_agree_fp_minus_unit_from_formula,0.0617780690534648,Gap driven mainly by Voeten FP vote subset vs full roll-call ETL
+max_abs_diff,0.625,Worst dyad-year on primary panel
+n_dyads_compared,347499.0,2012–2024 overlap

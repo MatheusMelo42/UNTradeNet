@@ -1,0 +1,11 @@
+This dataset contains ideal point estimates based on voting behavior in the United Nations General Assembly. This is the first version where the ideal point estimates are based on years rather than UNGA sessions. The reasons for this are that researchers in practice virtually always use years as the basis of analysis and that UNGA sessions increasingly spill over into the following year and are held in special emergency sessions on issues such as the Gaza and Ukraine.
+
+There are two types of ideal point estimates:
+• idealpointfp: ideal point estimates based only on votes on the final passage of resolutions (including failed votes). These are now available from 1946-2024 in IdealPointsJuly2025.tab. These estimates are updated most frequently as the raw data can readily be found online.
+• Idealpointall: ideal point estimates based on all votes, including votes on paragraphs, motions, and amendments. These votes are based on more data and thus should be more precise. One word of caution is that in some years this means that there are very large numbers of votes on a specific issue, such as the war in Gaza.
+
+The correlation between these ideal points is .9846 but there could of course still be some important differences.
+
+The data also includes idealpointlegacy, which is based on sessions (all votes). The correlation with idealpointall is .9877.
+
+There is a separate file and codebook that includes estimates for 2025. There were some really radical changes between 2024-2025. Some clearly reflect real ideological changes: most notably Trump in the US and Milei in Argentina. But voting has also become more two-dimensional. So, for instance China and Russia in 2025 seem relatively closer to the US, partially because of the US votes on the Ukraine crisis and various human righst resolutions. But in one dimension, this also means that they have come closer to the EU. When you look in two dimensions, you see more clearly that the US is splitting from its allies but not China/Russia. However, dynamic two dimensional estimates are complex and I am not quite ready to post these. Over the summer I will produce a short paper on this and updated two-dimensional estimates. For now, proceed with cautio

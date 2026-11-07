@@ -1,0 +1,31 @@
+{
+  "source_file": "2026_10_15_votes_ga.csv",
+  "year_bounds": [
+    2002,
+    2025
+  ],
+  "n_raw_rows": 403513,
+  "n_records": 403513,
+  "n_rollcalls": 2096,
+  "n_sessions": 27,
+  "n_dyad_year": 433884,
+  "n_dyad_year_topic": 823441,
+  "n_topic_l1": 12,
+  "settings": {
+    "vote_yes": "Y",
+    "vote_no": "N",
+    "exclude": [
+      "A",
+      "X"
+    ],
+    "min_mutual_votes": 5,
+    "chunk_size": 500000
+  },
+  "outputs": {
+    "un_vote_records": "un_vote_records.parquet",
+    "un_vote_catalog": "un_vote_catalog.parquet",
+    "unga_session_catalog": "unga_session_catalog.parquet",
+    "vote_similarity_dyad_year": "vote_similarity_dyad_year.parquet",
+    "vote_similarity_dyad_year_topic_l1": "vote_similarity_dyad_year_topic_l1.parquet"
+  }
+}

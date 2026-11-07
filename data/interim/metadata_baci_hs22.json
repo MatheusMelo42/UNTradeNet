@@ -1,0 +1,22 @@
+{
+  "hs_revision": "HS22",
+  "source_dir": "C:\\Users\\matheus.melo\\Projetos\\UNTradeNet\\data\\raw\\Trade Main\\BACI_HS22_V202601",
+  "used_bootstrap": true,
+  "coverage_incomplete": true,
+  "years_requested": [
+    2022,
+    2023,
+    2024
+  ],
+  "years_present": [
+    2022,
+    2023,
+    2024
+  ],
+  "n_dyads": 86624,
+  "n_countries_exporter": 226,
+  "outputs": {
+    "dyad_year": "baci_hs22_dyad_year.parquet",
+    "country_year_stats": "baci_hs22_country_year_stats.parquet"
+  }
+}

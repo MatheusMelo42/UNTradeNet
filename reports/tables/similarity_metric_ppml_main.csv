@@ -1,0 +1,12 @@
+coef,p_value,n_obs,deviance,metric_id,column
+0.16346645658159045,0.00018100645274077287,311651,96275982171388.1,vote_align,vote_align
+0.26328426120716464,2.551625680524694e-06,311643,96207389229003.86,agree_fp,agree_fp
+0.26328426120716464,2.551625680524694e-06,311643,96207389229003.86,agree_yearly_align,agree_yearly_align
+0.1484275000735912,0.0009078102497881435,309911,96168166224033.73,rollcall_all,rollcall_align
+0.1410243461218227,0.000957152909711434,309911,96169175061946.39,rollcall_signed_align,rollcall_signed_align
+0.058872399314334425,0.005297543311927555,283145,87974835914271.34,rollcall_topic_human_rights_advancement,topic_human_rights_advancement
+0.20912304663994333,2.1284520945741292e-07,143388,49024894045824.2,rollcall_topic_territories_occupied_by_israel,topic_territories_occupied_by_israel
+-0.1591476744932205,0.017221166437135116,6683,1923344901302.0156,rollcall_topic_nuclear_disarmament,topic_nuclear_disarmament
+,,0,,rollcall_topic_unrwa,topic_unrwa
+,,0,,rollcall_topic_palestine_question,topic_palestine_question
+,,2093,1331098811207.8323,rollcall_topic_human_rights,topic_human_rights

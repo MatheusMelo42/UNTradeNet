@@ -1,0 +1,3 @@
+# Static Plotly exports (PNG/PDF) for thesis figures — optional add-on
+kaleido>=0.2.1
+playwright>=1.40.0

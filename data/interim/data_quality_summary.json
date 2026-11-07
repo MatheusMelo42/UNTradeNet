@@ -1,0 +1,43 @@
+{
+  "n_trade_dyads": 691915,
+  "baci_source": "baci_hs02_dyad_year.parquet",
+  "years": [
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "share_with_pol_dist": 0.8309792387793298,
+  "share_with_agree_fp": 0.8416019308730118,
+  "share_with_distw_harmonic": 0.9833491108011823,
+  "share_with_gdp_exporter": 0.7952985554584017,
+  "gravity_join_counts": {
+    "dyad_year": 680394,
+    "static_or_missing": 11521
+  },
+  "n_in_trade_not_unga": 37,
+  "n_in_unga_not_trade": 2,
+  "outputs": {
+    "master_dyad_year": "master_dyad_year.parquet",
+    "iso3_crosswalk_report": "reports/tables/iso3_crosswalk_report.csv"
+  }
+}

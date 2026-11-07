@@ -1,0 +1,2816 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-11-05">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="ModularityClass" type="float" />
+      <attribute id="1" title="TradeCommunity" type="int" />
+      <attribute id="2" title="Q_wtn" type="float" />
+      <attribute id="3" title="ideal_point_fp" type="float" />
+    </attributes>
+    <nodes>
+      <node id="AFG" label="AFG">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.7193307" />
+        </attvalues>
+      </node>
+      <node id="AGO" label="AGO">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.564754" />
+        </attvalues>
+      </node>
+      <node id="ALB" label="ALB">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.9816496" />
+        </attvalues>
+      </node>
+      <node id="AND" label="AND">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.7270975" />
+        </attvalues>
+      </node>
+      <node id="ARE" label="ARE">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.5876578" />
+        </attvalues>
+      </node>
+      <node id="ARG" label="ARG">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.03758425" />
+        </attvalues>
+      </node>
+      <node id="ATG" label="ATG">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.1613378" />
+        </attvalues>
+      </node>
+      <node id="AUT" label="AUT">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.6741788" />
+        </attvalues>
+      </node>
+      <node id="AZE" label="AZE">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.6002299" />
+        </attvalues>
+      </node>
+      <node id="BDI" label="BDI">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-1.160811" />
+        </attvalues>
+      </node>
+      <node id="BEL" label="BEL">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.9573531" />
+        </attvalues>
+      </node>
+      <node id="BEN" label="BEN">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.4445007" />
+        </attvalues>
+      </node>
+      <node id="BFA" label="BFA">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.4881651" />
+        </attvalues>
+      </node>
+      <node id="BGD" label="BGD">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.5292449" />
+        </attvalues>
+      </node>
+      <node id="BGR" label="BGR">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.9225383" />
+        </attvalues>
+      </node>
+      <node id="BHR" label="BHR">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.6016776" />
+        </attvalues>
+      </node>
+      <node id="BHS" label="BHS">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.2412142" />
+        </attvalues>
+      </node>
+      <node id="BIH" label="BIH">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.6083928" />
+        </attvalues>
+      </node>
+      <node id="BLZ" label="BLZ">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.2201209" />
+        </attvalues>
+      </node>
+      <node id="BOL" label="BOL">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-1.269282" />
+        </attvalues>
+      </node>
+      <node id="BRB" label="BRB">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.2918065" />
+        </attvalues>
+      </node>
+      <node id="BRN" label="BRN">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.8226821" />
+        </attvalues>
+      </node>
+      <node id="BTN" label="BTN">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.4502102" />
+        </attvalues>
+      </node>
+      <node id="BWA" label="BWA">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.2773837" />
+        </attvalues>
+      </node>
+      <node id="CAF" label="CAF">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.159901" />
+        </attvalues>
+      </node>
+      <node id="CHE" label="CHE">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.584021" />
+        </attvalues>
+      </node>
+      <node id="CHL" label="CHL">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.116565" />
+        </attvalues>
+      </node>
+      <node id="CIV" label="CIV">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.04626633" />
+        </attvalues>
+      </node>
+      <node id="CMR" label="CMR">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.04958311" />
+        </attvalues>
+      </node>
+      <node id="COD" label="COD">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.2334499" />
+        </attvalues>
+      </node>
+      <node id="COG" label="COG">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.7067403" />
+        </attvalues>
+      </node>
+      <node id="COL" label="COL">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.08657658" />
+        </attvalues>
+      </node>
+      <node id="COM" label="COM">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.7744715" />
+        </attvalues>
+      </node>
+      <node id="CPV" label="CPV">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.3631266" />
+        </attvalues>
+      </node>
+      <node id="CRI" label="CRI">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.0875942" />
+        </attvalues>
+      </node>
+      <node id="CUB" label="CUB">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-1.597129" />
+        </attvalues>
+      </node>
+      <node id="CYP" label="CYP">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.571284" />
+        </attvalues>
+      </node>
+      <node id="CZE" label="CZE">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="1.163133" />
+        </attvalues>
+      </node>
+      <node id="DEU" label="DEU">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="1.087647" />
+        </attvalues>
+      </node>
+      <node id="DJI" label="DJI">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.3195563" />
+        </attvalues>
+      </node>
+      <node id="DMA" label="DMA">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.4107569" />
+        </attvalues>
+      </node>
+      <node id="DNK" label="DNK">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="1.044212" />
+        </attvalues>
+      </node>
+      <node id="DOM" label="DOM">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.2389148" />
+        </attvalues>
+      </node>
+      <node id="DZA" label="DZA">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.8356503" />
+        </attvalues>
+      </node>
+      <node id="ECU" label="ECU">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.4921851" />
+        </attvalues>
+      </node>
+      <node id="ERI" label="ERI">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.6047263" />
+        </attvalues>
+      </node>
+      <node id="ESP" label="ESP">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.9037577" />
+        </attvalues>
+      </node>
+      <node id="EST" label="EST">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="1.033883" />
+        </attvalues>
+      </node>
+      <node id="ETH" label="ETH">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.3456008" />
+        </attvalues>
+      </node>
+      <node id="FIN" label="FIN">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.8446999" />
+        </attvalues>
+      </node>
+      <node id="GAB" label="GAB">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.3098146" />
+        </attvalues>
+      </node>
+      <node id="GBR" label="GBR">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="1.531436" />
+        </attvalues>
+      </node>
+      <node id="GEO" label="GEO">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.8065915" />
+        </attvalues>
+      </node>
+      <node id="GHA" label="GHA">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.180797" />
+        </attvalues>
+      </node>
+      <node id="GIN" label="GIN">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.6110216" />
+        </attvalues>
+      </node>
+      <node id="GMB" label="GMB">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.4311309" />
+        </attvalues>
+      </node>
+      <node id="GNB" label="GNB">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.4229754" />
+        </attvalues>
+      </node>
+      <node id="GNQ" label="GNQ">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.3604648" />
+        </attvalues>
+      </node>
+      <node id="GRC" label="GRC">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.80158" />
+        </attvalues>
+      </node>
+      <node id="GRD" label="GRD">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.3671582" />
+        </attvalues>
+      </node>
+      <node id="GTM" label="GTM">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.1975034" />
+        </attvalues>
+      </node>
+      <node id="GUY" label="GUY">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.212817" />
+        </attvalues>
+      </node>
+      <node id="HND" label="HND">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.1764941" />
+        </attvalues>
+      </node>
+      <node id="HRV" label="HRV">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.9755035" />
+        </attvalues>
+      </node>
+      <node id="HUN" label="HUN">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="1.230459" />
+        </attvalues>
+      </node>
+      <node id="IDN" label="IDN">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.941284" />
+        </attvalues>
+      </node>
+      <node id="IRL" label="IRL">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.6138225" />
+        </attvalues>
+      </node>
+      <node id="IRN" label="IRN">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-1.682296" />
+        </attvalues>
+      </node>
+      <node id="IRQ" label="IRQ">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.7669586" />
+        </attvalues>
+      </node>
+      <node id="ISL" label="ISL">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.8164544" />
+        </attvalues>
+      </node>
+      <node id="ITA" label="ITA">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.997845" />
+        </attvalues>
+      </node>
+      <node id="JAM" label="JAM">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.3253116" />
+        </attvalues>
+      </node>
+      <node id="JOR" label="JOR">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.5923875" />
+        </attvalues>
+      </node>
+      <node id="JPN" label="JPN">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.6947708" />
+        </attvalues>
+      </node>
+      <node id="KAZ" label="KAZ">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.4957659" />
+        </attvalues>
+      </node>
+      <node id="KEN" label="KEN">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.6034747" />
+        </attvalues>
+      </node>
+      <node id="KGZ" label="KGZ">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.7528876" />
+        </attvalues>
+      </node>
+      <node id="KHM" label="KHM">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-1.226325" />
+        </attvalues>
+      </node>
+      <node id="KNA" label="KNA">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.3277463" />
+        </attvalues>
+      </node>
+      <node id="KWT" label="KWT">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.7321247" />
+        </attvalues>
+      </node>
+      <node id="LAO" label="LAO">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.9921322" />
+        </attvalues>
+      </node>
+      <node id="LBN" label="LBN">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.9467293" />
+        </attvalues>
+      </node>
+      <node id="LBY" label="LBY">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.5772355" />
+        </attvalues>
+      </node>
+      <node id="LCA" label="LCA">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.3836342" />
+        </attvalues>
+      </node>
+      <node id="LKA" label="LKA">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.4912007" />
+        </attvalues>
+      </node>
+      <node id="LSO" label="LSO">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.3353302" />
+        </attvalues>
+      </node>
+      <node id="LTU" label="LTU">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="1.108291" />
+        </attvalues>
+      </node>
+      <node id="LUX" label="LUX">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.8832527" />
+        </attvalues>
+      </node>
+      <node id="LVA" label="LVA">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="1.087508" />
+        </attvalues>
+      </node>
+      <node id="MAR" label="MAR">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.4762117" />
+        </attvalues>
+      </node>
+      <node id="MDA" label="MDA">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.6606902" />
+        </attvalues>
+      </node>
+      <node id="MDG" label="MDG">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.6804684" />
+        </attvalues>
+      </node>
+      <node id="MDV" label="MDV">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.4229752" />
+        </attvalues>
+      </node>
+      <node id="MKD" label="MKD">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.810025" />
+        </attvalues>
+      </node>
+      <node id="MLI" label="MLI">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.332321" />
+        </attvalues>
+      </node>
+      <node id="MLT" label="MLT">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.5991027" />
+        </attvalues>
+      </node>
+      <node id="MMR" label="MMR">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.9488989" />
+        </attvalues>
+      </node>
+      <node id="MNE" label="MNE">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.9118921" />
+        </attvalues>
+      </node>
+      <node id="MNG" label="MNG">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.4980526" />
+        </attvalues>
+      </node>
+      <node id="MOZ" label="MOZ">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.5844584" />
+        </attvalues>
+      </node>
+      <node id="MRT" label="MRT">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.7045128" />
+        </attvalues>
+      </node>
+      <node id="MUS" label="MUS">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.5130276" />
+        </attvalues>
+      </node>
+      <node id="MWI" label="MWI">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.177338" />
+        </attvalues>
+      </node>
+      <node id="MYS" label="MYS">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.6388372" />
+        </attvalues>
+      </node>
+      <node id="NAM" label="NAM">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.6629841" />
+        </attvalues>
+      </node>
+      <node id="NER" label="NER">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.7114725" />
+        </attvalues>
+      </node>
+      <node id="NGA" label="NGA">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.4648595" />
+        </attvalues>
+      </node>
+      <node id="NIC" label="NIC">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-1.460161" />
+        </attvalues>
+      </node>
+      <node id="NLD" label="NLD">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="1.015124" />
+        </attvalues>
+      </node>
+      <node id="NOR" label="NOR">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.8446957" />
+        </attvalues>
+      </node>
+      <node id="NPL" label="NPL">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.4937043" />
+        </attvalues>
+      </node>
+      <node id="NZL" label="NZL">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.6579947" />
+        </attvalues>
+      </node>
+      <node id="OMN" label="OMN">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.816768" />
+        </attvalues>
+      </node>
+      <node id="PAN" label="PAN">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.01429972" />
+        </attvalues>
+      </node>
+      <node id="PER" label="PER">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.1334043" />
+        </attvalues>
+      </node>
+      <node id="PHL" label="PHL">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.3383261" />
+        </attvalues>
+      </node>
+      <node id="POL" label="POL">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="1.113732" />
+        </attvalues>
+      </node>
+      <node id="PRT" label="PRT">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.8364467" />
+        </attvalues>
+      </node>
+      <node id="PRY" label="PRY">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.129242" />
+        </attvalues>
+      </node>
+      <node id="QAT" label="QAT">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.6124338" />
+        </attvalues>
+      </node>
+      <node id="ROU" label="ROU">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="1.003705" />
+        </attvalues>
+      </node>
+      <node id="RWA" label="RWA">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.02910958" />
+        </attvalues>
+      </node>
+      <node id="SAU" label="SAU">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.4846214" />
+        </attvalues>
+      </node>
+      <node id="SDN" label="SDN">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-1.116388" />
+        </attvalues>
+      </node>
+      <node id="SEN" label="SEN">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.3675441" />
+        </attvalues>
+      </node>
+      <node id="SGP" label="SGP">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.31105" />
+        </attvalues>
+      </node>
+      <node id="SLB" label="SLB">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.2898824" />
+        </attvalues>
+      </node>
+      <node id="SLE" label="SLE">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.5098342" />
+        </attvalues>
+      </node>
+      <node id="SLV" label="SLV">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.4309004" />
+        </attvalues>
+      </node>
+      <node id="SMR" label="SMR">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.6516778" />
+        </attvalues>
+      </node>
+      <node id="SOM" label="SOM">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.5597787" />
+        </attvalues>
+      </node>
+      <node id="STP" label="STP">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.2697492" />
+        </attvalues>
+      </node>
+      <node id="SUR" label="SUR">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.6773659" />
+        </attvalues>
+      </node>
+      <node id="SVK" label="SVK">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="1.010454" />
+        </attvalues>
+      </node>
+      <node id="SVN" label="SVN">
+        <attvalues>
+          <attvalue for="0" value="1.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.9336047" />
+        </attvalues>
+      </node>
+      <node id="SWE" label="SWE">
+        <attvalues>
+          <attvalue for="0" value="3.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.7712185" />
+        </attvalues>
+      </node>
+      <node id="SWZ" label="SWZ">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.1100116" />
+        </attvalues>
+      </node>
+      <node id="SYC" label="SYC">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.4495571" />
+        </attvalues>
+      </node>
+      <node id="SYR" label="SYR">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-1.808544" />
+        </attvalues>
+      </node>
+      <node id="TCD" label="TCD">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.6508406" />
+        </attvalues>
+      </node>
+      <node id="TGO" label="TGO">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.01223648" />
+        </attvalues>
+      </node>
+      <node id="THA" label="THA">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.335478" />
+        </attvalues>
+      </node>
+      <node id="TJK" label="TJK">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.5923002" />
+        </attvalues>
+      </node>
+      <node id="TKM" label="TKM">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.8117557" />
+        </attvalues>
+      </node>
+      <node id="TLS" label="TLS">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.2897083" />
+        </attvalues>
+      </node>
+      <node id="TTO" label="TTO">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.5132852" />
+        </attvalues>
+      </node>
+      <node id="TUN" label="TUN">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.6404561" />
+        </attvalues>
+      </node>
+      <node id="TZA" label="TZA">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.631488" />
+        </attvalues>
+      </node>
+      <node id="UGA" label="UGA">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.72826" />
+        </attvalues>
+      </node>
+      <node id="URY" label="URY">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.2807767" />
+        </attvalues>
+      </node>
+      <node id="UZB" label="UZB">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.5404543" />
+        </attvalues>
+      </node>
+      <node id="VCT" label="VCT">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.5073803" />
+        </attvalues>
+      </node>
+      <node id="VEN" label="VEN">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-1.413434" />
+        </attvalues>
+      </node>
+      <node id="VNM" label="VNM">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.8929087" />
+        </attvalues>
+      </node>
+      <node id="VUT" label="VUT">
+        <attvalues>
+          <attvalue for="0" value="4.0" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.105589" />
+        </attvalues>
+      </node>
+      <node id="WSM" label="WSM">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="0.06068185" />
+        </attvalues>
+      </node>
+      <node id="YEM" label="YEM">
+        <attvalues>
+          <attvalue for="0" value="2.0" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.5828654" />
+        </attvalues>
+      </node>
+      <node id="ZAF" label="ZAF">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.4626457" />
+        </attvalues>
+      </node>
+      <node id="ZMB" label="ZMB">
+        <attvalues>
+          <attvalue for="0" value="0.0" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.35247275808526474" />
+          <attvalue for="3" value="-0.7081627" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="AFG" target="AZE" id="0" weight="0.957692307692308" />
+      <edge source="AFG" target="BEN" id="1" weight="0.966417910447761" />
+      <edge source="AFG" target="BFA" id="2" weight="0.979508196721312" />
+      <edge source="AFG" target="BGD" id="3" weight="0.982993197278912" />
+      <edge source="AFG" target="BHS" id="4" weight="0.955882352941177" />
+      <edge source="AFG" target="BRB" id="5" weight="0.958015267175573" />
+      <edge source="AFG" target="BRN" id="6" weight="0.962328767123288" />
+      <edge source="AFG" target="BWA" id="7" weight="0.963503649635037" />
+      <edge source="AFG" target="COG" id="8" weight="0.969072164948454" />
+      <edge source="AFG" target="GAB" id="9" weight="0.955056179775281" />
+      <edge source="AFG" target="GRD" id="10" weight="0.961038961038961" />
+      <edge source="AFG" target="JOR" id="11" weight="0.951388888888889" />
+      <edge source="AFG" target="KGZ" id="12" weight="0.977678571428571" />
+      <edge source="AFG" target="LBN" id="13" weight="0.958041958041958" />
+      <edge source="AFG" target="MOZ" id="14" weight="0.954861111111111" />
+      <edge source="AFG" target="NER" id="15" weight="0.964285714285714" />
+      <edge source="AFG" target="SEN" id="16" weight="0.950704225352113" />
+      <edge source="AFG" target="SWZ" id="17" weight="0.972527472527473" />
+      <edge source="AFG" target="TKM" id="18" weight="0.984210526315789" />
+      <edge source="AFG" target="TUN" id="19" weight="0.971631205673759" />
+      <edge source="AFG" target="TZA" id="20" weight="0.966666666666667" />
+      <edge source="AFG" target="URY" id="21" weight="0.955479452054795" />
+      <edge source="AFG" target="ZMB" id="22" weight="0.967391304347826" />
+      <edge source="AFG" target="COD" id="23" weight="0.961111111111111" />
+      <edge source="AFG" target="GUY" id="24" weight="0.964539007092199" />
+      <edge source="AFG" target="MDG" id="25" weight="0.977272727272727" />
+      <edge source="AFG" target="NAM" id="26" weight="0.955479452054795" />
+      <edge source="AFG" target="SLE" id="27" weight="0.976923076923077" />
+      <edge source="AGO" target="BEN" id="28" weight="0.957831325301205" />
+      <edge source="AGO" target="BFA" id="29" weight="0.982876712328767" />
+      <edge source="AGO" target="BHS" id="30" weight="0.954545454545455" />
+      <edge source="AGO" target="COD" id="31" weight="0.955752212389381" />
+      <edge source="AGO" target="COG" id="32" weight="0.969298245614035" />
+      <edge source="AGO" target="CPV" id="33" weight="0.959375" />
+      <edge source="AGO" target="GAB" id="34" weight="0.975490196078431" />
+      <edge source="AGO" target="GIN" id="35" weight="0.956896551724138" />
+      <edge source="AGO" target="GMB" id="36" weight="0.952229299363057" />
+      <edge source="AGO" target="GNB" id="37" weight="0.965625" />
+      <edge source="AGO" target="GNQ" id="38" weight="0.951724137931034" />
+      <edge source="AGO" target="KEN" id="39" weight="0.955056179775281" />
+      <edge source="AGO" target="LSO" id="40" weight="0.969387755102041" />
+      <edge source="AGO" target="MAR" id="41" weight="0.951515151515152" />
+      <edge source="AGO" target="MDG" id="42" weight="0.967625899280576" />
+      <edge source="AGO" target="MOZ" id="43" weight="0.971590909090909" />
+      <edge source="AGO" target="MRT" id="44" weight="0.97" />
+      <edge source="AGO" target="MUS" id="45" weight="0.960843373493976" />
+      <edge source="AGO" target="NAM" id="46" weight="0.960227272727273" />
+      <edge source="AGO" target="SLE" id="47" weight="0.954268292682927" />
+      <edge source="AGO" target="SLV" id="48" weight="0.958100558659218" />
+      <edge source="AGO" target="STP" id="49" weight="0.982394366197183" />
+      <edge source="AGO" target="SYC" id="50" weight="0.956521739130435" />
+      <edge source="AGO" target="THA" id="51" weight="0.952777777777778" />
+      <edge source="AGO" target="TKM" id="52" weight="0.980952380952381" />
+      <edge source="AGO" target="TTO" id="53" weight="0.960606060606061" />
+      <edge source="AGO" target="TZA" id="54" weight="0.951219512195122" />
+      <edge source="AGO" target="ZMB" id="55" weight="0.955882352941177" />
+      <edge source="AGO" target="BRB" id="56" weight="0.953416149068323" />
+      <edge source="AGO" target="BTN" id="57" weight="0.958100558659218" />
+      <edge source="AGO" target="DMA" id="58" weight="0.974025974025974" />
+      <edge source="AGO" target="LKA" id="59" weight="0.957386363636364" />
+      <edge source="AGO" target="MNG" id="60" weight="0.961764705882353" />
+      <edge source="AGO" target="SUR" id="61" weight="0.953703703703704" />
+      <edge source="AGO" target="TLS" id="62" weight="0.957516339869281" />
+      <edge source="AGO" target="VCT" id="63" weight="0.957386363636364" />
+      <edge source="ALB" target="BEL" id="64" weight="0.984455958549223" />
+      <edge source="ALB" target="BGR" id="65" weight="0.974093264248705" />
+      <edge source="ALB" target="CZE" id="66" weight="0.976683937823834" />
+      <edge source="ALB" target="DEU" id="67" weight="0.979274611398964" />
+      <edge source="ALB" target="DNK" id="68" weight="0.984375" />
+      <edge source="ALB" target="ESP" id="69" weight="0.981865284974093" />
+      <edge source="ALB" target="EST" id="70" weight="0.984455958549223" />
+      <edge source="ALB" target="GRC" id="71" weight="0.974093264248705" />
+      <edge source="ALB" target="HRV" id="72" weight="0.987046632124352" />
+      <edge source="ALB" target="ISL" id="73" weight="0.970899470899471" />
+      <edge source="ALB" target="ITA" id="74" weight="0.976683937823834" />
+      <edge source="ALB" target="LTU" id="75" weight="0.976683937823834" />
+      <edge source="ALB" target="LUX" id="76" weight="0.979274611398964" />
+      <edge source="ALB" target="LVA" id="77" weight="0.976683937823834" />
+      <edge source="ALB" target="MKD" id="78" weight="0.961139896373057" />
+      <edge source="ALB" target="MNE" id="79" weight="0.987046632124352" />
+      <edge source="ALB" target="NLD" id="80" weight="0.973958333333333" />
+      <edge source="ALB" target="POL" id="81" weight="0.973958333333333" />
+      <edge source="ALB" target="PRT" id="82" weight="0.976683937823834" />
+      <edge source="ALB" target="ROU" id="83" weight="0.976683937823834" />
+      <edge source="ALB" target="SVK" id="84" weight="0.989417989417989" />
+      <edge source="ALB" target="SVN" id="85" weight="0.986842105263158" />
+      <edge source="AND" target="FIN" id="86" weight="0.953125" />
+      <edge source="AND" target="MKD" id="87" weight="0.963541666666667" />
+      <edge source="AND" target="MLT" id="88" weight="0.9609375" />
+      <edge source="ARE" target="BHR" id="89" weight="0.974226804123711" />
+      <edge source="ARE" target="KWT" id="90" weight="0.981770833333333" />
+      <edge source="ARE" target="MAR" id="91" weight="0.974431818181818" />
+      <edge source="ARE" target="QAT" id="92" weight="0.963730569948187" />
+      <edge source="ARE" target="TKM" id="93" weight="0.976415094339623" />
+      <edge source="ARE" target="TUN" id="94" weight="0.959016393442623" />
+      <edge source="ARG" target="CHL" id="95" weight="0.957894736842105" />
+      <edge source="ARG" target="COL" id="96" weight="0.961139896373057" />
+      <edge source="ARG" target="PRY" id="97" weight="0.964673913043478" />
+      <edge source="ARG" target="URY" id="98" weight="0.971502590673575" />
+      <edge source="ARG" target="TKM" id="99" weight="0.957547169811321" />
+      <edge source="ATG" target="BEN" id="100" weight="0.971153846153846" />
+      <edge source="ATG" target="BFA" id="101" weight="0.967857142857143" />
+      <edge source="ATG" target="BHS" id="102" weight="0.971337579617834" />
+      <edge source="ATG" target="BLZ" id="103" weight="0.976510067114094" />
+      <edge source="ATG" target="BRB" id="104" weight="0.966666666666667" />
+      <edge source="ATG" target="COD" id="105" weight="0.972477064220184" />
+      <edge source="ATG" target="COG" id="106" weight="0.961538461538462" />
+      <edge source="ATG" target="DMA" id="107" weight="0.97972972972973" />
+      <edge source="ATG" target="DOM" id="108" weight="0.965189873417722" />
+      <edge source="ATG" target="GAB" id="109" weight="0.963541666666667" />
+      <edge source="ATG" target="GHA" id="110" weight="0.954545454545455" />
+      <edge source="ATG" target="GNB" id="111" weight="0.956953642384106" />
+      <edge source="ATG" target="GRD" id="112" weight="0.975609756097561" />
+      <edge source="ATG" target="GUY" id="113" weight="0.96875" />
+      <edge source="ATG" target="JAM" id="114" weight="0.966257668711656" />
+      <edge source="ATG" target="KNA" id="115" weight="0.989247311827957" />
+      <edge source="ATG" target="LCA" id="116" weight="0.983660130718954" />
+      <edge source="ATG" target="MNG" id="117" weight="0.957516339869281" />
+      <edge source="ATG" target="MRT" id="118" weight="0.957746478873239" />
+      <edge source="ATG" target="MWI" id="119" weight="0.970198675496689" />
+      <edge source="ATG" target="PAN" id="120" weight="0.959375" />
+      <edge source="ATG" target="SEN" id="121" weight="0.963815789473684" />
+      <edge source="ATG" target="SGP" id="122" weight="0.95398773006135" />
+      <edge source="ATG" target="SLV" id="123" weight="0.950920245398773" />
+      <edge source="ATG" target="STP" id="124" weight="0.954198473282443" />
+      <edge source="ATG" target="SWZ" id="125" weight="0.97008547008547" />
+      <edge source="ATG" target="SYC" id="126" weight="0.950381679389313" />
+      <edge source="ATG" target="TTO" id="127" weight="0.971337579617834" />
+      <edge source="ATG" target="VCT" id="128" weight="0.971698113207547" />
+      <edge source="ATG" target="ZMB" id="129" weight="0.958064516129032" />
+      <edge source="ATG" target="BWA" id="130" weight="0.971518987341772" />
+      <edge source="ATG" target="GMB" id="131" weight="0.969178082191781" />
+      <edge source="ATG" target="LSO" id="132" weight="0.971428571428571" />
+      <edge source="ATG" target="MDG" id="133" weight="0.955223880597015" />
+      <edge source="ATG" target="NPL" id="134" weight="0.950617283950617" />
+      <edge source="ATG" target="PER" id="135" weight="0.958860759493671" />
+      <edge source="ATG" target="SLE" id="136" weight="0.966887417218543" />
+      <edge source="AUT" target="CHE" id="137" weight="0.950520833333333" />
+      <edge source="AUT" target="CYP" id="138" weight="0.951030927835051" />
+      <edge source="AUT" target="IRL" id="139" weight="0.979381443298969" />
+      <edge source="AUT" target="MDA" id="140" weight="0.956140350877193" />
+      <edge source="AUT" target="MLT" id="141" weight="0.963917525773196" />
+      <edge source="AUT" target="NZL" id="142" weight="0.969072164948454" />
+      <edge source="AUT" target="SMR" id="143" weight="0.9765625" />
+      <edge source="AUT" target="SWE" id="144" weight="0.961340206185567" />
+      <edge source="AZE" target="BFA" id="145" weight="0.965034965034965" />
+      <edge source="AZE" target="COG" id="146" weight="0.970588235294118" />
+      <edge source="AZE" target="ECU" id="147" weight="0.960843373493976" />
+      <edge source="AZE" target="GAB" id="148" weight="0.963541666666667" />
+      <edge source="AZE" target="IDN" id="149" weight="0.958083832335329" />
+      <edge source="AZE" target="IRQ" id="150" weight="0.952095808383233" />
+      <edge source="AZE" target="JOR" id="151" weight="0.960122699386503" />
+      <edge source="AZE" target="KGZ" id="152" weight="0.960714285714286" />
+      <edge source="AZE" target="MOZ" id="153" weight="0.95398773006135" />
+      <edge source="AZE" target="MRT" id="154" weight="0.957236842105263" />
+      <edge source="AZE" target="MUS" id="155" weight="0.95253164556962" />
+      <edge source="AZE" target="NER" id="156" weight="0.972602739726027" />
+      <edge source="AZE" target="SYC" id="157" weight="0.965384615384615" />
+      <edge source="AZE" target="TCD" id="158" weight="0.964285714285714" />
+      <edge source="AZE" target="TJK" id="159" weight="0.975862068965517" />
+      <edge source="AZE" target="TKM" id="160" weight="0.971153846153846" />
+      <edge source="AZE" target="TZA" id="161" weight="0.958333333333333" />
+      <edge source="AZE" target="UZB" id="162" weight="0.969465648854962" />
+      <edge source="AZE" target="VNM" id="163" weight="0.962264150943396" />
+      <edge source="AZE" target="DMA" id="164" weight="0.980263157894737" />
+      <edge source="AZE" target="LAO" id="165" weight="0.959119496855346" />
+      <edge source="AZE" target="LKA" id="166" weight="0.951807228915663" />
+      <edge source="AZE" target="MDG" id="167" weight="0.955555555555556" />
+      <edge source="AZE" target="SUR" id="168" weight="0.961538461538462" />
+      <edge source="AZE" target="UGA" id="169" weight="0.960144927536232" />
+      <edge source="BDI" target="COD" id="170" weight="0.977678571428571" />
+      <edge source="BDI" target="GAB" id="171" weight="0.963917525773196" />
+      <edge source="BDI" target="MDG" id="172" weight="0.974264705882353" />
+      <edge source="BDI" target="MRT" id="173" weight="0.971223021582734" />
+      <edge source="BDI" target="SYC" id="174" weight="0.9609375" />
+      <edge source="BDI" target="ERI" id="175" weight="0.960992907801418" />
+      <edge source="BDI" target="GRD" id="176" weight="0.959302325581395" />
+      <edge source="BDI" target="SUR" id="177" weight="0.96078431372549" />
+      <edge source="BEL" target="BGR" id="178" weight="0.974226804123711" />
+      <edge source="BEL" target="CZE" id="179" weight="0.966494845360825" />
+      <edge source="BEL" target="DEU" id="180" weight="0.979381443298969" />
+      <edge source="BEL" target="DNK" id="181" weight="0.979274611398964" />
+      <edge source="BEL" target="ESP" id="182" weight="0.981958762886598" />
+      <edge source="BEL" target="EST" id="183" weight="0.979381443298969" />
+      <edge source="BEL" target="FIN" id="184" weight="0.956185567010309" />
+      <edge source="BEL" target="GRC" id="185" weight="0.974226804123711" />
+      <edge source="BEL" target="HRV" id="186" weight="0.97680412371134" />
+      <edge source="BEL" target="ISL" id="187" weight="0.981578947368421" />
+      <edge source="BEL" target="ITA" id="188" weight="0.97680412371134" />
+      <edge source="BEL" target="LTU" id="189" weight="0.966494845360825" />
+      <edge source="BEL" target="LUX" id="190" weight="0.984536082474227" />
+      <edge source="BEL" target="LVA" id="191" weight="0.961340206185567" />
+      <edge source="BEL" target="MKD" id="192" weight="0.961340206185567" />
+      <edge source="BEL" target="MNE" id="193" weight="0.987113402061856" />
+      <edge source="BEL" target="NLD" id="194" weight="0.979274611398964" />
+      <edge source="BEL" target="NOR" id="195" weight="0.953367875647668" />
+      <edge source="BEL" target="POL" id="196" weight="0.963730569948187" />
+      <edge source="BEL" target="PRT" id="197" weight="0.97680412371134" />
+      <edge source="BEL" target="ROU" id="198" weight="0.966494845360825" />
+      <edge source="BEL" target="SVK" id="199" weight="0.973684210526316" />
+      <edge source="BEL" target="SVN" id="200" weight="0.986910994764398" />
+      <edge source="BEN" target="BFA" id="201" weight="0.989795918367347" />
+      <edge source="BEN" target="BGD" id="202" weight="0.974285714285714" />
+      <edge source="BEN" target="CAF" id="203" weight="0.952830188679245" />
+      <edge source="BEN" target="COD" id="204" weight="0.969026548672566" />
+      <edge source="BEN" target="COG" id="205" weight="0.986238532110092" />
+      <edge source="BEN" target="DJI" id="206" weight="0.951219512195122" />
+      <edge source="BEN" target="DOM" id="207" weight="0.956395348837209" />
+      <edge source="BEN" target="ECU" id="208" weight="0.956896551724138" />
+      <edge source="BEN" target="GAB" id="209" weight="0.980392156862745" />
+      <edge source="BEN" target="GIN" id="210" weight="0.961764705882353" />
+      <edge source="BEN" target="GMB" id="211" weight="0.97682119205298" />
+      <edge source="BEN" target="GNB" id="212" weight="0.970967741935484" />
+      <edge source="BEN" target="KEN" id="213" weight="0.959537572254335" />
+      <edge source="BEN" target="LBN" id="214" weight="0.952380952380952" />
+      <edge source="BEN" target="MDG" id="215" weight="0.981884057971015" />
+      <edge source="BEN" target="MOZ" id="216" weight="0.964497041420118" />
+      <edge source="BEN" target="MRT" id="217" weight="0.967320261437909" />
+      <edge source="BEN" target="NAM" id="218" weight="0.967836257309941" />
+      <edge source="BEN" target="NER" id="219" weight="0.976351351351351" />
+      <edge source="BEN" target="NGA" id="220" weight="0.952662721893491" />
+      <edge source="BEN" target="SEN" id="221" weight="0.96969696969697" />
+      <edge source="BEN" target="SLE" id="222" weight="0.971698113207547" />
+      <edge source="BEN" target="SWZ" id="223" weight="0.971074380165289" />
+      <edge source="BEN" target="TCD" id="224" weight="0.950819672131147" />
+      <edge source="BEN" target="THA" id="225" weight="0.957142857142857" />
+      <edge source="BEN" target="TZA" id="226" weight="0.958083832335329" />
+      <edge source="BEN" target="ZMB" id="227" weight="0.97239263803681" />
+      <edge source="BEN" target="BLZ" id="228" weight="0.962732919254658" />
+      <edge source="BEN" target="BWA" id="229" weight="0.95906432748538" />
+      <edge source="BEN" target="GRD" id="230" weight="0.965909090909091" />
+      <edge source="BEN" target="MUS" id="231" weight="0.953125" />
+      <edge source="BEN" target="PER" id="232" weight="0.964912280701754" />
+      <edge source="BEN" target="SYC" id="233" weight="0.966911764705882" />
+      <edge source="BEN" target="TTO" id="234" weight="0.964497041420118" />
+      <edge source="BFA" target="BGD" id="235" weight="0.980263157894737" />
+      <edge source="BFA" target="CAF" id="236" weight="0.964285714285714" />
+      <edge source="BFA" target="COD" id="237" weight="0.976190476190476" />
+      <edge source="BFA" target="COG" id="238" weight="0.98" />
+      <edge source="BFA" target="CPV" id="239" weight="0.982517482517482" />
+      <edge source="BFA" target="DOM" id="240" weight="0.962585034013605" />
+      <edge source="BFA" target="DZA" id="241" weight="0.953947368421053" />
+      <edge source="BFA" target="ECU" id="242" weight="0.970394736842105" />
+      <edge source="BFA" target="ETH" id="243" weight="0.951388888888889" />
+      <edge source="BFA" target="GAB" id="244" weight="0.978947368421053" />
+      <edge source="BFA" target="GHA" id="245" weight="0.965277777777778" />
+      <edge source="BFA" target="GIN" id="246" weight="0.982993197278912" />
+      <edge source="BFA" target="GMB" id="247" weight="0.98936170212766" />
+      <edge source="BFA" target="GNB" id="248" weight="0.989051094890511" />
+      <edge source="BFA" target="GNQ" id="249" weight="0.953125" />
+      <edge source="BFA" target="IDN" id="250" weight="0.953947368421053" />
+      <edge source="BFA" target="JOR" id="251" weight="0.973154362416107" />
+      <edge source="BFA" target="KEN" id="252" weight="0.980132450331126" />
+      <edge source="BFA" target="LAO" id="253" weight="0.959183673469388" />
+      <edge source="BFA" target="LBN" id="254" weight="0.963333333333333" />
+      <edge source="BFA" target="LBY" id="255" weight="0.956521739130435" />
+      <edge source="BFA" target="LCA" id="256" weight="0.982876712328767" />
+      <edge source="BFA" target="LSO" id="257" weight="0.985294117647059" />
+      <edge source="BFA" target="MAR" id="258" weight="0.975352112676056" />
+      <edge source="BFA" target="MDG" id="259" weight="0.992063492063492" />
+      <edge source="BFA" target="MLI" id="260" weight="0.966666666666667" />
+      <edge source="BFA" target="MNG" id="261" weight="0.989510489510489" />
+      <edge source="BFA" target="MOZ" id="262" weight="0.986486486486487" />
+      <edge source="BFA" target="MRT" id="263" weight="0.985507246376812" />
+      <edge source="BFA" target="MUS" id="264" weight="0.971830985915493" />
+      <edge source="BFA" target="MYS" id="265" weight="0.976973684210526" />
+      <edge source="BFA" target="NER" id="266" weight="0.988721804511278" />
+      <edge source="BFA" target="NGA" id="267" weight="0.976027397260274" />
+      <edge source="BFA" target="PER" id="268" weight="0.962837837837838" />
+      <edge source="BFA" target="SEN" id="269" weight="0.982876712328767" />
+      <edge source="BFA" target="SGP" id="270" weight="0.960526315789474" />
+      <edge source="BFA" target="SLE" id="271" weight="0.982394366197183" />
+      <edge source="BFA" target="SLV" id="272" weight="0.980263157894737" />
+      <edge source="BFA" target="SYC" id="273" weight="0.995833333333333" />
+      <edge source="BFA" target="TCD" id="274" weight="0.990566037735849" />
+      <edge source="BFA" target="THA" id="275" weight="0.970394736842105" />
+      <edge source="BFA" target="TUN" id="276" weight="0.956666666666667" />
+      <edge source="BFA" target="TZA" id="277" weight="0.983108108108108" />
+      <edge source="BFA" target="UGA" id="278" weight="0.954198473282443" />
+      <edge source="BFA" target="URY" id="279" weight="0.95364238410596" />
+      <edge source="BFA" target="VNM" id="280" weight="0.961805555555556" />
+      <edge source="BFA" target="ZAF" id="281" weight="0.95364238410596" />
+      <edge source="BFA" target="ZMB" id="282" weight="0.982638888888889" />
+      <edge source="BFA" target="BRB" id="283" weight="0.971631205673759" />
+      <edge source="BFA" target="COM" id="284" weight="0.972868217054264" />
+      <edge source="BFA" target="DJI" id="285" weight="0.976666666666667" />
+      <edge source="BFA" target="DMA" id="286" weight="0.992753623188406" />
+      <edge source="BFA" target="JAM" id="287" weight="0.973509933774834" />
+      <edge source="BFA" target="KAZ" id="288" weight="0.972972972972973" />
+      <edge source="BFA" target="KHM" id="289" weight="0.965034965034965" />
+      <edge source="BFA" target="LKA" id="290" weight="0.966216216216216" />
+      <edge source="BFA" target="MDV" id="291" weight="0.975352112676056" />
+      <edge source="BFA" target="MWI" id="292" weight="0.950704225352113" />
+      <edge source="BFA" target="NAM" id="293" weight="0.983108108108108" />
+      <edge source="BFA" target="PAN" id="294" weight="0.953333333333333" />
+      <edge source="BFA" target="SOM" id="295" weight="0.972972972972973" />
+      <edge source="BFA" target="SUR" id="296" weight="0.986013986013986" />
+      <edge source="BFA" target="SWZ" id="297" weight="0.971698113207547" />
+      <edge source="BFA" target="TKM" id="298" weight="0.994736842105263" />
+      <edge source="BFA" target="TTO" id="299" weight="0.969178082191781" />
+      <edge source="BGD" target="BRB" id="300" weight="0.950581395348837" />
+      <edge source="BGD" target="BRN" id="301" weight="0.958549222797927" />
+      <edge source="BGD" target="COD" id="302" weight="0.969565217391304" />
+      <edge source="BGD" target="CPV" id="303" weight="0.957831325301205" />
+      <edge source="BGD" target="DJI" id="304" weight="0.955307262569832" />
+      <edge source="BGD" target="DMA" id="305" weight="0.961038961038961" />
+      <edge source="BGD" target="GAB" id="306" weight="0.961904761904762" />
+      <edge source="BGD" target="GIN" id="307" weight="0.959459459459459" />
+      <edge source="BGD" target="GMB" id="308" weight="0.98125" />
+      <edge source="BGD" target="GNB" id="309" weight="0.96319018404908" />
+      <edge source="BGD" target="GRD" id="310" weight="0.967032967032967" />
+      <edge source="BGD" target="JAM" id="311" weight="0.955729166666667" />
+      <edge source="BGD" target="LCA" id="312" weight="0.958100558659218" />
+      <edge source="BGD" target="LSO" id="313" weight="0.974025974025974" />
+      <edge source="BGD" target="MDG" id="314" weight="0.968531468531469" />
+      <edge source="BGD" target="MDV" id="315" weight="0.950819672131147" />
+      <edge source="BGD" target="MNG" id="316" weight="0.956284153005464" />
+      <edge source="BGD" target="MOZ" id="317" weight="0.954545454545455" />
+      <edge source="BGD" target="MRT" id="318" weight="0.974522292993631" />
+      <edge source="BGD" target="NAM" id="319" weight="0.955263157894737" />
+      <edge source="BGD" target="NER" id="320" weight="0.968354430379747" />
+      <edge source="BGD" target="NGA" id="321" weight="0.953296703296703" />
+      <edge source="BGD" target="SEN" id="322" weight="0.969613259668508" />
+      <edge source="BGD" target="SLE" id="323" weight="0.973529411764706" />
+      <edge source="BGD" target="SUR" id="324" weight="0.955882352941177" />
+      <edge source="BGD" target="SWZ" id="325" weight="0.968" />
+      <edge source="BGD" target="TKM" id="326" weight="0.976415094339623" />
+      <edge source="BGD" target="TTO" id="327" weight="0.96045197740113" />
+      <edge source="BGD" target="TZA" id="328" weight="0.96242774566474" />
+      <edge source="BGD" target="VCT" id="329" weight="0.96031746031746" />
+      <edge source="BGD" target="ZMB" id="330" weight="0.965909090909091" />
+      <edge source="BGD" target="COG" id="331" weight="0.969298245614035" />
+      <edge source="BGR" target="CZE" id="332" weight="0.971649484536082" />
+      <edge source="BGR" target="DEU" id="333" weight="0.974226804123711" />
+      <edge source="BGR" target="DNK" id="334" weight="0.974093264248705" />
+      <edge source="BGR" target="ESP" id="335" weight="0.981958762886598" />
+      <edge source="BGR" target="EST" id="336" weight="0.963917525773196" />
+      <edge source="BGR" target="GRC" id="337" weight="0.974226804123711" />
+      <edge source="BGR" target="HRV" id="338" weight="0.981958762886598" />
+      <edge source="BGR" target="ISL" id="339" weight="0.971052631578947" />
+      <edge source="BGR" target="ITA" id="340" weight="0.981958762886598" />
+      <edge source="BGR" target="LTU" id="341" weight="0.966494845360825" />
+      <edge source="BGR" target="LUX" id="342" weight="0.969072164948454" />
+      <edge source="BGR" target="LVA" id="343" weight="0.971649484536082" />
+      <edge source="BGR" target="MKD" id="344" weight="0.966494845360825" />
+      <edge source="BGR" target="MNE" id="345" weight="0.981958762886598" />
+      <edge source="BGR" target="NLD" id="346" weight="0.958549222797927" />
+      <edge source="BGR" target="NOR" id="347" weight="0.953367875647668" />
+      <edge source="BGR" target="POL" id="348" weight="0.968911917098446" />
+      <edge source="BGR" target="PRT" id="349" weight="0.981958762886598" />
+      <edge source="BGR" target="ROU" id="350" weight="0.971649484536082" />
+      <edge source="BGR" target="SVK" id="351" weight="0.981578947368421" />
+      <edge source="BGR" target="SVN" id="352" weight="0.976439790575916" />
+      <edge source="BHR" target="KWT" id="353" weight="0.9609375" />
+      <edge source="BHR" target="MAR" id="354" weight="0.951704545454545" />
+      <edge source="BHR" target="OMN" id="355" weight="0.960732984293194" />
+      <edge source="BHR" target="SAU" id="356" weight="0.951030927835051" />
+      <edge source="BHR" target="TUN" id="357" weight="0.953551912568306" />
+      <edge source="BHR" target="TKM" id="358" weight="0.971698113207547" />
+      <edge source="BHS" target="BLZ" id="359" weight="0.978395061728395" />
+      <edge source="BHS" target="BRB" id="360" weight="0.966257668711656" />
+      <edge source="BHS" target="BWA" id="361" weight="0.964285714285714" />
+      <edge source="BHS" target="DMA" id="362" weight="0.973684210526316" />
+      <edge source="BHS" target="GAB" id="363" weight="0.961165048543689" />
+      <edge source="BHS" target="GRD" id="364" weight="0.972222222222222" />
+      <edge source="BHS" target="GUY" id="365" weight="0.965909090909091" />
+      <edge source="BHS" target="JAM" id="366" weight="0.971751412429379" />
+      <edge source="BHS" target="KNA" id="367" weight="0.99" />
+      <edge source="BHS" target="LCA" id="368" weight="0.976470588235294" />
+      <edge source="BHS" target="MDV" id="369" weight="0.961538461538462" />
+      <edge source="BHS" target="MOZ" id="370" weight="0.953757225433526" />
+      <edge source="BHS" target="MUS" id="371" weight="0.951515151515152" />
+      <edge source="BHS" target="PER" id="372" weight="0.96264367816092" />
+      <edge source="BHS" target="SGP" id="373" weight="0.952513966480447" />
+      <edge source="BHS" target="SLV" id="374" weight="0.957386363636364" />
+      <edge source="BHS" target="SWZ" id="375" weight="0.962809917355372" />
+      <edge source="BHS" target="SYC" id="376" weight="0.981203007518797" />
+      <edge source="BHS" target="TTO" id="377" weight="0.970414201183432" />
+      <edge source="BHS" target="VCT" id="378" weight="0.957386363636364" />
+      <edge source="BHS" target="ZMB" id="379" weight="0.963636363636364" />
+      <edge source="BHS" target="TKM" id="380" weight="0.971153846153846" />
+      <edge source="BIH" target="MKD" id="381" weight="0.959016393442623" />
+      <edge source="BLZ" target="BRB" id="382" weight="0.954819277108434" />
+      <edge source="BLZ" target="COD" id="383" weight="0.969298245614035" />
+      <edge source="BLZ" target="DMA" id="384" weight="0.980263157894737" />
+      <edge source="BLZ" target="DOM" id="385" weight="0.952941176470588" />
+      <edge source="BLZ" target="GAB" id="386" weight="0.959183673469388" />
+      <edge source="BLZ" target="GMB" id="387" weight="0.965986394557823" />
+      <edge source="BLZ" target="GRD" id="388" weight="0.977777777777778" />
+      <edge source="BLZ" target="GUY" id="389" weight="0.968023255813954" />
+      <edge source="BLZ" target="JAM" id="390" weight="0.968571428571429" />
+      <edge source="BLZ" target="KNA" id="391" weight="1.0" />
+      <edge source="BLZ" target="LCA" id="392" weight="0.978915662650602" />
+      <edge source="BLZ" target="NER" id="393" weight="0.953333333333333" />
+      <edge source="BLZ" target="PAN" id="394" weight="0.950867052023121" />
+      <edge source="BLZ" target="PER" id="395" weight="0.963068181818182" />
+      <edge source="BLZ" target="SLV" id="396" weight="0.96264367816092" />
+      <edge source="BLZ" target="SWZ" id="397" weight="0.958333333333333" />
+      <edge source="BLZ" target="SYC" id="398" weight="0.958333333333333" />
+      <edge source="BLZ" target="TTO" id="399" weight="0.966463414634146" />
+      <edge source="BLZ" target="VCT" id="400" weight="0.96242774566474" />
+      <edge source="BLZ" target="ZMB" id="401" weight="0.966463414634146" />
+      <edge source="BLZ" target="MDG" id="402" weight="0.95985401459854" />
+      <edge source="BLZ" target="MDV" id="403" weight="0.969879518072289" />
+      <edge source="BOL" target="COG" id="404" weight="0.964285714285714" />
+      <edge source="BOL" target="CUB" id="405" weight="0.956756756756757" />
+      <edge source="BOL" target="NIC" id="406" weight="0.963068181818182" />
+      <edge source="BOL" target="VEN" id="407" weight="0.978260869565217" />
+      <edge source="BOL" target="TKM" id="408" weight="0.962264150943396" />
+      <edge source="BRB" target="BWA" id="409" weight="0.952095808383233" />
+      <edge source="BRB" target="COD" id="410" weight="0.97787610619469" />
+      <edge source="BRB" target="DMA" id="411" weight="0.967105263157895" />
+      <edge source="BRB" target="GAB" id="412" weight="0.96078431372549" />
+      <edge source="BRB" target="GRD" id="413" weight="0.983333333333333" />
+      <edge source="BRB" target="GUY" id="414" weight="0.952380952380952" />
+      <edge source="BRB" target="JAM" id="415" weight="0.956140350877193" />
+      <edge source="BRB" target="KNA" id="416" weight="0.975961538461538" />
+      <edge source="BRB" target="LCA" id="417" weight="0.978260869565217" />
+      <edge source="BRB" target="LSO" id="418" weight="0.973509933774834" />
+      <edge source="BRB" target="MOZ" id="419" weight="0.952095808383233" />
+      <edge source="BRB" target="NPL" id="420" weight="0.953216374269006" />
+      <edge source="BRB" target="PER" id="421" weight="0.964285714285714" />
+      <edge source="BRB" target="SLE" id="422" weight="0.95859872611465" />
+      <edge source="BRB" target="SWZ" id="423" weight="0.963414634146341" />
+      <edge source="BRB" target="SYC" id="424" weight="0.962121212121212" />
+      <edge source="BRB" target="TTO" id="425" weight="0.96969696969697" />
+      <edge source="BRB" target="VCT" id="426" weight="0.961764705882353" />
+      <edge source="BRB" target="ZMB" id="427" weight="0.95625" />
+      <edge source="BRB" target="CAF" id="428" weight="0.96078431372549" />
+      <edge source="BRB" target="GIN" id="429" weight="0.952662721893491" />
+      <edge source="BRB" target="GMB" id="430" weight="0.958333333333333" />
+      <edge source="BRB" target="MDG" id="431" weight="0.956834532374101" />
+      <edge source="BRB" target="SEN" id="432" weight="0.957575757575758" />
+      <edge source="BRB" target="TKM" id="433" weight="0.974747474747475" />
+      <edge source="BRB" target="TLS" id="434" weight="0.963576158940397" />
+      <edge source="BRN" target="COD" id="435" weight="0.960526315789474" />
+      <edge source="BRN" target="GAB" id="436" weight="0.951923076923077" />
+      <edge source="BRN" target="IDN" id="437" weight="0.961139896373057" />
+      <edge source="BRN" target="JOR" id="438" weight="0.962765957446808" />
+      <edge source="BRN" target="KEN" id="439" weight="0.956756756756757" />
+      <edge source="BRN" target="MAR" id="440" weight="0.968571428571429" />
+      <edge source="BRN" target="MOZ" id="441" weight="0.959677419354839" />
+      <edge source="BRN" target="MYS" id="442" weight="0.971354166666667" />
+      <edge source="BRN" target="SYC" id="443" weight="0.953237410071942" />
+      <edge source="BRN" target="TZA" id="444" weight="0.962209302325581" />
+      <edge source="BRN" target="DJI" id="445" weight="0.955056179775281" />
+      <edge source="BRN" target="GIN" id="446" weight="0.956521739130435" />
+      <edge source="BRN" target="LSO" id="447" weight="0.954248366013072" />
+      <edge source="BRN" target="MDG" id="448" weight="0.96830985915493" />
+      <edge source="BRN" target="MRT" id="449" weight="0.971153846153846" />
+      <edge source="BRN" target="SLE" id="450" weight="0.952662721893491" />
+      <edge source="BRN" target="SUR" id="451" weight="0.955621301775148" />
+      <edge source="BRN" target="SWZ" id="452" weight="0.967741935483871" />
+      <edge source="BRN" target="TKM" id="453" weight="0.985714285714286" />
+      <edge source="BTN" target="NPL" id="454" weight="0.957894736842105" />
+      <edge source="BTN" target="LKA" id="455" weight="0.962765957446808" />
+      <edge source="BWA" target="COD" id="456" weight="0.969026548672566" />
+      <edge source="BWA" target="COG" id="457" weight="0.969026548672566" />
+      <edge source="BWA" target="GMB" id="458" weight="0.970394736842105" />
+      <edge source="BWA" target="JAM" id="459" weight="0.957386363636364" />
+      <edge source="BWA" target="LCA" id="460" weight="0.966867469879518" />
+      <edge source="BWA" target="LSO" id="461" weight="0.966442953020134" />
+      <edge source="BWA" target="MDG" id="462" weight="0.960431654676259" />
+      <edge source="BWA" target="MOZ" id="463" weight="0.953488372093023" />
+      <edge source="BWA" target="MRT" id="464" weight="0.968152866242038" />
+      <edge source="BWA" target="SEN" id="465" weight="0.955089820359281" />
+      <edge source="BWA" target="SLE" id="466" weight="0.96583850931677" />
+      <edge source="BWA" target="SLV" id="467" weight="0.954802259887006" />
+      <edge source="BWA" target="SWZ" id="468" weight="0.966942148760331" />
+      <edge source="BWA" target="SYC" id="469" weight="0.952898550724638" />
+      <edge source="BWA" target="ZMB" id="470" weight="0.972560975609756" />
+      <edge source="BWA" target="DJI" id="471" weight="0.967065868263473" />
+      <edge source="BWA" target="GRD" id="472" weight="0.956043956043956" />
+      <edge source="BWA" target="NER" id="473" weight="0.956953642384106" />
+      <edge source="BWA" target="TTO" id="474" weight="0.956647398843931" />
+      <edge source="CAF" target="COD" id="475" weight="0.963768115942029" />
+      <edge source="CAF" target="COG" id="476" weight="0.952631578947368" />
+      <edge source="CAF" target="GAB" id="477" weight="0.969879518072289" />
+      <edge source="CAF" target="GHA" id="478" weight="0.953703703703704" />
+      <edge source="CAF" target="GNQ" id="479" weight="0.962962962962963" />
+      <edge source="CAF" target="MOZ" id="480" weight="0.954128440366973" />
+      <edge source="CAF" target="NER" id="481" weight="0.957446808510638" />
+      <edge source="CAF" target="PER" id="482" weight="0.959459459459459" />
+      <edge source="CAF" target="TLS" id="483" weight="0.954081632653061" />
+      <edge source="CAF" target="MDG" id="484" weight="0.977272727272727" />
+      <edge source="CHE" target="IRL" id="485" weight="0.9609375" />
+      <edge source="CHE" target="NZL" id="486" weight="0.950520833333333" />
+      <edge source="CHE" target="SWE" id="487" weight="0.96875" />
+      <edge source="CHL" target="COL" id="488" weight="0.955263157894737" />
+      <edge source="CHL" target="CPV" id="489" weight="0.95398773006135" />
+      <edge source="CHL" target="CRI" id="490" weight="0.960526315789474" />
+      <edge source="CHL" target="PRY" id="491" weight="0.955555555555556" />
+      <edge source="CHL" target="URY" id="492" weight="0.971052631578947" />
+      <edge source="CIV" target="COD" id="493" weight="0.960176991150443" />
+      <edge source="CIV" target="MWI" id="494" weight="0.956140350877193" />
+      <edge source="CIV" target="SWZ" id="495" weight="0.959677419354839" />
+      <edge source="CIV" target="DMA" id="496" weight="0.954545454545455" />
+      <edge source="CMR" target="SWZ" id="497" weight="0.96031746031746" />
+      <edge source="COD" target="COG" id="498" weight="0.959459459459459" />
+      <edge source="COD" target="DMA" id="499" weight="0.962686567164179" />
+      <edge source="COD" target="DOM" id="500" weight="0.964285714285714" />
+      <edge source="COD" target="GAB" id="501" weight="0.959459459459459" />
+      <edge source="COD" target="GHA" id="502" weight="0.973913043478261" />
+      <edge source="COD" target="GIN" id="503" weight="0.978070175438597" />
+      <edge source="COD" target="GNB" id="504" weight="0.969026548672566" />
+      <edge source="COD" target="GUY" id="505" weight="0.978070175438597" />
+      <edge source="COD" target="HND" id="506" weight="0.965217391304348" />
+      <edge source="COD" target="JAM" id="507" weight="0.969565217391304" />
+      <edge source="COD" target="KAZ" id="508" weight="0.956140350877193" />
+      <edge source="COD" target="KEN" id="509" weight="0.973913043478261" />
+      <edge source="COD" target="KHM" id="510" weight="0.960176991150443" />
+      <edge source="COD" target="KNA" id="511" weight="0.964788732394366" />
+      <edge source="COD" target="LSO" id="512" weight="0.982456140350877" />
+      <edge source="COD" target="MAR" id="513" weight="0.957547169811321" />
+      <edge source="COD" target="MDG" id="514" weight="0.973214285714286" />
+      <edge source="COD" target="MNG" id="515" weight="0.969565217391304" />
+      <edge source="COD" target="MOZ" id="516" weight="0.965217391304348" />
+      <edge source="COD" target="MRT" id="517" weight="0.981981981981982" />
+      <edge source="COD" target="MWI" id="518" weight="0.972477064220184" />
+      <edge source="COD" target="NAM" id="519" weight="0.969565217391304" />
+      <edge source="COD" target="NER" id="520" weight="0.972727272727273" />
+      <edge source="COD" target="NGA" id="521" weight="0.951327433628319" />
+      <edge source="COD" target="NPL" id="522" weight="0.960869565217391" />
+      <edge source="COD" target="PAN" id="523" weight="0.964912280701754" />
+      <edge source="COD" target="SEN" id="524" weight="0.982142857142857" />
+      <edge source="COD" target="SGP" id="525" weight="0.956521739130435" />
+      <edge source="COD" target="SLE" id="526" weight="0.973214285714286" />
+      <edge source="COD" target="SWZ" id="527" weight="0.959183673469388" />
+      <edge source="COD" target="SYC" id="528" weight="0.961165048543689" />
+      <edge source="COD" target="TGO" id="529" weight="0.962616822429907" />
+      <edge source="COD" target="TTO" id="530" weight="0.972727272727273" />
+      <edge source="COD" target="TZA" id="531" weight="0.981981981981982" />
+      <edge source="COD" target="UGA" id="532" weight="0.951327433628319" />
+      <edge source="COD" target="VCT" id="533" weight="0.969565217391304" />
+      <edge source="COD" target="VNM" id="534" weight="0.963636363636364" />
+      <edge source="COD" target="ZMB" id="535" weight="0.978070175438597" />
+      <edge source="COD" target="COM" id="536" weight="0.975490196078431" />
+      <edge source="COD" target="DJI" id="537" weight="0.969026548672566" />
+      <edge source="COD" target="GTM" id="538" weight="0.965217391304348" />
+      <edge source="COD" target="LAO" id="539" weight="0.964285714285714" />
+      <edge source="COD" target="PER" id="540" weight="0.969565217391304" />
+      <edge source="COD" target="PHL" id="541" weight="0.956521739130435" />
+      <edge source="COD" target="SLV" id="542" weight="0.952173913043478" />
+      <edge source="COD" target="SUR" id="543" weight="0.972477064220184" />
+      <edge source="COD" target="TKM" id="544" weight="0.967105263157895" />
+      <edge source="COG" target="CPV" id="545" weight="0.981818181818182" />
+      <edge source="COG" target="DJI" id="546" weight="0.967592592592593" />
+      <edge source="COG" target="DOM" id="547" weight="0.95045045045045" />
+      <edge source="COG" target="ECU" id="548" weight="0.964912280701754" />
+      <edge source="COG" target="GAB" id="549" weight="0.971264367816092" />
+      <edge source="COG" target="GHA" id="550" weight="0.954128440366973" />
+      <edge source="COG" target="GIN" id="551" weight="0.986607142857143" />
+      <edge source="COG" target="GMB" id="552" weight="0.972477064220184" />
+      <edge source="COG" target="GNB" id="553" weight="0.981132075471698" />
+      <edge source="COG" target="JOR" id="554" weight="0.95045045045045" />
+      <edge source="COG" target="KAZ" id="555" weight="0.959459459459459" />
+      <edge source="COG" target="KEN" id="556" weight="0.960526315789474" />
+      <edge source="COG" target="KGZ" id="557" weight="0.972826086956522" />
+      <edge source="COG" target="LBN" id="558" weight="0.963636363636364" />
+      <edge source="COG" target="MDG" id="559" weight="0.98314606741573" />
+      <edge source="COG" target="MLI" id="560" weight="0.951754385964912" />
+      <edge source="COG" target="MNG" id="561" weight="0.981481481481482" />
+      <edge source="COG" target="MOZ" id="562" weight="0.973684210526316" />
+      <edge source="COG" target="MRT" id="563" weight="0.995049504950495" />
+      <edge source="COG" target="MUS" id="564" weight="0.967889908256881" />
+      <edge source="COG" target="NAM" id="565" weight="0.995495495495496" />
+      <edge source="COG" target="NER" id="566" weight="0.99009900990099" />
+      <edge source="COG" target="NGA" id="567" weight="0.977272727272727" />
+      <edge source="COG" target="NPL" id="568" weight="0.955752212389381" />
+      <edge source="COG" target="PHL" id="569" weight="0.964912280701754" />
+      <edge source="COG" target="SEN" id="570" weight="0.968181818181818" />
+      <edge source="COG" target="SLE" id="571" weight="0.990566037735849" />
+      <edge source="COG" target="SLV" id="572" weight="0.982456140350877" />
+      <edge source="COG" target="STP" id="573" weight="0.958823529411765" />
+      <edge source="COG" target="SWZ" id="574" weight="0.973333333333333" />
+      <edge source="COG" target="TCD" id="575" weight="0.961538461538462" />
+      <edge source="COG" target="THA" id="576" weight="0.973684210526316" />
+      <edge source="COG" target="TKM" id="577" weight="0.986301369863014" />
+      <edge source="COG" target="TZA" id="578" weight="0.968181818181818" />
+      <edge source="COG" target="VCT" id="579" weight="0.973684210526316" />
+      <edge source="COG" target="VEN" id="580" weight="0.950892857142857" />
+      <edge source="COG" target="VNM" id="581" weight="0.954545454545455" />
+      <edge source="COG" target="ZAF" id="582" weight="0.959090909090909" />
+      <edge source="COG" target="ZMB" id="583" weight="0.995535714285714" />
+      <edge source="COG" target="DMA" id="584" weight="0.976190476190476" />
+      <edge source="COG" target="LSO" id="585" weight="0.974489795918367" />
+      <edge source="COG" target="TTO" id="586" weight="0.981651376146789" />
+      <edge source="COL" target="CPV" id="587" weight="0.951807228915663" />
+      <edge source="COL" target="PER" id="588" weight="0.957446808510638" />
+      <edge source="COL" target="PRY" id="589" weight="0.975409836065574" />
+      <edge source="COL" target="TKM" id="590" weight="0.966981132075472" />
+      <edge source="COL" target="TUN" id="591" weight="0.950549450549451" />
+      <edge source="COL" target="URY" id="592" weight="0.968911917098446" />
+      <edge source="COL" target="WSM" id="593" weight="0.952777777777778" />
+      <edge source="COL" target="LSO" id="594" weight="0.951298701298701" />
+      <edge source="COM" target="GMB" id="595" weight="0.977443609022556" />
+      <edge source="COM" target="KEN" id="596" weight="0.950657894736842" />
+      <edge source="COM" target="MDG" id="597" weight="0.963709677419355" />
+      <edge source="COM" target="SYC" id="598" weight="0.966942148760331" />
+      <edge source="COM" target="MOZ" id="599" weight="0.950980392156863" />
+      <edge source="COM" target="MRT" id="600" weight="0.953900709219858" />
+      <edge source="COM" target="SEN" id="601" weight="0.963333333333333" />
+      <edge source="COM" target="TKM" id="602" weight="0.975" />
+      <edge source="CPV" target="DOM" id="603" weight="0.97239263803681" />
+      <edge source="CPV" target="ECU" id="604" weight="0.951515151515152" />
+      <edge source="CPV" target="GHA" id="605" weight="0.95679012345679" />
+      <edge source="CPV" target="GMB" id="606" weight="0.976510067114094" />
+      <edge source="CPV" target="GNB" id="607" weight="0.97741935483871" />
+      <edge source="CPV" target="GUY" id="608" weight="0.96319018404908" />
+      <edge source="CPV" target="MOZ" id="609" weight="0.969135802469136" />
+      <edge source="CPV" target="MRT" id="610" weight="0.970588235294118" />
+      <edge source="CPV" target="MWI" id="611" weight="0.958333333333333" />
+      <edge source="CPV" target="NER" id="612" weight="0.959459459459459" />
+      <edge source="CPV" target="NPL" id="613" weight="0.960606060606061" />
+      <edge source="CPV" target="PER" id="614" weight="0.978395061728395" />
+      <edge source="CPV" target="SEN" id="615" weight="0.968553459119497" />
+      <edge source="CPV" target="SGP" id="616" weight="0.957831325301205" />
+      <edge source="CPV" target="SLV" id="617" weight="0.978915662650602" />
+      <edge source="CPV" target="STP" id="618" weight="0.955555555555556" />
+      <edge source="CPV" target="SWZ" id="619" weight="0.965811965811966" />
+      <edge source="CPV" target="THA" id="620" weight="0.954819277108434" />
+      <edge source="CPV" target="TUN" id="621" weight="0.950617283950617" />
+      <edge source="CPV" target="VCT" id="622" weight="0.966666666666667" />
+      <edge source="CPV" target="ZMB" id="623" weight="0.975308641975309" />
+      <edge source="CPV" target="GAB" id="624" weight="0.975" />
+      <edge source="CPV" target="GIN" id="625" weight="0.963414634146341" />
+      <edge source="CPV" target="LBY" id="626" weight="0.950980392156863" />
+      <edge source="CPV" target="MUS" id="627" weight="0.952229299363057" />
+      <edge source="CPV" target="NAM" id="628" weight="0.97289156626506" />
+      <edge source="CPV" target="PAN" id="629" weight="0.963414634146341" />
+      <edge source="CPV" target="SLE" id="630" weight="0.974025974025974" />
+      <edge source="CPV" target="SYC" id="631" weight="0.959259259259259" />
+      <edge source="CPV" target="URY" id="632" weight="0.963855421686747" />
+      <edge source="CRI" target="URY" id="633" weight="0.963730569948187" />
+      <edge source="CUB" target="IRN" id="634" weight="0.959302325581395" />
+      <edge source="CUB" target="NIC" id="635" weight="0.958333333333333" />
+      <edge source="CUB" target="VEN" id="636" weight="0.96505376344086" />
+      <edge source="CYP" target="IRL" id="637" weight="0.956185567010309" />
+      <edge source="CYP" target="MDA" id="638" weight="0.95906432748538" />
+      <edge source="CYP" target="MLT" id="639" weight="0.981958762886598" />
+      <edge source="CYP" target="SMR" id="640" weight="0.973958333333333" />
+      <edge source="CZE" target="DEU" id="641" weight="0.981958762886598" />
+      <edge source="CZE" target="DNK" id="642" weight="0.981865284974093" />
+      <edge source="CZE" target="ESP" id="643" weight="0.963917525773196" />
+      <edge source="CZE" target="EST" id="644" weight="0.966494845360825" />
+      <edge source="CZE" target="GRC" id="645" weight="0.956185567010309" />
+      <edge source="CZE" target="HRV" id="646" weight="0.974226804123711" />
+      <edge source="CZE" target="HUN" id="647" weight="0.961340206185567" />
+      <edge source="CZE" target="ITA" id="648" weight="0.974226804123711" />
+      <edge source="CZE" target="LTU" id="649" weight="0.979381443298969" />
+      <edge source="CZE" target="LUX" id="650" weight="0.966494845360825" />
+      <edge source="CZE" target="LVA" id="651" weight="0.979381443298969" />
+      <edge source="CZE" target="MNE" id="652" weight="0.969072164948454" />
+      <edge source="CZE" target="NLD" id="653" weight="0.961139896373057" />
+      <edge source="CZE" target="POL" id="654" weight="0.987046632124352" />
+      <edge source="CZE" target="PRT" id="655" weight="0.958762886597938" />
+      <edge source="CZE" target="ROU" id="656" weight="0.979381443298969" />
+      <edge source="CZE" target="SVK" id="657" weight="0.986842105263158" />
+      <edge source="CZE" target="SVN" id="658" weight="0.968586387434555" />
+      <edge source="DEU" target="DNK" id="659" weight="0.989637305699482" />
+      <edge source="DEU" target="ESP" id="660" weight="0.97680412371134" />
+      <edge source="DEU" target="EST" id="661" weight="0.969072164948454" />
+      <edge source="DEU" target="GRC" id="662" weight="0.963917525773196" />
+      <edge source="DEU" target="HRV" id="663" weight="0.97680412371134" />
+      <edge source="DEU" target="ISL" id="664" weight="0.960526315789474" />
+      <edge source="DEU" target="ITA" id="665" weight="0.97680412371134" />
+      <edge source="DEU" target="LTU" id="666" weight="0.971649484536082" />
+      <edge source="DEU" target="LUX" id="667" weight="0.974226804123711" />
+      <edge source="DEU" target="LVA" id="668" weight="0.966494845360825" />
+      <edge source="DEU" target="MKD" id="669" weight="0.956185567010309" />
+      <edge source="DEU" target="MNE" id="670" weight="0.97680412371134" />
+      <edge source="DEU" target="NLD" id="671" weight="0.968911917098446" />
+      <edge source="DEU" target="POL" id="672" weight="0.968911917098446" />
+      <edge source="DEU" target="PRT" id="673" weight="0.971649484536082" />
+      <edge source="DEU" target="ROU" id="674" weight="0.971649484536082" />
+      <edge source="DEU" target="SVK" id="675" weight="0.978947368421053" />
+      <edge source="DEU" target="SVN" id="676" weight="0.976439790575916" />
+      <edge source="DJI" target="GMB" id="677" weight="0.983552631578947" />
+      <edge source="DJI" target="JOR" id="678" weight="0.954285714285714" />
+      <edge source="DJI" target="LSO" id="679" weight="0.966216216216216" />
+      <edge source="DJI" target="MAR" id="680" weight="0.975155279503106" />
+      <edge source="DJI" target="MDG" id="681" weight="0.960144927536232" />
+      <edge source="DJI" target="MOZ" id="682" weight="0.96242774566474" />
+      <edge source="DJI" target="MRT" id="683" weight="0.973684210526316" />
+      <edge source="DJI" target="MUS" id="684" weight="0.951807228915663" />
+      <edge source="DJI" target="MYS" id="685" weight="0.952513966480447" />
+      <edge source="DJI" target="NER" id="686" weight="0.965986394557823" />
+      <edge source="DJI" target="SLE" id="687" weight="0.971518987341772" />
+      <edge source="DJI" target="TZA" id="688" weight="0.951515151515152" />
+      <edge source="DJI" target="YEM" id="689" weight="0.96551724137931" />
+      <edge source="DJI" target="ZMB" id="690" weight="0.963414634146341" />
+      <edge source="DMA" target="DOM" id="691" weight="0.98" />
+      <edge source="DMA" target="ECU" id="692" weight="0.967532467532468" />
+      <edge source="DMA" target="GAB" id="693" weight="0.979452054794521" />
+      <edge source="DMA" target="GRD" id="694" weight="0.968253968253968" />
+      <edge source="DMA" target="GTM" id="695" weight="0.961038961038961" />
+      <edge source="DMA" target="GUY" id="696" weight="0.974025974025974" />
+      <edge source="DMA" target="HND" id="697" weight="0.961038961038961" />
+      <edge source="DMA" target="JAM" id="698" weight="0.987012987012987" />
+      <edge source="DMA" target="JOR" id="699" weight="0.967105263157895" />
+      <edge source="DMA" target="KAZ" id="700" weight="0.967105263157895" />
+      <edge source="DMA" target="KEN" id="701" weight="0.987012987012987" />
+      <edge source="DMA" target="KGZ" id="702" weight="0.985915492957746" />
+      <edge source="DMA" target="KNA" id="703" weight="0.975806451612903" />
+      <edge source="DMA" target="LAO" id="704" weight="0.973684210526316" />
+      <edge source="DMA" target="LBN" id="705" weight="0.953333333333333" />
+      <edge source="DMA" target="LCA" id="706" weight="0.974025974025974" />
+      <edge source="DMA" target="MNG" id="707" weight="0.993506493506494" />
+      <edge source="DMA" target="MOZ" id="708" weight="0.987012987012987" />
+      <edge source="DMA" target="NAM" id="709" weight="0.987012987012987" />
+      <edge source="DMA" target="NIC" id="710" weight="0.967532467532468" />
+      <edge source="DMA" target="PAN" id="711" weight="0.974025974025974" />
+      <edge source="DMA" target="PER" id="712" weight="0.980519480519481" />
+      <edge source="DMA" target="RWA" id="713" weight="0.975409836065574" />
+      <edge source="DMA" target="SDN" id="714" weight="0.954545454545455" />
+      <edge source="DMA" target="SGP" id="715" weight="0.961038961038961" />
+      <edge source="DMA" target="SLB" id="716" weight="0.952702702702703" />
+      <edge source="DMA" target="SLV" id="717" weight="0.961038961038961" />
+      <edge source="DMA" target="SUR" id="718" weight="0.986666666666667" />
+      <edge source="DMA" target="TTO" id="719" weight="0.98" />
+      <edge source="DMA" target="TZA" id="720" weight="0.980519480519481" />
+      <edge source="DMA" target="UGA" id="721" weight="0.972222222222222" />
+      <edge source="DMA" target="VCT" id="722" weight="0.980519480519481" />
+      <edge source="DMA" target="ZMB" id="723" weight="0.980519480519481" />
+      <edge source="DMA" target="GHA" id="724" weight="0.954545454545455" />
+      <edge source="DMA" target="GMB" id="725" weight="0.979166666666667" />
+      <edge source="DMA" target="KHM" id="726" weight="0.986486486486487" />
+      <edge source="DMA" target="MRT" id="727" weight="0.980519480519481" />
+      <edge source="DMA" target="SLE" id="728" weight="0.986666666666667" />
+      <edge source="DMA" target="STP" id="729" weight="0.978571428571429" />
+      <edge source="DMA" target="SWZ" id="730" weight="0.992424242424242" />
+      <edge source="DNK" target="ESP" id="731" weight="0.976683937823834" />
+      <edge source="DNK" target="EST" id="732" weight="0.979274611398964" />
+      <edge source="DNK" target="GRC" id="733" weight="0.963730569948187" />
+      <edge source="DNK" target="HRV" id="734" weight="0.987046632124352" />
+      <edge source="DNK" target="HUN" id="735" weight="0.953367875647668" />
+      <edge source="DNK" target="ISL" id="736" weight="0.96031746031746" />
+      <edge source="DNK" target="ITA" id="737" weight="0.981865284974093" />
+      <edge source="DNK" target="LTU" id="738" weight="0.981865284974093" />
+      <edge source="DNK" target="LUX" id="739" weight="0.984455958549223" />
+      <edge source="DNK" target="LVA" id="740" weight="0.976683937823834" />
+      <edge source="DNK" target="MKD" id="741" weight="0.955958549222798" />
+      <edge source="DNK" target="MNE" id="742" weight="0.976683937823834" />
+      <edge source="DNK" target="NLD" id="743" weight="0.96875" />
+      <edge source="DNK" target="POL" id="744" weight="0.979166666666667" />
+      <edge source="DNK" target="PRT" id="745" weight="0.971502590673575" />
+      <edge source="DNK" target="ROU" id="746" weight="0.981865284974093" />
+      <edge source="DNK" target="SVK" id="747" weight="0.989417989417989" />
+      <edge source="DNK" target="SVN" id="748" weight="0.986842105263158" />
+      <edge source="DOM" target="GAB" id="749" weight="0.956310679611651" />
+      <edge source="DOM" target="GRD" id="750" weight="0.955056179775281" />
+      <edge source="DOM" target="KNA" id="751" weight="0.966346153846154" />
+      <edge source="DOM" target="LCA" id="752" weight="0.962209302325581" />
+      <edge source="DOM" target="MDG" id="753" weight="0.956834532374101" />
+      <edge source="DOM" target="MNG" id="754" weight="0.96" />
+      <edge source="DOM" target="PER" id="755" weight="0.953296703296703" />
+      <edge source="DOM" target="SWZ" id="756" weight="0.955284552845528" />
+      <edge source="DOM" target="TKM" id="757" weight="0.966666666666667" />
+      <edge source="DOM" target="TLS" id="758" weight="0.971337579617834" />
+      <edge source="DOM" target="TTO" id="759" weight="0.957142857142857" />
+      <edge source="DOM" target="ZMB" id="760" weight="0.952662721893491" />
+      <edge source="DOM" target="GMB" id="761" weight="0.954248366013072" />
+      <edge source="DOM" target="GNB" id="762" weight="0.955974842767296" />
+      <edge source="DOM" target="LSO" id="763" weight="0.96" />
+      <edge source="DOM" target="MRT" id="764" weight="0.951612903225806" />
+      <edge source="DOM" target="SLE" id="765" weight="0.963414634146341" />
+      <edge source="DZA" target="JOR" id="766" weight="0.952380952380952" />
+      <edge source="DZA" target="TZA" id="767" weight="0.950867052023121" />
+      <edge source="ECU" target="GAB" id="768" weight="0.957142857142857" />
+      <edge source="ECU" target="GRD" id="769" weight="0.961538461538462" />
+      <edge source="ECU" target="KNA" id="770" weight="0.959090909090909" />
+      <edge source="ECU" target="MDG" id="771" weight="0.950704225352113" />
+      <edge source="ECU" target="MNG" id="772" weight="0.950549450549451" />
+      <edge source="ECU" target="NER" id="773" weight="0.955414012738854" />
+      <edge source="ECU" target="SLV" id="774" weight="0.952631578947368" />
+      <edge source="ECU" target="TKM" id="775" weight="0.957547169811321" />
+      <edge source="ECU" target="TZA" id="776" weight="0.950581395348837" />
+      <edge source="ECU" target="GMB" id="777" weight="0.953125" />
+      <edge source="ERI" target="GAB" id="778" weight="0.975903614457831" />
+      <edge source="ERI" target="MDG" id="779" weight="0.987903225806452" />
+      <edge source="ERI" target="SWZ" id="780" weight="0.952380952380952" />
+      <edge source="ESP" target="EST" id="781" weight="0.97680412371134" />
+      <edge source="ESP" target="FIN" id="782" weight="0.958762886597938" />
+      <edge source="ESP" target="GRC" id="783" weight="0.981958762886598" />
+      <edge source="ESP" target="HRV" id="784" weight="0.984536082474227" />
+      <edge source="ESP" target="ISL" id="785" weight="0.984210526315789" />
+      <edge source="ESP" target="ITA" id="786" weight="0.969072164948454" />
+      <edge source="ESP" target="LTU" id="787" weight="0.963917525773196" />
+      <edge source="ESP" target="LUX" id="788" weight="0.97680412371134" />
+      <edge source="ESP" target="LVA" id="789" weight="0.963917525773196" />
+      <edge source="ESP" target="MKD" id="790" weight="0.974226804123711" />
+      <edge source="ESP" target="MNE" id="791" weight="0.989690721649485" />
+      <edge source="ESP" target="NLD" id="792" weight="0.966321243523316" />
+      <edge source="ESP" target="NOR" id="793" weight="0.961139896373057" />
+      <edge source="ESP" target="POL" id="794" weight="0.961139896373057" />
+      <edge source="ESP" target="PRT" id="795" weight="0.989690721649485" />
+      <edge source="ESP" target="ROU" id="796" weight="0.969072164948454" />
+      <edge source="ESP" target="SVK" id="797" weight="0.976315789473684" />
+      <edge source="ESP" target="SVN" id="798" weight="0.984293193717278" />
+      <edge source="EST" target="GRC" id="799" weight="0.969072164948454" />
+      <edge source="EST" target="HRV" id="800" weight="0.981958762886598" />
+      <edge source="EST" target="ISL" id="801" weight="0.965789473684211" />
+      <edge source="EST" target="ITA" id="802" weight="0.966494845360825" />
+      <edge source="EST" target="LTU" id="803" weight="0.97680412371134" />
+      <edge source="EST" target="LUX" id="804" weight="0.979381443298969" />
+      <edge source="EST" target="LVA" id="805" weight="0.981958762886598" />
+      <edge source="EST" target="MKD" id="806" weight="0.951030927835051" />
+      <edge source="EST" target="MNE" id="807" weight="0.97680412371134" />
+      <edge source="EST" target="NLD" id="808" weight="0.958549222797927" />
+      <edge source="EST" target="POL" id="809" weight="0.979274611398964" />
+      <edge source="EST" target="PRT" id="810" weight="0.971649484536082" />
+      <edge source="EST" target="ROU" id="811" weight="0.97680412371134" />
+      <edge source="EST" target="SVK" id="812" weight="0.978947368421053" />
+      <edge source="EST" target="SVN" id="813" weight="0.986910994764398" />
+      <edge source="ETH" target="TKM" id="814" weight="0.971153846153846" />
+      <edge source="FIN" target="GRC" id="815" weight="0.956185567010309" />
+      <edge source="FIN" target="ISL" id="816" weight="0.971052631578947" />
+      <edge source="FIN" target="JPN" id="817" weight="0.958762886597938" />
+      <edge source="FIN" target="MKD" id="818" weight="0.974226804123711" />
+      <edge source="FIN" target="MNE" id="819" weight="0.95360824742268" />
+      <edge source="FIN" target="NLD" id="820" weight="0.955958549222798" />
+      <edge source="FIN" target="SWE" id="821" weight="0.95360824742268" />
+      <edge source="GAB" target="GHA" id="822" weight="0.956310679611651" />
+      <edge source="GAB" target="GIN" id="823" weight="0.975728155339806" />
+      <edge source="GAB" target="GMB" id="824" weight="0.978947368421053" />
+      <edge source="GAB" target="GNQ" id="825" weight="0.971910112359551" />
+      <edge source="GAB" target="GRD" id="826" weight="0.966666666666667" />
+      <edge source="GAB" target="GUY" id="827" weight="0.961904761904762" />
+      <edge source="GAB" target="JOR" id="828" weight="0.961165048543689" />
+      <edge source="GAB" target="KAZ" id="829" weight="0.955882352941177" />
+      <edge source="GAB" target="KEN" id="830" weight="0.971428571428571" />
+      <edge source="GAB" target="LBN" id="831" weight="0.965686274509804" />
+      <edge source="GAB" target="LCA" id="832" weight="0.97" />
+      <edge source="GAB" target="LKA" id="833" weight="0.965686274509804" />
+      <edge source="GAB" target="LSO" id="834" weight="0.965346534653465" />
+      <edge source="GAB" target="MAR" id="835" weight="0.963541666666667" />
+      <edge source="GAB" target="MDG" id="836" weight="0.978494623655914" />
+      <edge source="GAB" target="MDV" id="837" weight="0.95360824742268" />
+      <edge source="GAB" target="MLI" id="838" weight="0.951923076923077" />
+      <edge source="GAB" target="MNG" id="839" weight="0.985148514851485" />
+      <edge source="GAB" target="MOZ" id="840" weight="0.985576923076923" />
+      <edge source="GAB" target="MRT" id="841" weight="0.969387755102041" />
+      <edge source="GAB" target="MUS" id="842" weight="0.970873786407767" />
+      <edge source="GAB" target="NAM" id="843" weight="0.980582524271845" />
+      <edge source="GAB" target="NER" id="844" weight="0.978260869565217" />
+      <edge source="GAB" target="NPL" id="845" weight="0.976190476190476" />
+      <edge source="GAB" target="PER" id="846" weight="0.965346534653465" />
+      <edge source="GAB" target="SEN" id="847" weight="0.980392156862745" />
+      <edge source="GAB" target="SGP" id="848" weight="0.952380952380952" />
+      <edge source="GAB" target="SLE" id="849" weight="0.98469387755102" />
+      <edge source="GAB" target="STP" id="850" weight="0.982142857142857" />
+      <edge source="GAB" target="SWZ" id="851" weight="0.980263157894737" />
+      <edge source="GAB" target="SYC" id="852" weight="0.977777777777778" />
+      <edge source="GAB" target="TCD" id="853" weight="0.964285714285714" />
+      <edge source="GAB" target="TKM" id="854" weight="0.97887323943662" />
+      <edge source="GAB" target="TTO" id="855" weight="0.975728155339806" />
+      <edge source="GAB" target="TZA" id="856" weight="0.971428571428571" />
+      <edge source="GAB" target="UGA" id="857" weight="0.956043956043956" />
+      <edge source="GAB" target="VCT" id="858" weight="0.975961538461538" />
+      <edge source="GAB" target="ZMB" id="859" weight="0.975490196078431" />
+      <edge source="GAB" target="GNB" id="860" weight="0.989473684210526" />
+      <edge source="GAB" target="JAM" id="861" weight="0.971428571428571" />
+      <edge source="GAB" target="KHM" id="862" weight="0.955" />
+      <edge source="GAB" target="LAO" id="863" weight="0.955882352941177" />
+      <edge source="GAB" target="SLV" id="864" weight="0.961904761904762" />
+      <edge source="GAB" target="SUR" id="865" weight="0.98019801980198" />
+      <edge source="GBR" target="LTU" id="866" weight="0.95360824742268" />
+      <edge source="GEO" target="MKD" id="867" weight="0.954301075268817" />
+      <edge source="GHA" target="GMB" id="868" weight="0.960526315789474" />
+      <edge source="GHA" target="GRD" id="869" weight="0.967032967032967" />
+      <edge source="GHA" target="LSO" id="870" weight="0.970198675496689" />
+      <edge source="GHA" target="MDG" id="871" weight="0.957446808510638" />
+      <edge source="GHA" target="SLE" id="872" weight="0.950617283950617" />
+      <edge source="GHA" target="STP" id="873" weight="0.952054794520548" />
+      <edge source="GHA" target="SWZ" id="874" weight="0.954545454545455" />
+      <edge source="GIN" target="GMB" id="875" weight="0.974193548387097" />
+      <edge source="GIN" target="GNB" id="876" weight="0.984472049689441" />
+      <edge source="GIN" target="MAR" id="877" weight="0.961309523809524" />
+      <edge source="GIN" target="MDG" id="878" weight="0.971223021582734" />
+      <edge source="GIN" target="MNG" id="879" weight="0.96551724137931" />
+      <edge source="GIN" target="MOZ" id="880" weight="0.986111111111111" />
+      <edge source="GIN" target="MRT" id="881" weight="0.990384615384615" />
+      <edge source="GIN" target="MUS" id="882" weight="0.959537572254335" />
+      <edge source="GIN" target="NER" id="883" weight="0.974193548387097" />
+      <edge source="GIN" target="NPL" id="884" weight="0.96195652173913" />
+      <edge source="GIN" target="SEN" id="885" weight="0.957386363636364" />
+      <edge source="GIN" target="SGP" id="886" weight="0.951351351351351" />
+      <edge source="GIN" target="SLE" id="887" weight="0.984567901234568" />
+      <edge source="GIN" target="STP" id="888" weight="0.959459459459459" />
+      <edge source="GIN" target="TUN" id="889" weight="0.96" />
+      <edge source="GIN" target="TZA" id="890" weight="0.970238095238095" />
+      <edge source="GIN" target="VCT" id="891" weight="0.969613259668508" />
+      <edge source="GIN" target="ZMB" id="892" weight="0.979651162790698" />
+      <edge source="GIN" target="LSO" id="893" weight="0.976973684210526" />
+      <edge source="GIN" target="NAM" id="894" weight="0.980978260869565" />
+      <edge source="GIN" target="TTO" id="895" weight="0.965116279069767" />
+      <edge source="GMB" target="GNB" id="896" weight="0.973509933774834" />
+      <edge source="GMB" target="GUY" id="897" weight="0.971337579617834" />
+      <edge source="GMB" target="LCA" id="898" weight="0.976973684210526" />
+      <edge source="GMB" target="MAR" id="899" weight="0.952702702702703" />
+      <edge source="GMB" target="MOZ" id="900" weight="0.974522292993631" />
+      <edge source="GMB" target="MRT" id="901" weight="0.985611510791367" />
+      <edge source="GMB" target="MUS" id="902" weight="0.953333333333333" />
+      <edge source="GMB" target="NAM" id="903" weight="0.980891719745223" />
+      <edge source="GMB" target="NGA" id="904" weight="0.967105263157895" />
+      <edge source="GMB" target="PER" id="905" weight="0.952229299363057" />
+      <edge source="GMB" target="SEN" id="906" weight="0.993464052287582" />
+      <edge source="GMB" target="SLE" id="907" weight="0.986394557823129" />
+      <edge source="GMB" target="SLV" id="908" weight="0.962025316455696" />
+      <edge source="GMB" target="STP" id="909" weight="0.95703125" />
+      <edge source="GMB" target="SWZ" id="910" weight="0.972972972972973" />
+      <edge source="GMB" target="SYC" id="911" weight="0.953488372093023" />
+      <edge source="GMB" target="TUN" id="912" weight="0.954248366013072" />
+      <edge source="GMB" target="TZA" id="913" weight="0.969798657718121" />
+      <edge source="GMB" target="URY" id="914" weight="0.952830188679245" />
+      <edge source="GMB" target="VCT" id="915" weight="0.977848101265823" />
+      <edge source="GMB" target="ZMB" id="916" weight="0.974358974358974" />
+      <edge source="GMB" target="GRD" id="917" weight="0.976190476190476" />
+      <edge source="GMB" target="JOR" id="918" weight="0.951923076923077" />
+      <edge source="GMB" target="MDG" id="919" weight="0.975806451612903" />
+      <edge source="GMB" target="MYS" id="920" weight="0.95625" />
+      <edge source="GMB" target="NER" id="921" weight="0.982517482517482" />
+      <edge source="GMB" target="NPL" id="922" weight="0.952830188679245" />
+      <edge source="GNB" target="GUY" id="923" weight="0.953125" />
+      <edge source="GNB" target="MOZ" id="924" weight="0.984472049689441" />
+      <edge source="GNB" target="MRT" id="925" weight="0.983221476510067" />
+      <edge source="GNB" target="NAM" id="926" weight="0.987730061349693" />
+      <edge source="GNB" target="SEN" id="927" weight="0.967948717948718" />
+      <edge source="GNB" target="SGP" id="928" weight="0.957055214723926" />
+      <edge source="GNB" target="ZMB" id="929" weight="0.975308641975309" />
+      <edge source="GNB" target="KEN" id="930" weight="0.953125" />
+      <edge source="GNB" target="LKA" id="931" weight="0.950920245398773" />
+      <edge source="GNB" target="MAR" id="932" weight="0.953947368421053" />
+      <edge source="GNB" target="NER" id="933" weight="0.976973684210526" />
+      <edge source="GNB" target="NGA" id="934" weight="0.953125" />
+      <edge source="GNB" target="STP" id="935" weight="0.970802919708029" />
+      <edge source="GNB" target="TUN" id="936" weight="0.958860759493671" />
+      <edge source="GRC" target="HRV" id="937" weight="0.971649484536082" />
+      <edge source="GRC" target="ISL" id="938" weight="0.971052631578947" />
+      <edge source="GRC" target="ITA" id="939" weight="0.966494845360825" />
+      <edge source="GRC" target="LTU" id="940" weight="0.956185567010309" />
+      <edge source="GRC" target="LUX" id="941" weight="0.974226804123711" />
+      <edge source="GRC" target="LVA" id="942" weight="0.961340206185567" />
+      <edge source="GRC" target="MKD" id="943" weight="0.966494845360825" />
+      <edge source="GRC" target="MNE" id="944" weight="0.987113402061856" />
+      <edge source="GRC" target="NLD" id="945" weight="0.958549222797927" />
+      <edge source="GRC" target="POL" id="946" weight="0.958549222797927" />
+      <edge source="GRC" target="PRT" id="947" weight="0.981958762886598" />
+      <edge source="GRC" target="ROU" id="948" weight="0.966494845360825" />
+      <edge source="GRC" target="SVK" id="949" weight="0.968421052631579" />
+      <edge source="GRC" target="SVN" id="950" weight="0.976439790575916" />
+      <edge source="GRD" target="GUY" id="951" weight="0.972527472527473" />
+      <edge source="GRD" target="JAM" id="952" weight="0.978021978021978" />
+      <edge source="GRD" target="KEN" id="953" weight="0.972222222222222" />
+      <edge source="GRD" target="KNA" id="954" weight="0.984126984126984" />
+      <edge source="GRD" target="LCA" id="955" weight="0.977777777777778" />
+      <edge source="GRD" target="LSO" id="956" weight="0.970930232558139" />
+      <edge source="GRD" target="NAM" id="957" weight="0.956043956043956" />
+      <edge source="GRD" target="NGA" id="958" weight="0.960674157303371" />
+      <edge source="GRD" target="PAN" id="959" weight="0.950549450549451" />
+      <edge source="GRD" target="PER" id="960" weight="0.961538461538462" />
+      <edge source="GRD" target="SGP" id="961" weight="0.950549450549451" />
+      <edge source="GRD" target="SLV" id="962" weight="0.967032967032967" />
+      <edge source="GRD" target="SUR" id="963" weight="0.955056179775281" />
+      <edge source="GRD" target="THA" id="964" weight="0.972527472527473" />
+      <edge source="GRD" target="TTO" id="965" weight="0.988636363636364" />
+      <edge source="GRD" target="TZA" id="966" weight="0.967032967032967" />
+      <edge source="GRD" target="VCT" id="967" weight="0.978021978021978" />
+      <edge source="GRD" target="ZMB" id="968" weight="0.971264367816092" />
+      <edge source="GRD" target="MUS" id="969" weight="0.961111111111111" />
+      <edge source="GRD" target="PHL" id="970" weight="0.972527472527473" />
+      <edge source="GRD" target="SLE" id="971" weight="0.987951807228916" />
+      <edge source="GRD" target="SWZ" id="972" weight="0.977941176470588" />
+      <edge source="GTM" target="HND" id="973" weight="0.952380952380952" />
+      <edge source="GTM" target="SWZ" id="974" weight="0.955645161290323" />
+      <edge source="GUY" target="JAM" id="975" weight="0.956756756756757" />
+      <edge source="GUY" target="KNA" id="976" weight="0.957943925233645" />
+      <edge source="GUY" target="LCA" id="977" weight="0.974137931034483" />
+      <edge source="GUY" target="MDV" id="978" weight="0.963068181818182" />
+      <edge source="GUY" target="MOZ" id="979" weight="0.952513966480447" />
+      <edge source="GUY" target="MRT" id="980" weight="0.971337579617834" />
+      <edge source="GUY" target="SYC" id="981" weight="0.962962962962963" />
+      <edge source="GUY" target="TTO" id="982" weight="0.957142857142857" />
+      <edge source="GUY" target="VCT" id="983" weight="0.953804347826087" />
+      <edge source="GUY" target="MDG" id="984" weight="0.957746478873239" />
+      <edge source="GUY" target="SWZ" id="985" weight="0.955645161290323" />
+      <edge source="HND" target="SWZ" id="986" weight="0.96" />
+      <edge source="HRV" target="HUN" id="987" weight="0.951030927835051" />
+      <edge source="HRV" target="ISL" id="988" weight="0.968421052631579" />
+      <edge source="HRV" target="ITA" id="989" weight="0.974226804123711" />
+      <edge source="HRV" target="LTU" id="990" weight="0.979381443298969" />
+      <edge source="HRV" target="LUX" id="991" weight="0.981958762886598" />
+      <edge source="HRV" target="LVA" id="992" weight="0.979381443298969" />
+      <edge source="HRV" target="MKD" id="993" weight="0.963917525773196" />
+      <edge source="HRV" target="MNE" id="994" weight="0.984536082474227" />
+      <edge source="HRV" target="NLD" id="995" weight="0.961139896373057" />
+      <edge source="HRV" target="POL" id="996" weight="0.976683937823834" />
+      <edge source="HRV" target="PRT" id="997" weight="0.979381443298969" />
+      <edge source="HRV" target="ROU" id="998" weight="0.979381443298969" />
+      <edge source="HRV" target="SVK" id="999" weight="0.992105263157895" />
+      <edge source="HRV" target="SVN" id="1000" weight="0.989528795811518" />
+      <edge source="HUN" target="ITA" id="1001" weight="0.961340206185567" />
+      <edge source="HUN" target="LTU" id="1002" weight="0.961340206185567" />
+      <edge source="HUN" target="LVA" id="1003" weight="0.961340206185567" />
+      <edge source="HUN" target="POL" id="1004" weight="0.974093264248705" />
+      <edge source="HUN" target="ROU" id="1005" weight="0.956185567010309" />
+      <edge source="HUN" target="SVK" id="1006" weight="0.963157894736842" />
+      <edge source="IDN" target="IRQ" id="1007" weight="0.951612903225806" />
+      <edge source="IDN" target="LAO" id="1008" weight="0.96448087431694" />
+      <edge source="IDN" target="MAR" id="1009" weight="0.954545454545455" />
+      <edge source="IDN" target="MDG" id="1010" weight="0.954545454545455" />
+      <edge source="IDN" target="MUS" id="1011" weight="0.951977401129944" />
+      <edge source="IDN" target="TKM" id="1012" weight="0.957547169811321" />
+      <edge source="IDN" target="VNM" id="1013" weight="0.956284153005464" />
+      <edge source="IRL" target="MDA" id="1014" weight="0.953216374269006" />
+      <edge source="IRL" target="MLT" id="1015" weight="0.969072164948454" />
+      <edge source="IRL" target="NZL" id="1016" weight="0.979381443298969" />
+      <edge source="IRL" target="SMR" id="1017" weight="0.9765625" />
+      <edge source="IRL" target="SWE" id="1018" weight="0.961340206185567" />
+      <edge source="IRN" target="SYR" id="1019" weight="0.967320261437909" />
+      <edge source="IRQ" target="JOR" id="1020" weight="0.955801104972376" />
+      <edge source="IRQ" target="TZA" id="1021" weight="0.954819277108434" />
+      <edge source="ISL" target="ITA" id="1022" weight="0.957894736842105" />
+      <edge source="ISL" target="LUX" id="1023" weight="0.965789473684211" />
+      <edge source="ISL" target="MKD" id="1024" weight="0.973684210526316" />
+      <edge source="ISL" target="MNE" id="1025" weight="0.978947368421053" />
+      <edge source="ISL" target="NLD" id="1026" weight="0.968253968253968" />
+      <edge source="ISL" target="NOR" id="1027" weight="0.955263157894737" />
+      <edge source="ISL" target="PRT" id="1028" weight="0.973684210526316" />
+      <edge source="ISL" target="ROU" id="1029" weight="0.952631578947368" />
+      <edge source="ISL" target="SVK" id="1030" weight="0.96031746031746" />
+      <edge source="ISL" target="SVN" id="1031" weight="0.973684210526316" />
+      <edge source="ITA" target="LTU" id="1032" weight="0.974226804123711" />
+      <edge source="ITA" target="LUX" id="1033" weight="0.97680412371134" />
+      <edge source="ITA" target="LVA" id="1034" weight="0.974226804123711" />
+      <edge source="ITA" target="MKD" id="1035" weight="0.95360824742268" />
+      <edge source="ITA" target="MNE" id="1036" weight="0.979381443298969" />
+      <edge source="ITA" target="NLD" id="1037" weight="0.966321243523316" />
+      <edge source="ITA" target="POL" id="1038" weight="0.976683937823834" />
+      <edge source="ITA" target="PRT" id="1039" weight="0.969072164948454" />
+      <edge source="ITA" target="ROU" id="1040" weight="0.979381443298969" />
+      <edge source="ITA" target="SVK" id="1041" weight="0.984210526315789" />
+      <edge source="ITA" target="SVN" id="1042" weight="0.979057591623037" />
+      <edge source="JAM" target="KNA" id="1043" weight="0.986238532110092" />
+      <edge source="JAM" target="LCA" id="1044" weight="0.97752808988764" />
+      <edge source="JAM" target="LSO" id="1045" weight="0.973856209150327" />
+      <edge source="JAM" target="MDV" id="1046" weight="0.958563535911602" />
+      <edge source="JAM" target="MNG" id="1047" weight="0.953038674033149" />
+      <edge source="JAM" target="PER" id="1048" weight="0.951871657754011" />
+      <edge source="JAM" target="SEN" id="1049" weight="0.952777777777778" />
+      <edge source="JAM" target="SWZ" id="1050" weight="0.968" />
+      <edge source="JAM" target="SYC" id="1051" weight="0.953237410071942" />
+      <edge source="JAM" target="TTO" id="1052" weight="0.977272727272727" />
+      <edge source="JAM" target="URY" id="1053" weight="0.952879581151832" />
+      <edge source="JAM" target="VCT" id="1054" weight="0.970744680851064" />
+      <edge source="JAM" target="ZMB" id="1055" weight="0.963068181818182" />
+      <edge source="JAM" target="MDG" id="1056" weight="0.958041958041958" />
+      <edge source="JOR" target="KEN" id="1057" weight="0.956043956043956" />
+      <edge source="JOR" target="KGZ" id="1058" weight="0.954861111111111" />
+      <edge source="JOR" target="LBN" id="1059" weight="0.969613259668508" />
+      <edge source="JOR" target="MAR" id="1060" weight="0.961988304093567" />
+      <edge source="JOR" target="MDG" id="1061" weight="0.960714285714286" />
+      <edge source="JOR" target="MRT" id="1062" weight="0.958064516129032" />
+      <edge source="JOR" target="MYS" id="1063" weight="0.954787234042553" />
+      <edge source="JOR" target="SOM" id="1064" weight="0.976744186046512" />
+      <edge source="JOR" target="SWZ" id="1065" weight="0.962809917355372" />
+      <edge source="JOR" target="SYC" id="1066" weight="0.962962962962963" />
+      <edge source="JOR" target="TJK" id="1067" weight="0.950657894736842" />
+      <edge source="JOR" target="TZA" id="1068" weight="0.967647058823529" />
+      <edge source="JOR" target="UGA" id="1069" weight="0.955128205128205" />
+      <edge source="JOR" target="LAO" id="1070" weight="0.952247191011236" />
+      <edge source="JPN" target="MKD" id="1071" weight="0.963917525773196" />
+      <edge source="KAZ" target="KEN" id="1072" weight="0.951977401129944" />
+      <edge source="KAZ" target="KGZ" id="1073" weight="0.962068965517241" />
+      <edge source="KAZ" target="LBN" id="1074" weight="0.952247191011236" />
+      <edge source="KAZ" target="NER" id="1075" weight="0.961290322580645" />
+      <edge source="KAZ" target="TKM" id="1076" weight="0.990476190476191" />
+      <edge source="KAZ" target="TZA" id="1077" weight="0.955357142857143" />
+      <edge source="KAZ" target="UZB" id="1078" weight="0.963235294117647" />
+      <edge source="KAZ" target="MDG" id="1079" weight="0.971428571428571" />
+      <edge source="KAZ" target="SUR" id="1080" weight="0.975903614457831" />
+      <edge source="KAZ" target="SYC" id="1081" weight="0.960144927536232" />
+      <edge source="KEN" target="KGZ" id="1082" weight="0.954225352112676" />
+      <edge source="KEN" target="LAO" id="1083" weight="0.957627118644068" />
+      <edge source="KEN" target="LBN" id="1084" weight="0.952247191011236" />
+      <edge source="KEN" target="LKA" id="1085" weight="0.950549450549451" />
+      <edge source="KEN" target="LSO" id="1086" weight="0.970394736842105" />
+      <edge source="KEN" target="MDG" id="1087" weight="0.982517482517482" />
+      <edge source="KEN" target="MLI" id="1088" weight="0.956521739130435" />
+      <edge source="KEN" target="MNG" id="1089" weight="0.957142857142857" />
+      <edge source="KEN" target="MOZ" id="1090" weight="0.958333333333333" />
+      <edge source="KEN" target="MRT" id="1091" weight="0.961783439490446" />
+      <edge source="KEN" target="NER" id="1092" weight="0.968152866242038" />
+      <edge source="KEN" target="NPL" id="1093" weight="0.959459459459459" />
+      <edge source="KEN" target="SWZ" id="1094" weight="0.954918032786885" />
+      <edge source="KEN" target="SYC" id="1095" weight="0.971014492753623" />
+      <edge source="KEN" target="THA" id="1096" weight="0.951612903225806" />
+      <edge source="KEN" target="TKM" id="1097" weight="0.985714285714286" />
+      <edge source="KEN" target="TZA" id="1098" weight="0.982558139534884" />
+      <edge source="KEN" target="UGA" id="1099" weight="0.964968152866242" />
+      <edge source="KEN" target="VNM" id="1100" weight="0.963068181818182" />
+      <edge source="KEN" target="ZMB" id="1101" weight="0.950867052023121" />
+      <edge source="KEN" target="SUR" id="1102" weight="0.973053892215569" />
+      <edge source="KGZ" target="LBN" id="1103" weight="0.964539007092199" />
+      <edge source="KGZ" target="SYC" id="1104" weight="0.974137931034483" />
+      <edge source="KGZ" target="TJK" id="1105" weight="0.981481481481482" />
+      <edge source="KGZ" target="TKM" id="1106" weight="0.973118279569892" />
+      <edge source="KGZ" target="UZB" id="1107" weight="0.967479674796748" />
+      <edge source="KGZ" target="MDG" id="1108" weight="0.960869565217391" />
+      <edge source="KGZ" target="SUR" id="1109" weight="0.960431654676259" />
+      <edge source="KGZ" target="TZA" id="1110" weight="0.956834532374101" />
+      <edge source="KHM" target="LAO" id="1111" weight="0.962209302325581" />
+      <edge source="KHM" target="NIC" id="1112" weight="0.973529411764706" />
+      <edge source="KHM" target="TKM" id="1113" weight="0.990566037735849" />
+      <edge source="KNA" target="LCA" id="1114" weight="0.995283018867924" />
+      <edge source="KNA" target="MNG" id="1115" weight="0.963302752293578" />
+      <edge source="KNA" target="NAM" id="1116" weight="0.959090909090909" />
+      <edge source="KNA" target="NER" id="1117" weight="0.965" />
+      <edge source="KNA" target="PER" id="1118" weight="0.972727272727273" />
+      <edge source="KNA" target="SLV" id="1119" weight="0.968181818181818" />
+      <edge source="KNA" target="SYC" id="1120" weight="0.954022988505747" />
+      <edge source="KNA" target="TTO" id="1121" weight="0.980392156862745" />
+      <edge source="KNA" target="VCT" id="1122" weight="0.981481481481482" />
+      <edge source="KNA" target="PAN" id="1123" weight="0.954128440366973" />
+      <edge source="KWT" target="MAR" id="1124" weight="0.962857142857143" />
+      <edge source="KWT" target="OMN" id="1125" weight="0.960526315789474" />
+      <edge source="KWT" target="QAT" id="1126" weight="0.981770833333333" />
+      <edge source="KWT" target="TKM" id="1127" weight="0.957547169811321" />
+      <edge source="LAO" target="MAR" id="1128" weight="0.954545454545455" />
+      <edge source="LAO" target="MDG" id="1129" weight="0.959558823529412" />
+      <edge source="LAO" target="MOZ" id="1130" weight="0.952247191011236" />
+      <edge source="LAO" target="MRT" id="1131" weight="0.960264900662252" />
+      <edge source="LAO" target="SUR" id="1132" weight="0.960122699386503" />
+      <edge source="LAO" target="SYC" id="1133" weight="0.955555555555556" />
+      <edge source="LAO" target="UGA" id="1134" weight="0.953947368421053" />
+      <edge source="LAO" target="VNM" id="1135" weight="0.982857142857143" />
+      <edge source="LAO" target="NER" id="1136" weight="0.96" />
+      <edge source="LAO" target="TZA" id="1137" weight="0.951515151515152" />
+      <edge source="LBN" target="MDG" id="1138" weight="0.971631205673759" />
+      <edge source="LBN" target="MRT" id="1139" weight="0.954545454545455" />
+      <edge source="LBN" target="NER" id="1140" weight="0.964052287581699" />
+      <edge source="LBN" target="SOM" id="1141" weight="0.954545454545455" />
+      <edge source="LBN" target="SYC" id="1142" weight="0.951851851851852" />
+      <edge source="LBN" target="TZA" id="1143" weight="0.967261904761905" />
+      <edge source="LBN" target="UZB" id="1144" weight="0.951127819548872" />
+      <edge source="LBN" target="SUR" id="1145" weight="0.972727272727273" />
+      <edge source="LBN" target="TKM" id="1146" weight="0.985576923076923" />
+      <edge source="LBY" target="MOZ" id="1147" weight="0.952380952380952" />
+      <edge source="LBY" target="MRT" id="1148" weight="0.973856209150327" />
+      <edge source="LBY" target="TZA" id="1149" weight="0.955414012738854" />
+      <edge source="LCA" target="MDV" id="1150" weight="0.976190476190476" />
+      <edge source="LCA" target="PER" id="1151" weight="0.960674157303371" />
+      <edge source="LCA" target="SLV" id="1152" weight="0.963276836158192" />
+      <edge source="LCA" target="SWZ" id="1153" weight="0.962809917355372" />
+      <edge source="LCA" target="TTO" id="1154" weight="0.984939759036145" />
+      <edge source="LCA" target="TZA" id="1155" weight="0.954545454545455" />
+      <edge source="LCA" target="VCT" id="1156" weight="0.982954545454545" />
+      <edge source="LCA" target="LKA" id="1157" weight="0.954022988505747" />
+      <edge source="LCA" target="LSO" id="1158" weight="0.972972972972973" />
+      <edge source="LCA" target="MDG" id="1159" weight="0.962962962962963" />
+      <edge source="LCA" target="MWI" id="1160" weight="0.951219512195122" />
+      <edge source="LCA" target="NAM" id="1161" weight="0.96" />
+      <edge source="LCA" target="NER" id="1162" weight="0.956953642384106" />
+      <edge source="LCA" target="SLE" id="1163" weight="0.977848101265823" />
+      <edge source="LCA" target="TLS" id="1164" weight="0.970394736842105" />
+      <edge source="LKA" target="LSO" id="1165" weight="0.954248366013072" />
+      <edge source="LKA" target="MOZ" id="1166" weight="0.956284153005464" />
+      <edge source="LKA" target="MRT" id="1167" weight="0.952229299363057" />
+      <edge source="LKA" target="MUS" id="1168" weight="0.951704545454545" />
+      <edge source="LKA" target="NPL" id="1169" weight="0.962765957446808" />
+      <edge source="LKA" target="VCT" id="1170" weight="0.951612903225806" />
+      <edge source="LSO" target="MAR" id="1171" weight="0.961805555555556" />
+      <edge source="LSO" target="MDG" id="1172" weight="0.977777777777778" />
+      <edge source="LSO" target="MNG" id="1173" weight="0.976510067114094" />
+      <edge source="LSO" target="MOZ" id="1174" weight="0.970588235294118" />
+      <edge source="LSO" target="MUS" id="1175" weight="0.965753424657534" />
+      <edge source="LSO" target="NAM" id="1176" weight="0.974025974025974" />
+      <edge source="LSO" target="NGA" id="1177" weight="0.950331125827815" />
+      <edge source="LSO" target="PAN" id="1178" weight="0.964052287581699" />
+      <edge source="LSO" target="PER" id="1179" weight="0.976666666666667" />
+      <edge source="LSO" target="SGP" id="1180" weight="0.970779220779221" />
+      <edge source="LSO" target="SLV" id="1181" weight="0.964052287581699" />
+      <edge source="LSO" target="SWZ" id="1182" weight="0.966101694915254" />
+      <edge source="LSO" target="THA" id="1183" weight="0.951298701298701" />
+      <edge source="LSO" target="TZA" id="1184" weight="0.966442953020134" />
+      <edge source="LSO" target="VCT" id="1185" weight="0.977124183006536" />
+      <edge source="LSO" target="VNM" id="1186" weight="0.952702702702703" />
+      <edge source="LSO" target="ZMB" id="1187" weight="0.986577181208054" />
+      <edge source="LSO" target="NPL" id="1188" weight="0.970588235294118" />
+      <edge source="LTU" target="LUX" id="1189" weight="0.971649484536082" />
+      <edge source="LTU" target="LVA" id="1190" weight="0.984536082474227" />
+      <edge source="LTU" target="MNE" id="1191" weight="0.969072164948454" />
+      <edge source="LTU" target="NLD" id="1192" weight="0.955958549222798" />
+      <edge source="LTU" target="POL" id="1193" weight="0.987046632124352" />
+      <edge source="LTU" target="PRT" id="1194" weight="0.958762886597938" />
+      <edge source="LTU" target="ROU" id="1195" weight="0.979381443298969" />
+      <edge source="LTU" target="SVK" id="1196" weight="0.986842105263158" />
+      <edge source="LTU" target="SVN" id="1197" weight="0.973821989528796" />
+      <edge source="LUX" target="LVA" id="1198" weight="0.966494845360825" />
+      <edge source="LUX" target="MKD" id="1199" weight="0.956185567010309" />
+      <edge source="LUX" target="MNE" id="1200" weight="0.981958762886598" />
+      <edge source="LUX" target="NLD" id="1201" weight="0.963730569948187" />
+      <edge source="LUX" target="POL" id="1202" weight="0.968911917098446" />
+      <edge source="LUX" target="PRT" id="1203" weight="0.981958762886598" />
+      <edge source="LUX" target="ROU" id="1204" weight="0.971649484536082" />
+      <edge source="LUX" target="SVK" id="1205" weight="0.978947368421053" />
+      <edge source="LUX" target="SVN" id="1206" weight="0.992146596858639" />
+      <edge source="LVA" target="MNE" id="1207" weight="0.969072164948454" />
+      <edge source="LVA" target="NLD" id="1208" weight="0.950777202072539" />
+      <edge source="LVA" target="POL" id="1209" weight="0.992227979274611" />
+      <edge source="LVA" target="PRT" id="1210" weight="0.958762886597938" />
+      <edge source="LVA" target="ROU" id="1211" weight="0.984536082474227" />
+      <edge source="LVA" target="SVK" id="1212" weight="0.989473684210526" />
+      <edge source="LVA" target="SVN" id="1213" weight="0.973821989528796" />
+      <edge source="MAR" target="MDG" id="1214" weight="0.958646616541353" />
+      <edge source="MAR" target="MDV" id="1215" weight="0.954022988505747" />
+      <edge source="MAR" target="MOZ" id="1216" weight="0.967836257309941" />
+      <edge source="MAR" target="MRT" id="1217" weight="0.976190476190476" />
+      <edge source="MAR" target="MUS" id="1218" weight="0.960122699386503" />
+      <edge source="MAR" target="MYS" id="1219" weight="0.96" />
+      <edge source="MAR" target="NAM" id="1220" weight="0.950867052023121" />
+      <edge source="MAR" target="NPL" id="1221" weight="0.954022988505747" />
+      <edge source="MAR" target="QAT" id="1222" weight="0.965909090909091" />
+      <edge source="MAR" target="SEN" id="1223" weight="0.954268292682927" />
+      <edge source="MAR" target="SLE" id="1224" weight="0.95253164556962" />
+      <edge source="MAR" target="SOM" id="1225" weight="0.958333333333333" />
+      <edge source="MAR" target="STP" id="1226" weight="0.952554744525547" />
+      <edge source="MAR" target="SUR" id="1227" weight="0.955128205128205" />
+      <edge source="MAR" target="SYC" id="1228" weight="0.953488372093023" />
+      <edge source="MAR" target="TKM" id="1229" weight="0.976190476190476" />
+      <edge source="MAR" target="TUN" id="1230" weight="0.976190476190476" />
+      <edge source="MAR" target="ZMB" id="1231" weight="0.957055214723926" />
+      <edge source="MDA" target="MLT" id="1232" weight="0.976608187134503" />
+      <edge source="MDA" target="SMR" id="1233" weight="0.979289940828402" />
+      <edge source="MDG" target="MDV" id="1234" weight="0.951127819548872" />
+      <edge source="MDG" target="MLI" id="1235" weight="0.964539007092199" />
+      <edge source="MDG" target="MNG" id="1236" weight="0.985611510791367" />
+      <edge source="MDG" target="MOZ" id="1237" weight="0.975" />
+      <edge source="MDG" target="MRT" id="1238" weight="0.976923076923077" />
+      <edge source="MDG" target="MUS" id="1239" weight="0.966165413533835" />
+      <edge source="MDG" target="MWI" id="1240" weight="0.962686567164179" />
+      <edge source="MDG" target="MYS" id="1241" weight="0.951048951048951" />
+      <edge source="MDG" target="NAM" id="1242" weight="0.975352112676056" />
+      <edge source="MDG" target="NER" id="1243" weight="0.996031746031746" />
+      <edge source="MDG" target="NGA" id="1244" weight="0.960714285714286" />
+      <edge source="MDG" target="NPL" id="1245" weight="0.961538461538462" />
+      <edge source="MDG" target="PAN" id="1246" weight="0.954225352112676" />
+      <edge source="MDG" target="PER" id="1247" weight="0.967625899280576" />
+      <edge source="MDG" target="RWA" id="1248" weight="0.965686274509804" />
+      <edge source="MDG" target="SEN" id="1249" weight="0.959259259259259" />
+      <edge source="MDG" target="SGP" id="1250" weight="0.954545454545455" />
+      <edge source="MDG" target="SLV" id="1251" weight="0.961538461538462" />
+      <edge source="MDG" target="SWZ" id="1252" weight="0.961538461538462" />
+      <edge source="MDG" target="SYC" id="1253" weight="0.982758620689655" />
+      <edge source="MDG" target="TCD" id="1254" weight="0.977272727272727" />
+      <edge source="MDG" target="THA" id="1255" weight="0.951048951048951" />
+      <edge source="MDG" target="TKM" id="1256" weight="0.994318181818182" />
+      <edge source="MDG" target="TTO" id="1257" weight="0.963235294117647" />
+      <edge source="MDG" target="TZA" id="1258" weight="0.978260869565217" />
+      <edge source="MDG" target="UGA" id="1259" weight="0.954545454545455" />
+      <edge source="MDG" target="UZB" id="1260" weight="0.958333333333333" />
+      <edge source="MDG" target="VCT" id="1261" weight="0.957746478873239" />
+      <edge source="MDG" target="VNM" id="1262" weight="0.95985401459854" />
+      <edge source="MDG" target="ZMB" id="1263" weight="0.982014388489209" />
+      <edge source="MDV" target="SYC" id="1264" weight="0.953846153846154" />
+      <edge source="MDV" target="TTO" id="1265" weight="0.955089820359281" />
+      <edge source="MDV" target="TUN" id="1266" weight="0.976744186046512" />
+      <edge source="MDV" target="MOZ" id="1267" weight="0.955056179775281" />
+      <edge source="MDV" target="SLE" id="1268" weight="0.968553459119497" />
+      <edge source="MDV" target="SWZ" id="1269" weight="0.956521739130435" />
+      <edge source="MDV" target="URY" id="1270" weight="0.950549450549451" />
+      <edge source="MKD" target="MNE" id="1271" weight="0.969072164948454" />
+      <edge source="MKD" target="NLD" id="1272" weight="0.950777202072539" />
+      <edge source="MKD" target="PRT" id="1273" weight="0.963917525773196" />
+      <edge source="MKD" target="SVK" id="1274" weight="0.955263157894737" />
+      <edge source="MKD" target="SVN" id="1275" weight="0.963350785340314" />
+      <edge source="MLI" target="MRT" id="1276" weight="0.952229299363057" />
+      <edge source="MLI" target="NER" id="1277" weight="0.964968152866242" />
+      <edge source="MLI" target="TZA" id="1278" weight="0.961988304093567" />
+      <edge source="MLI" target="SUR" id="1279" weight="0.967065868263473" />
+      <edge source="MLI" target="TKM" id="1280" weight="0.961538461538462" />
+      <edge source="MLI" target="UZB" id="1281" weight="0.951492537313433" />
+      <edge source="MLT" target="NZL" id="1282" weight="0.958762886597938" />
+      <edge source="MLT" target="SMR" id="1283" weight="0.986979166666667" />
+      <edge source="MLT" target="SWE" id="1284" weight="0.951030927835051" />
+      <edge source="MMR" target="TKM" id="1285" weight="0.954022988505747" />
+      <edge source="MNE" target="NLD" id="1286" weight="0.971502590673575" />
+      <edge source="MNE" target="NOR" id="1287" weight="0.955958549222798" />
+      <edge source="MNE" target="POL" id="1288" weight="0.966321243523316" />
+      <edge source="MNE" target="PRT" id="1289" weight="0.984536082474227" />
+      <edge source="MNE" target="ROU" id="1290" weight="0.974226804123711" />
+      <edge source="MNE" target="SVK" id="1291" weight="0.981578947368421" />
+      <edge source="MNE" target="SVN" id="1292" weight="0.989528795811518" />
+      <edge source="MNG" target="MUS" id="1293" weight="0.951807228915663" />
+      <edge source="MNG" target="NAM" id="1294" weight="0.974860335195531" />
+      <edge source="MNG" target="NPL" id="1295" weight="0.958563535911602" />
+      <edge source="MNG" target="PER" id="1296" weight="0.964285714285714" />
+      <edge source="MNG" target="SLV" id="1297" weight="0.955555555555556" />
+      <edge source="MNG" target="THA" id="1298" weight="0.956284153005464" />
+      <edge source="MNG" target="TZA" id="1299" weight="0.962962962962963" />
+      <edge source="MNG" target="VCT" id="1300" weight="0.963687150837989" />
+      <edge source="MNG" target="MRT" id="1301" weight="0.973509933774834" />
+      <edge source="MNG" target="NER" id="1302" weight="0.986842105263158" />
+      <edge source="MNG" target="SLE" id="1303" weight="0.971875" />
+      <edge source="MNG" target="SUR" id="1304" weight="0.962264150943396" />
+      <edge source="MNG" target="SWZ" id="1305" weight="0.962809917355372" />
+      <edge source="MNG" target="SYC" id="1306" weight="0.966911764705882" />
+      <edge source="MNG" target="TKM" id="1307" weight="0.990291262135922" />
+      <edge source="MNG" target="TTO" id="1308" weight="0.963855421686747" />
+      <edge source="MOZ" target="MRT" id="1309" weight="0.987179487179487" />
+      <edge source="MOZ" target="MUS" id="1310" weight="0.971428571428571" />
+      <edge source="MOZ" target="MYS" id="1311" weight="0.951612903225806" />
+      <edge source="MOZ" target="NAM" id="1312" weight="0.986413043478261" />
+      <edge source="MOZ" target="NER" id="1313" weight="0.974683544303797" />
+      <edge source="MOZ" target="NPL" id="1314" weight="0.972972972972973" />
+      <edge source="MOZ" target="SEN" id="1315" weight="0.957142857142857" />
+      <edge source="MOZ" target="SGP" id="1316" weight="0.954545454545455" />
+      <edge source="MOZ" target="SLE" id="1317" weight="0.981707317073171" />
+      <edge source="MOZ" target="SWZ" id="1318" weight="0.967741935483871" />
+      <edge source="MOZ" target="SYC" id="1319" weight="0.971014492753623" />
+      <edge source="MOZ" target="TLS" id="1320" weight="0.958333333333333" />
+      <edge source="MOZ" target="TUN" id="1321" weight="0.963276836158192" />
+      <edge source="MOZ" target="TZA" id="1322" weight="0.961538461538462" />
+      <edge source="MOZ" target="ZMB" id="1323" weight="0.973988439306358" />
+      <edge source="MOZ" target="SOM" id="1324" weight="0.965116279069767" />
+      <edge source="MOZ" target="TCD" id="1325" weight="0.96031746031746" />
+      <edge source="MOZ" target="TKM" id="1326" weight="0.995283018867924" />
+      <edge source="MOZ" target="TTO" id="1327" weight="0.964912280701754" />
+      <edge source="MRT" target="MUS" id="1328" weight="0.973333333333333" />
+      <edge source="MRT" target="MYS" id="1329" weight="0.95859872611465" />
+      <edge source="MRT" target="NAM" id="1330" weight="0.984076433121019" />
+      <edge source="MRT" target="NER" id="1331" weight="0.975694444444444" />
+      <edge source="MRT" target="NGA" id="1332" weight="0.957792207792208" />
+      <edge source="MRT" target="NPL" id="1333" weight="0.967948717948718" />
+      <edge source="MRT" target="SAU" id="1334" weight="0.952229299363057" />
+      <edge source="MRT" target="SEN" id="1335" weight="0.976666666666667" />
+      <edge source="MRT" target="SGP" id="1336" weight="0.95859872611465" />
+      <edge source="MRT" target="SLE" id="1337" weight="0.989583333333333" />
+      <edge source="MRT" target="SLV" id="1338" weight="0.961783439490446" />
+      <edge source="MRT" target="SUR" id="1339" weight="0.970588235294118" />
+      <edge source="MRT" target="SWZ" id="1340" weight="0.96875" />
+      <edge source="MRT" target="SYC" id="1341" weight="0.980916030534351" />
+      <edge source="MRT" target="TKM" id="1342" weight="0.985436893203884" />
+      <edge source="MRT" target="TTO" id="1343" weight="0.970967741935484" />
+      <edge source="MRT" target="TUN" id="1344" weight="0.958333333333333" />
+      <edge source="MRT" target="TZA" id="1345" weight="0.964968152866242" />
+      <edge source="MRT" target="VNM" id="1346" weight="0.953333333333333" />
+      <edge source="MRT" target="ZMB" id="1347" weight="0.990196078431373" />
+      <edge source="MRT" target="TCD" id="1348" weight="0.971698113207547" />
+      <edge source="MRT" target="YEM" id="1349" weight="0.955414012738854" />
+      <edge source="MUS" target="NAM" id="1350" weight="0.957386363636364" />
+      <edge source="MUS" target="NER" id="1351" weight="0.956953642384106" />
+      <edge source="MUS" target="NPL" id="1352" weight="0.951704545454545" />
+      <edge source="MUS" target="SLE" id="1353" weight="0.968152866242038" />
+      <edge source="MUS" target="SOM" id="1354" weight="0.965909090909091" />
+      <edge source="MUS" target="SUR" id="1355" weight="0.96875" />
+      <edge source="MUS" target="SYC" id="1356" weight="0.955223880597015" />
+      <edge source="MUS" target="ZMB" id="1357" weight="0.958083832335329" />
+      <edge source="MWI" target="SLE" id="1358" weight="0.954838709677419" />
+      <edge source="MWI" target="SWZ" id="1359" weight="0.966666666666667" />
+      <edge source="MWI" target="STP" id="1360" weight="0.958041958041958" />
+      <edge source="MYS" target="SOM" id="1361" weight="0.977272727272727" />
+      <edge source="MYS" target="SUR" id="1362" weight="0.952662721893491" />
+      <edge source="MYS" target="SWZ" id="1363" weight="0.952" />
+      <edge source="MYS" target="TKM" id="1364" weight="0.966666666666667" />
+      <edge source="NAM" target="NPL" id="1365" weight="0.960106382978723" />
+      <edge source="NAM" target="SEN" id="1366" weight="0.958333333333333" />
+      <edge source="NAM" target="SLE" id="1367" weight="0.981927710843373" />
+      <edge source="NAM" target="SLV" id="1368" weight="0.951871657754011" />
+      <edge source="NAM" target="SOM" id="1369" weight="0.954545454545455" />
+      <edge source="NAM" target="SWZ" id="1370" weight="0.964" />
+      <edge source="NAM" target="SYC" id="1371" weight="0.960431654676259" />
+      <edge source="NAM" target="TKM" id="1372" weight="0.995283018867924" />
+      <edge source="NAM" target="TLS" id="1373" weight="0.967948717948718" />
+      <edge source="NAM" target="TTO" id="1374" weight="0.968390804597701" />
+      <edge source="NAM" target="TUN" id="1375" weight="0.963888888888889" />
+      <edge source="NAM" target="TZA" id="1376" weight="0.952662721893491" />
+      <edge source="NAM" target="VCT" id="1377" weight="0.967567567567568" />
+      <edge source="NAM" target="ZMB" id="1378" weight="0.985714285714286" />
+      <edge source="NAM" target="NER" id="1379" weight="0.981012658227848" />
+      <edge source="NAM" target="SUR" id="1380" weight="0.964497041420118" />
+      <edge source="NAM" target="TCD" id="1381" weight="0.953846153846154" />
+      <edge source="NER" target="NGA" id="1382" weight="0.960526315789474" />
+      <edge source="NER" target="SEN" id="1383" weight="0.963333333333333" />
+      <edge source="NER" target="SLE" id="1384" weight="0.976027397260274" />
+      <edge source="NER" target="SUR" id="1385" weight="0.98972602739726" />
+      <edge source="NER" target="SWZ" id="1386" weight="0.963636363636364" />
+      <edge source="NER" target="SYC" id="1387" weight="0.958015267175573" />
+      <edge source="NER" target="TCD" id="1388" weight="0.979591836734694" />
+      <edge source="NER" target="TTO" id="1389" weight="0.956081081081081" />
+      <edge source="NER" target="TZA" id="1390" weight="0.982993197278912" />
+      <edge source="NER" target="VCT" id="1391" weight="0.964516129032258" />
+      <edge source="NER" target="ZMB" id="1392" weight="0.971153846153846" />
+      <edge source="NER" target="VNM" id="1393" weight="0.953947368421053" />
+      <edge source="NGA" target="SLE" id="1394" weight="0.95679012345679" />
+      <edge source="NGA" target="SUR" id="1395" weight="0.952095808383233" />
+      <edge source="NGA" target="TCD" id="1396" weight="0.953125" />
+      <edge source="NGA" target="ZMB" id="1397" weight="0.955621301775148" />
+      <edge source="NIC" target="VEN" id="1398" weight="0.955307262569832" />
+      <edge source="NIC" target="TKM" id="1399" weight="0.971698113207547" />
+      <edge source="NLD" target="POL" id="1400" weight="0.953125" />
+      <edge source="NLD" target="PRT" id="1401" weight="0.955958549222798" />
+      <edge source="NLD" target="ROU" id="1402" weight="0.955958549222798" />
+      <edge source="NLD" target="SVK" id="1403" weight="0.962962962962963" />
+      <edge source="NLD" target="SVN" id="1404" weight="0.965789473684211" />
+      <edge source="NOR" target="PRT" id="1405" weight="0.950777202072539" />
+      <edge source="NPL" target="SGP" id="1406" weight="0.953125" />
+      <edge source="NPL" target="SLE" id="1407" weight="0.955621301775148" />
+      <edge source="NPL" target="SUR" id="1408" weight="0.955621301775148" />
+      <edge source="NPL" target="SYC" id="1409" weight="0.956834532374101" />
+      <edge source="NPL" target="THA" id="1410" weight="0.950520833333333" />
+      <edge source="NPL" target="ZMB" id="1411" weight="0.954285714285714" />
+      <edge source="NPL" target="STP" id="1412" weight="0.957236842105263" />
+      <edge source="NPL" target="TKM" id="1413" weight="0.990476190476191" />
+      <edge source="NPL" target="TTO" id="1414" weight="0.963068181818182" />
+      <edge source="NPL" target="VCT" id="1415" weight="0.962765957446808" />
+      <edge source="NZL" target="SMR" id="1416" weight="0.966145833333333" />
+      <edge source="NZL" target="SWE" id="1417" weight="0.961340206185567" />
+      <edge source="OMN" target="QAT" id="1418" weight="0.955497382198953" />
+      <edge source="OMN" target="TKM" id="1419" weight="0.962264150943396" />
+      <edge source="PAN" target="SWZ" id="1420" weight="0.956" />
+      <edge source="PER" target="PRY" id="1421" weight="0.955307262569832" />
+      <edge source="PER" target="SLE" id="1422" weight="0.951807228915663" />
+      <edge source="PER" target="SLV" id="1423" weight="0.951612903225806" />
+      <edge source="PER" target="SWZ" id="1424" weight="0.958677685950413" />
+      <edge source="PER" target="SYC" id="1425" weight="0.953237410071942" />
+      <edge source="PER" target="TLS" id="1426" weight="0.977848101265823" />
+      <edge source="PER" target="TTO" id="1427" weight="0.953757225433526" />
+      <edge source="PER" target="URY" id="1428" weight="0.957446808510638" />
+      <edge source="PER" target="ZMB" id="1429" weight="0.959302325581395" />
+      <edge source="PER" target="TKM" id="1430" weight="0.966666666666667" />
+      <edge source="POL" target="PRT" id="1431" weight="0.955958549222798" />
+      <edge source="POL" target="ROU" id="1432" weight="0.987046632124352" />
+      <edge source="POL" target="SVK" id="1433" weight="0.989417989417989" />
+      <edge source="POL" target="SVN" id="1434" weight="0.971052631578947" />
+      <edge source="PRT" target="ROU" id="1435" weight="0.963917525773196" />
+      <edge source="PRT" target="SVK" id="1436" weight="0.971052631578947" />
+      <edge source="PRT" target="SVN" id="1437" weight="0.979057591623037" />
+      <edge source="PRY" target="TUN" id="1438" weight="0.951149425287356" />
+      <edge source="PRY" target="URY" id="1439" weight="0.96448087431694" />
+      <edge source="PRY" target="TKM" id="1440" weight="0.965" />
+      <edge source="PRY" target="WSM" id="1441" weight="0.961988304093567" />
+      <edge source="ROU" target="SVK" id="1442" weight="0.984210526315789" />
+      <edge source="ROU" target="SVN" id="1443" weight="0.973821989528796" />
+      <edge source="SAU" target="YEM" id="1444" weight="0.976190476190476" />
+      <edge source="SDN" target="TKM" id="1445" weight="0.962264150943396" />
+      <edge source="SEN" target="SLE" id="1446" weight="0.962732919254658" />
+      <edge source="SEN" target="SUR" id="1447" weight="0.959876543209877" />
+      <edge source="SEN" target="SWZ" id="1448" weight="0.966386554621849" />
+      <edge source="SEN" target="TCD" id="1449" weight="0.969230769230769" />
+      <edge source="SEN" target="TTO" id="1450" weight="0.964071856287425" />
+      <edge source="SEN" target="TZA" id="1451" weight="0.960122699386503" />
+      <edge source="SEN" target="VCT" id="1452" weight="0.952247191011236" />
+      <edge source="SEN" target="ZMB" id="1453" weight="0.958579881656805" />
+      <edge source="SEN" target="SOM" id="1454" weight="0.965116279069767" />
+      <edge source="SEN" target="TLS" id="1455" weight="0.953333333333333" />
+      <edge source="SGP" target="SYC" id="1456" weight="0.956834532374101" />
+      <edge source="SGP" target="TKM" id="1457" weight="0.976415094339623" />
+      <edge source="SGP" target="TTO" id="1458" weight="0.96045197740113" />
+      <edge source="SLB" target="SWZ" id="1459" weight="0.955882352941177" />
+      <edge source="SLE" target="SLV" id="1460" weight="0.952941176470588" />
+      <edge source="SLE" target="SOM" id="1461" weight="0.973684210526316" />
+      <edge source="SLE" target="SWZ" id="1462" weight="0.970338983050847" />
+      <edge source="SLE" target="SYC" id="1463" weight="0.957692307692308" />
+      <edge source="SLE" target="TCD" id="1464" weight="0.973214285714286" />
+      <edge source="SLE" target="TTO" id="1465" weight="0.974842767295597" />
+      <edge source="SLE" target="TUN" id="1466" weight="0.963414634146341" />
+      <edge source="SLE" target="TZA" id="1467" weight="0.95859872611465" />
+      <edge source="SLE" target="URY" id="1468" weight="0.952662721893491" />
+      <edge source="SLE" target="VCT" id="1469" weight="0.982035928143713" />
+      <edge source="SLE" target="ZMB" id="1470" weight="0.981366459627329" />
+      <edge source="SLE" target="TKM" id="1471" weight="0.994791666666667" />
+      <edge source="SLV" target="TTO" id="1472" weight="0.96" />
+      <edge source="SLV" target="VCT" id="1473" weight="0.951871657754011" />
+      <edge source="SLV" target="TKM" id="1474" weight="0.971428571428571" />
+      <edge source="SMR" target="SWE" id="1475" weight="0.958333333333333" />
+      <edge source="SOM" target="STP" id="1476" weight="0.953125" />
+      <edge source="SOM" target="ZAF" id="1477" weight="0.965909090909091" />
+      <edge source="SOM" target="SWZ" id="1478" weight="1.0" />
+      <edge source="STP" target="TGO" id="1479" weight="0.950354609929078" />
+      <edge source="STP" target="TLS" id="1480" weight="0.953846153846154" />
+      <edge source="STP" target="TTO" id="1481" weight="0.956521739130435" />
+      <edge source="SUR" target="SYC" id="1482" weight="0.981060606060606" />
+      <edge source="SUR" target="TZA" id="1483" weight="0.972560975609756" />
+      <edge source="SUR" target="VNM" id="1484" weight="0.953416149068323" />
+      <edge source="SUR" target="ZMB" id="1485" weight="0.959876543209877" />
+      <edge source="SVK" target="SVN" id="1486" weight="0.986842105263158" />
+      <edge source="SWZ" target="SYC" id="1487" weight="0.970873786407767" />
+      <edge source="SWZ" target="TLS" id="1488" weight="0.968181818181818" />
+      <edge source="SWZ" target="TTO" id="1489" weight="0.971311475409836" />
+      <edge source="SWZ" target="TZA" id="1490" weight="0.958333333333333" />
+      <edge source="SWZ" target="VCT" id="1491" weight="0.964" />
+      <edge source="SWZ" target="YEM" id="1492" weight="0.959677419354839" />
+      <edge source="SWZ" target="ZMB" id="1493" weight="0.963114754098361" />
+      <edge source="SWZ" target="TCD" id="1494" weight="0.985714285714286" />
+      <edge source="SWZ" target="TKM" id="1495" weight="0.967105263157895" />
+      <edge source="SWZ" target="VUT" id="1496" weight="0.963114754098361" />
+      <edge source="SYC" target="TJK" id="1497" weight="0.966942148760331" />
+      <edge source="SYC" target="TTO" id="1498" weight="0.955882352941177" />
+      <edge source="SYC" target="TZA" id="1499" weight="0.966417910447761" />
+      <edge source="SYC" target="VNM" id="1500" weight="0.951127819548872" />
+      <edge source="SYC" target="ZMB" id="1501" weight="0.955882352941177" />
+      <edge source="SYC" target="YEM" id="1502" weight="0.952554744525547" />
+      <edge source="TCD" target="TZA" id="1503" weight="0.957627118644068" />
+      <edge source="TCD" target="ZAF" id="1504" weight="0.9609375" />
+      <edge source="THA" target="TKM" id="1505" weight="0.952830188679245" />
+      <edge source="TJK" target="TKM" id="1506" weight="0.955" />
+      <edge source="TJK" target="UZB" id="1507" weight="0.976190476190476" />
+      <edge source="TJK" target="VNM" id="1508" weight="0.950331125827815" />
+      <edge source="TKM" target="TUN" id="1509" weight="0.995238095238095" />
+      <edge source="TKM" target="UGA" id="1510" weight="0.961111111111111" />
+      <edge source="TKM" target="URY" id="1511" weight="0.985849056603774" />
+      <edge source="TKM" target="UZB" id="1512" weight="0.970930232558139" />
+      <edge source="TLS" target="URY" id="1513" weight="0.955696202531646" />
+      <edge source="TLS" target="ZMB" id="1514" weight="0.964285714285714" />
+      <edge source="TTO" target="VCT" id="1515" weight="0.985714285714286" />
+      <edge source="TTO" target="ZMB" id="1516" weight="0.978527607361963" />
+      <edge source="TUN" target="URY" id="1517" weight="0.967032967032967" />
+      <edge source="TUN" target="ZMB" id="1518" weight="0.958579881656805" />
+      <edge source="TZA" target="UGA" id="1519" weight="0.964285714285714" />
+      <edge source="TZA" target="VCT" id="1520" weight="0.953216374269006" />
+      <edge source="TZA" target="VNM" id="1521" weight="0.95398773006135" />
+      <edge source="TZA" target="ZMB" id="1522" weight="0.959876543209877" />
+      <edge source="UGA" target="VNM" id="1523" weight="0.953020134228188" />
+      <edge source="URY" target="ZMB" id="1524" weight="0.951428571428571" />
+      <edge source="VCT" target="ZMB" id="1525" weight="0.974137931034483" />
+    </edges>
+  </graph>
+</gexf>
