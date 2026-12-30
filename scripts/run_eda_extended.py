@@ -89,7 +89,7 @@ def main() -> None:
         net,
         x="year",
         y="trade_n_communities",
-        title="Louvain preview: trade communities (symmetrized W)",
+        title="Leiden preview: trade communities (symmetrized W)",
         labels={"trade_n_communities": "# communities"},
     )
     save_figure(fig, FIG / "eda_trade_communities_by_year", export=export)
@@ -97,8 +97,8 @@ def main() -> None:
     fig = px.line(
         net,
         x="year",
-        y=["vote_louvain_modularity_med", "vote_louvain_modularity_full"],
-        title="Louvain preview: vote modularity (median vs full graph)",
+        y=["vote_leiden_modularity_med", "vote_leiden_modularity_full"],
+        title="Leiden preview: vote modularity (median vs full graph)",
         labels={"value": "Modularity", "variable": "Graph rule"},
     )
     save_figure(fig, FIG / "eda_vote_modularity_by_year", export=export)

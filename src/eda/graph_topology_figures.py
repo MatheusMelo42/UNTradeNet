@@ -135,8 +135,8 @@ def fig_temporal_cross_nmi(cross_df: pd.DataFrame) -> go.Figure:
     return fig
 
 
-def fig_Q_wtn_time_series(louvain_q: pd.DataFrame) -> go.Figure:
-    return px.line(louvain_q, x="year", y=["Q_wtn", "Q_un_primary"], title="Louvain modularity Q by year")
+def fig_Q_wtn_time_series(leiden_q: pd.DataFrame) -> go.Figure:
+    return px.line(leiden_q, x="year", y=["Q_wtn", "Q_un_primary"], title="Leiden modularity Q by year")
 
 
 # --- Force-layout network plots (top-N subgraph) ---
@@ -167,7 +167,7 @@ def subgraph_top_nodes(G, partition: dict, max_nodes: int):
 
 
 def subgraph_stratified(G, partition: dict, max_nodes: int):
-    """Sample up to ``max_nodes`` with proportional representation from each Louvain community."""
+    """Sample up to ``max_nodes`` with proportional representation from each Leiden community."""
     import networkx as nx
     from collections import Counter
 
@@ -403,7 +403,7 @@ def fig_network_pair(
         showlegend=False,
     )
     fig.update_layout(
-        title=f"Network layout snapshots — {year} (Louvain communities, spring layout)",
+        title=f"Network layout snapshots — {year} (Leiden communities, spring layout)",
         height=560,
         width=1100,
         margin=dict(l=20, r=20, t=80, b=40),
@@ -415,7 +415,7 @@ def fig_network_pair(
 
 
 def fig_un_vote_community_sizes(partition: dict, year: int) -> go.Figure:
-    """Bar chart of Louvain community sizes on the UN vote network."""
+    """Bar chart of Leiden community sizes on the UN vote network."""
     from collections import Counter
 
     counts = Counter(partition.values())
@@ -427,7 +427,7 @@ def fig_un_vote_community_sizes(partition: dict, year: int) -> go.Figure:
         df,
         x="community",
         y="n_countries",
-        title=f"UN vote network — Louvain community sizes ({year})",
+        title=f"UN vote network — Leiden community sizes ({year})",
         labels={"community": "Community ID", "n_countries": "Countries"},
     )
     fig.update_layout(xaxis_type="category")

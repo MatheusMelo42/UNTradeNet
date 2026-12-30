@@ -4,7 +4,7 @@ from src.eda.community_stability import (
     community_crosstabs_for_year,
     core_periphery_coefficient,
     core_periphery_labels,
-    louvain_partition,
+    leiden_partition,
     nmi_core_vs_periphery,
     node_community_table,
     partitions_by_year,

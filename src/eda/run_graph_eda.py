@@ -52,7 +52,7 @@ from src.eda.graph_topology_figures import (
 from src.eda.hypothesis_eda import h1_modularity_trend, h2_political_homophily
 from src.eda.network_layout_plots import run_network_layout_figures, _network_plot_settings
 from src.eda.weights import enrich_master_features
-from src.visualization.gephi_export import louvain_partitions_to_frame, run_gephi_export
+from src.visualization.gephi_export import leiden_partitions_to_frame, run_gephi_export
 from src.visualization.plotly_eda import PlotlyExportSettings, save_figure
 
 logger = logging.getLogger("untradenet.graph_eda")
@@ -87,10 +87,10 @@ def topology_summary_extended(
         vote_weight_col=vote_wcol,
         political_col=pol_col,
     )
-    _, _, louvain_q = partitions_by_year(
+    _, _, leiden_q = partitions_by_year(
         df,
         years,
-        random_state=int(gc.get("louvain_random_state", 42)),
+        random_state=int(gc.get("leiden_random_state", 42)),
         vote_min_quantile=vote_q,
         vote_weight_col=vote_wcol,
         political_col=pol_col,
@@ -119,7 +119,7 @@ def topology_summary_extended(
         rows.append(tr)
     ext = pd.DataFrame(rows)
     out = legacy.merge(ext, on="year", how="left")
-    return out.merge(louvain_q, on="year", how="left")
+    return out.merge(leiden_q, on="year", how="left")
 
 
 def run_graph_topology_eda(
@@ -145,7 +145,7 @@ def run_graph_topology_eda(
     vote_wcol = vote_graph_weight_col(config)
     work = prepare_work_df(master, political_col=pol_col)
     years = sorted(int(y) for y in work["year"].unique())
-    rs = int(gc.get("louvain_random_state", 42))
+    rs = int(gc.get("leiden_random_state", 42))
     vote_q = vote_min_quantile(config)
     taus = list(gc.get("temporal_nmi_tau", [1, 2, 3]))
     cross_taus = list(gc.get("temporal_cross_nmi_tau", taus))
@@ -156,7 +156,7 @@ def run_graph_topology_eda(
 
     result = GraphEdaResult()
 
-    wtn_parts, vote_parts, louvain_q = partitions_by_year(
+    wtn_parts, vote_parts, leiden_q = partitions_by_year(
         master,
         years,
         random_state=rs,
@@ -164,9 +164,9 @@ def run_graph_topology_eda(
         vote_weight_col=vote_wcol,
         political_col=pol_col,
     )
-    p_q = tab / "eda_louvain_q_by_year.csv"
-    louvain_q.to_csv(p_q, index=False)
-    result.tables["louvain_q"] = p_q
+    p_q = tab / "eda_leiden_q_by_year.csv"
+    leiden_q.to_csv(p_q, index=False)
+    result.tables["leiden_q"] = p_q
 
     topo = topology_summary_extended(master, unga, config)
     p_topo = tab / "eda_graph_topology_by_year.csv"
@@ -192,7 +192,7 @@ def run_graph_topology_eda(
     nmi_cp.to_csv(p_cp, index=False)
     result.tables["nmi_core_periphery"] = p_cp
 
-    h1 = h1_modularity_trend(louvain_q, break_year=int(gc.get("hypothesis", {}).get("h1_break_year", 2018)))
+    h1 = h1_modularity_trend(leiden_q, break_year=int(gc.get("hypothesis", {}).get("h1_break_year", 2018)))
     p_h1 = tab / "eda_h1_modularity_trend.csv"
     h1.to_csv(p_h1, index=False)
     result.tables["h1"] = p_h1
@@ -225,8 +225,8 @@ def run_graph_topology_eda(
 
         uy = unga[unga["year"] == year]
         ctabs = community_crosstabs_for_year(
-            nw.rename(columns={"louvain_community": "louvain_community_wtn"}),
-            nv.rename(columns={"louvain_community": "louvain_community_un"}),
+            nw.rename(columns={"leiden_community": "leiden_community_wtn"}),
+            nv.rename(columns={"leiden_community": "leiden_community_un"}),
             uy,
             year,
         )
@@ -243,9 +243,9 @@ def run_graph_topology_eda(
             paths = save_figure(f_ccdf, fig_dir / f"eda_degree_ccdf_{year}", export=export)
             result.figures[f"degree_ccdf_{year}"] = paths.get("html") or fig_dir / f"eda_degree_ccdf_{year}.html"
 
-            f_hm_w = fig_adjacency_heatmap(mat_w, labels_w, f"WTN sym adjacency (Louvain order) {year}")
+            f_hm_w = fig_adjacency_heatmap(mat_w, labels_w, f"WTN sym adjacency (Leiden order) {year}")
             save_figure(f_hm_w, fig_dir / f"eda_heatmap_wtn_{year}", export=export)
-            f_hm_v = fig_adjacency_heatmap(mat_v, labels_v, f"UN vote adjacency (Louvain order) {year}")
+            f_hm_v = fig_adjacency_heatmap(mat_v, labels_v, f"UN vote adjacency (Leiden order) {year}")
             save_figure(f_hm_v, fig_dir / f"eda_heatmap_un_{year}", export=export)
 
             save_figure(fig_top_betweenness(nw, year, "WTN", top_k), fig_dir / f"eda_betweenness_wtn_{year}", export=export)
@@ -260,13 +260,13 @@ def run_graph_topology_eda(
     comm_nodes.to_csv(tab / "eda_node_community_by_year.csv", index=False)
     result.tables["node_community"] = tab / "eda_node_community_by_year.csv"
 
-    parts_df = louvain_partitions_to_frame(wtn_parts, vote_parts, louvain_q)
+    parts_df = leiden_partitions_to_frame(wtn_parts, vote_parts, leiden_q)
     result.gephi = run_gephi_export(config, partitions=parts_df, years=years)
 
     if save_figures and export:
         save_figure(fig_temporal_nmi(nmi_all), fig_dir / "eda_temporal_nmi", export=export)
         save_figure(fig_temporal_cross_nmi(nmi_cross), fig_dir / "eda_temporal_cross_nmi", export=export)
-        save_figure(fig_Q_wtn_time_series(louvain_q), fig_dir / "eda_louvain_q_timeseries", export=export)
+        save_figure(fig_Q_wtn_time_series(leiden_q), fig_dir / "eda_leiden_q_timeseries", export=export)
         plot_years = [y for y in _network_plot_settings(config)["years"] if y in years]
         layout_paths = run_network_layout_figures(
             master,

@@ -41,7 +41,7 @@ def main() -> None:
     y0, y1 = inference_year_bounds(config)
     years = list(range(y0, y1 + 1))
     vote_q = vote_min_quantile(config)
-    rs = int(config["graphs"]["louvain_random_state"])
+    rs = int(config["graphs"]["leiden_random_state"])
 
     unga = pd.read_parquet(interim / "unga_country_year.parquet")
     master = enrich_master_features(pd.read_parquet(interim / "master_dyad_year.parquet"))

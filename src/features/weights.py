@@ -50,7 +50,12 @@ def add_political_lags(
     out = df.sort_values(["iso3_exporter", "iso3_importer", "year"]).copy()
     for lag in lags:
         lag_col = f"{col}_lag{lag}"
-        out[lag_col] = out.groupby(["iso3_exporter", "iso3_importer"], observed=True)[col].shift(lag)
+        # Match on calendar year. A positional shift() would pull an older value
+        # whenever a dyad has a gap year (no recorded trade).
+        keys = ["iso3_exporter", "iso3_importer", "year"]
+        past = out[keys + [col]].assign(year=out["year"] + lag).rename(columns={col: lag_col})
+        matched = out[keys].merge(past, on=keys, how="left", validate="one_to_one")
+        out[lag_col] = matched[lag_col].to_numpy()
     return out
 
 

@@ -313,7 +313,7 @@ exporter- and importer-year fixed effects that absorb time-varying multilateral 
 
 International trade is naturally a weighted directed network. @fagiolo2013 discuss null models and 
 topology of the world trade web; community detection (e.g., modularity maximization) summarizes 
-fragmentation into blocs [@fortunato2010]. Here, Louvain partitions on symmetrized export-reliance 
+fragmentation into blocs [@fortunato2010]. Here, Leiden partitions on symmetrized export-reliance 
 weights describe the WTN side of the comparison.
 
 ## 2.3 Political alignment and UNGA voting
@@ -342,7 +342,7 @@ fixed effects.
 in the World Trade Network associated with UNGA-based political alignment, after standard gravity 
 controls?
 
-**Sub-question 1 (structure).** Do Louvain partitions of trade and vote networks align more than 
+**Sub-question 1 (structure).** Do Leiden partitions of trade and vote networks align more than 
 expected under random relabelling of vote communities (Monte Carlo test on NMI)?
 
 **Sub-question 2 (dyadic weights).** Conditional on ln distance, contiguity, and common language, 
@@ -382,13 +382,13 @@ where $X_{{ij,t}}$ includes ln distance, border, common language, and **lagged**
 
 ## 4.2 Partition metrics and dyadic inference
 
-**Louvain communities and modularity.** Each year, weighted graphs (trade symmetrized; vote graph with the primary VoteAlign quantile threshold) are passed to the **Louvain** greedy heuristic (`python-louvain` on NetworkX) to maximize **modularity**
+**Leiden communities and modularity.** Each year, weighted graphs (trade symmetrized; vote graph with the primary VoteAlign quantile threshold) are passed to the **Leiden** algorithm (`leidenalg` on igraph; the best of 20 seeded runs is kept) to maximize **modularity**
 $$
 Q = \\frac{{1}}{{2m}} \\sum_{{ij}} \\left(A_{{ij}} - \\frac{{k_i k_j}}{{2m}}\\right) \\delta(c_i, c_j),
 $$
 where $A_{{ij}}$ is edge weight, $k_i$ is strength, $m$ is total weight, and $\\delta(c_i,c_j)=1$ when nodes share the same community label $c$. Reported $Q_{{\\mathrm{{wtn}}}}$ and $Q_{{\\mathrm{{vote}}}}$ summarize partition quality by year.
 
-**Cross-network congruence (same calendar year $t$, SQ1).** Louvain labels on the intersecting country set are compared with **normalized mutual information (NMI)**,
+**Cross-network congruence (same calendar year $t$, SQ1).** Leiden labels on the intersecting country set are compared with **normalized mutual information (NMI)**,
 $$
 \\mathrm{{NMI}}(U,V) = \\frac{{2\\, I(U;V)}}{{H(U) + H(V)}},
 $$
@@ -433,7 +433,7 @@ regression tables.
 ### 6.1.1 Network layout snapshots
 
 Each panel shows the **top 50** countries by weighted degree on a **spring layout** (reproducible seed), 
-with **Louvain** communities in color and ISO3 labels on the highest-betweenness nodes. Left: **symmetrized 
+with **Leiden** communities in color and ISO3 labels on the highest-betweenness nodes. Left: **symmetrized 
 export-reliance** trade network; right: **UN vote similarity** (dyads at or above the {vote_pct}th percentile of 
 VoteAlign, stratified top-50 subgraph for layout). Visual clusters complement—but do not replace—same-year NMI/ARI congruence in Section 6.3.
 
@@ -443,19 +443,19 @@ VoteAlign, stratified top-50 subgraph for layout). Visual clusters complement—
 
 ### 6.1.2 UN vote similarity network (detail)
 
-The UN-side graphs use **VoteAlign** dyads at or above the {vote_pct}th percentile on the dyad panel; edge weight is alignment intensity. Layout figures use a **community-stratified** top-50 subgraph so multiple Louvain blocs remain visible. 
-Louvain communities summarize diplomatic clusters; node color by **IdealPointFP** shows the latent left–right 
+The UN-side graphs use **VoteAlign** dyads at or above the {vote_pct}th percentile on the dyad panel; edge weight is alignment intensity. Layout figures use a **community-stratified** top-50 subgraph so multiple Leiden blocs remain visible. 
+Leiden communities summarize diplomatic clusters; node color by **IdealPointFP** shows the latent left–right 
 dimension underlying dyadic similarity.
 
-{_fig_block(figures["network_un_vote_2012"], "Figure 5c. UN vote network layout (Louvain), 2012")}
+{_fig_block(figures["network_un_vote_2012"], "Figure 5c. UN vote network layout (Leiden), 2012")}
 
-{_fig_block(figures["network_un_vote_2024"], "Figure 5d. UN vote network layout (Louvain), 2024")}
+{_fig_block(figures["network_un_vote_2024"], "Figure 5d. UN vote network layout (Leiden), 2024")}
 
 {_fig_block(figures["un_vote_idealpoint_2024"], "Figure 5e. UN vote network — nodes colored by IdealPointFP (2024)")}
 
-{_fig_block(figures["un_vote_communities_2024"], "Figure 5f. UN vote network — Louvain community sizes (2024)")}
+{_fig_block(figures["un_vote_communities_2024"], "Figure 5f. UN vote network — Leiden community sizes (2024)")}
 
-{_fig_block(figures["heatmap_un_2024"], "Figure 5g. UN vote adjacency heatmap (Louvain-ordered subgraph, 2024)")}
+{_fig_block(figures["heatmap_un_2024"], "Figure 5g. UN vote adjacency heatmap (Leiden-ordered subgraph, 2024)")}
 
 {_fig_block(figures["betweenness_un_2024"], "Figure 5h. Top betweenness centrality — UN vote network (2024)")}
 

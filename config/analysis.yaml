@@ -69,7 +69,7 @@ visualization:
 graphs:
   vote_edge_min_quantile: 0.0   # full vote similarity graph (all non-null dyads)
   vote_edge_weight_col: agree_fp
-  louvain_random_state: 42
+  leiden_random_state: 42
   temporal_nmi_tau: [1, 2, 3]
   temporal_cross_nmi_tau: [1, 2, 3]
   cross_nmi_bidirectional: false

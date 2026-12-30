@@ -146,7 +146,7 @@ def run_network_layout_figures(
             paths[f"vote_idealpoint_{year}"] = i_paths.get("png") or fig_dir / f"eda_network_un_vote_idealpoint_{year}.html"
 
         mat_v, labels_v = ordered_adjacency_matrix(Gu_v, pv, max_nodes=max_heat)
-        hm = fig_adjacency_heatmap(mat_v, labels_v, f"UN vote adjacency (Louvain order) {year}")
+        hm = fig_adjacency_heatmap(mat_v, labels_v, f"UN vote adjacency (Leiden order) {year}")
         hm_paths = save_figure(hm, fig_dir / f"eda_heatmap_un_{year}", export=export)
         paths[f"heatmap_un_{year}"] = hm_paths.get("png") or fig_dir / f"eda_heatmap_un_{year}.html"
 
@@ -167,7 +167,7 @@ def run_from_config(config: dict[str, Any] | None = None) -> dict[str, Path]:
     unga_path = interim / "unga_country_year.parquet"
     unga = pd.read_parquet(unga_path) if unga_path.is_file() else None
     years_all = sorted(int(y) for y in master["year"].unique())
-    rs = int(config.get("graphs", {}).get("louvain_random_state", 42))
+    rs = int(config.get("graphs", {}).get("leiden_random_state", 42))
     vote_q = vote_min_quantile(config)
     pol_col = political_column(config)
     vote_wcol = vote_graph_weight_col(config)

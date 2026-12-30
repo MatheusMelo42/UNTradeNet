@@ -26,7 +26,7 @@ from src.visualization.gephi_export import (
     export_gexf_snapshot,
     export_gexf_temporal,
     gephi_config,
-    louvain_partitions_to_frame,
+    leiden_partitions_to_frame,
     prepare_gephi_node_tables,
     write_gephi_readme,
 )
@@ -120,7 +120,7 @@ def export_variant(
     )
     work = work[work["year"].isin(years)]
 
-    wtn_parts, vote_parts, louvain_q = partitions_by_year(
+    wtn_parts, vote_parts, leiden_q = partitions_by_year(
         work,
         years,
         random_state=rs,
@@ -128,7 +128,7 @@ def export_variant(
         vote_weight_col=pol,
         political_col=pol,
     )
-    parts = louvain_partitions_to_frame(wtn_parts, vote_parts, louvain_q)
+    parts = leiden_partitions_to_frame(wtn_parts, vote_parts, leiden_q)
     node_wtn, node_vote = prepare_gephi_node_tables(parts, unga)
     enriched = enrich_master_features(master)
     edge_wtn, edge_vote = build_gephi_edge_tables(
@@ -212,7 +212,7 @@ def main() -> None:
     unga = pd.read_parquet(interim / "unga_country_year.parquet")
     y0, y1 = inference_year_bounds(config)
     years = list(range(y0, y1 + 1))
-    rs = int(config.get("graphs", {}).get("louvain_random_state", 42))
+    rs = int(config.get("graphs", {}).get("leiden_random_state", 42))
 
     export_variant(
         vote_min_quantile=0.0,

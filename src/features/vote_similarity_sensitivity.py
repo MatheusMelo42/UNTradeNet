@@ -8,7 +8,7 @@ import pandas as pd
 
 from src.data.io_utils import resolve_path
 from src.eda.graph_topology import build_trade_symmetrized_graph
-from src.eda.community_stability import louvain_partition
+from src.eda.community_stability import leiden_partition
 from src.models.congruence import cross_network_congruence
 
 DEFAULT_VOTE_EDGE_QUANTILES: tuple[float, ...] = (0.0, 0.5, 0.75, 0.9)
@@ -153,11 +153,11 @@ def congruence_by_metric(
     trade_parts: dict[int, dict] = {}
     for year in years:
         g_trade = build_trade_symmetrized_graph(work, year)
-        pw, _ = louvain_partition(g_trade, random_state=random_state)
+        pw, _ = leiden_partition(g_trade, random_state=random_state)
         trade_parts[year] = pw
     for year in years:
         g_vote = build_vote_graph_col(work, year, weight_col, min_quantile=min_quantile)
-        pv, _ = louvain_partition(g_vote, random_state=random_state)
+        pv, _ = leiden_partition(g_vote, random_state=random_state)
         row = cross_network_congruence(trade_parts[year], pv, year)
         row["weight_col"] = weight_col
         row["vote_edge_min_quantile"] = min_quantile

@@ -42,7 +42,7 @@ def build_gephi_edge_tables(
     political_col: str = "vote_align",
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
     """
-    Edge lists aligned with analysis graphs (Louvain input), not the full dyad panel.
+    Edge lists aligned with analysis graphs (Leiden input), not the full dyad panel.
     """
     from src.eda.graph_topology import build_trade_digraph, build_vote_graph, prepare_work_df
 
@@ -85,7 +85,7 @@ def prepare_gephi_node_tables(
     partitions: pd.DataFrame,
     unga: pd.DataFrame | None = None,
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """Node tables for trade vs vote Gephi imports (ModularityClass = Louvain on that network)."""
+    """Node tables for trade vs vote Gephi imports (ModularityClass = Leiden on that network)."""
     base = partitions.copy()
     if unga is not None and "ideal_point_fp" in unga.columns:
         base = base.merge(
@@ -115,11 +115,11 @@ def _finalize_gephi_nodes(
             nodes_out["iso3"] = nodes_out[id_col].astype(str)
     if "TimeInterval" not in nodes_out.columns and "year" in nodes_out.columns:
         nodes_out["TimeInterval"] = nodes_out["year"].apply(format_time_interval)
-    if "louvain_community" in nodes_out.columns:
+    if "leiden_community" in nodes_out.columns:
         if "ModularityClass" not in nodes_out.columns:
-            nodes_out = nodes_out.rename(columns={"louvain_community": "ModularityClass"})
+            nodes_out = nodes_out.rename(columns={"leiden_community": "ModularityClass"})
         else:
-            nodes_out = nodes_out.drop(columns=["louvain_community"])
+            nodes_out = nodes_out.drop(columns=["leiden_community"])
     if "TimeInterval" in nodes_out.columns:
         validate_time_interval(nodes_out["TimeInterval"])
     if name_map:
@@ -337,7 +337,7 @@ def write_gephi_readme(
         f"Vote edges include **all** non-null dyadic `{vote_weight_col}` values (full graph)."
         if vote_min_quantile <= 0.0
         else f"Vote edges keep dyads with `{vote_weight_col}` at or above the **{pct}th percentile** "
-        f"(same rule as Louvain on the vote graph)."
+        f"(same rule as Leiden on the vote graph)."
     )
     text = f"""# Gephi import guide (UNTradeNet)
 
@@ -385,10 +385,10 @@ Dynamic exports include **`TimeInterval`** (ISO year `YYYY`) on every row. Use G
 
 ## Node attributes
 
-- **ModularityClass** — Louvain community on that network (trade or vote).
+- **ModularityClass** — Leiden community on that network (trade or vote).
 - **TradeCommunity** / **VoteCommunity** — community on the *other* network (for comparison).
 - **ideal_point_fp** — UNGA ideal point (when merged from partitions export).
-- **Q_wtn**, **Q_vote** — modularity quality for that year's Louvain run.
+- **Q_wtn**, **Q_vote** — modularity quality for that year's Leiden run.
 - **iso3** — ISO 3166-1 alpha-3 code (nodes only).
 
 Regenerate: `python scripts/export_gephi.py`
@@ -413,13 +413,13 @@ def mirror_gephi_tree(source_dir: Path, dest_dir: Path) -> None:
             shutil.copy2(item, target)
 
 
-def louvain_partitions_to_frame(
+def leiden_partitions_to_frame(
     wtn_parts: dict[int, dict[Any, int]],
     vote_parts: dict[int, dict[Any, int]],
-    louvain_q: pd.DataFrame,
+    leiden_q: pd.DataFrame,
 ) -> pd.DataFrame:
-    q_w = louvain_q.set_index("year")["Q_wtn"].to_dict() if "Q_wtn" in louvain_q.columns else {}
-    q_v = louvain_q.set_index("year")["Q_vote"].to_dict() if "Q_vote" in louvain_q.columns else {}
+    q_w = leiden_q.set_index("year")["Q_wtn"].to_dict() if "Q_wtn" in leiden_q.columns else {}
+    q_v = leiden_q.set_index("year")["Q_vote"].to_dict() if "Q_vote" in leiden_q.columns else {}
     rows: list[dict[str, Any]] = []
     for year in wtn_parts:
         for iso, c_trade in wtn_parts[year].items():
@@ -561,8 +561,8 @@ def build_gephi_node_tables(node_wtn: pd.DataFrame, node_vote: pd.DataFrame) -> 
     vote = node_vote.copy()
     wtn["TimeInterval"] = wtn["year"].apply(format_time_interval)
     vote["TimeInterval"] = vote["year"].apply(format_time_interval)
-    if "louvain_community" in wtn.columns and "ModularityClass" not in wtn.columns:
-        wtn = wtn.rename(columns={"louvain_community": "ModularityClass"})
-    if "louvain_community" in vote.columns and "ModularityClass" not in vote.columns:
-        vote = vote.rename(columns={"louvain_community": "ModularityClass"})
+    if "leiden_community" in wtn.columns and "ModularityClass" not in wtn.columns:
+        wtn = wtn.rename(columns={"leiden_community": "ModularityClass"})
+    if "leiden_community" in vote.columns and "ModularityClass" not in vote.columns:
+        vote = vote.rename(columns={"leiden_community": "ModularityClass"})
     return wtn, vote

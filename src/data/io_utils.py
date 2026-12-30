@@ -125,7 +125,7 @@ def political_column(config: dict[str, Any]) -> str:
 
 
 def vote_graph_weight_col(config: dict[str, Any]) -> str:
-    """Edge weight column for UN vote similarity graphs (Louvain, NMI)."""
+    """Edge weight column for UN vote similarity graphs (Leiden, NMI)."""
     graphs = config.get("graphs", {})
     key = graphs.get("vote_edge_weight_col")
     if key:

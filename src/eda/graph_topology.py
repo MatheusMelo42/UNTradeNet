@@ -294,7 +294,7 @@ def node_centrality_wtn(
                 "out_strength": Gd.out_degree(n, weight="weight"),
                 "betweenness": bet.get(n, float("nan")),
                 "eigenvector": ev.get(n, float("nan")),
-                "louvain_community": partition.get(n) if partition else None,
+                "leiden_community": partition.get(n) if partition else None,
             }
         )
     return pd.DataFrame(rows)
@@ -318,7 +318,7 @@ def node_centrality_vote(
                 "strength": Gu.degree(n, weight="weight"),
                 "betweenness": bet.get(n, float("nan")),
                 "eigenvector": ev.get(n, float("nan")),
-                "louvain_community": partition.get(n) if partition else None,
+                "leiden_community": partition.get(n) if partition else None,
             }
         )
     return pd.DataFrame(rows)

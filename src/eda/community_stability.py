@@ -1,4 +1,4 @@
-"""Louvain partitions, temporal NMI, core-periphery, per-year crosstabs."""
+"""Leiden partitions, temporal NMI, core-periphery, per-year crosstabs."""
 
 from __future__ import annotations
 
@@ -9,10 +9,8 @@ import numpy as np
 import pandas as pd
 from sklearn.metrics import normalized_mutual_info_score
 
-try:
-    import community as community_louvain
-except ImportError:
-    community_louvain = None
+import igraph as ig
+import leidenalg
 
 from src.eda.graph_topology import (
     build_trade_digraph,
@@ -21,19 +19,44 @@ from src.eda.graph_topology import (
     gini_coefficient,
     prepare_work_df,
 )
-def louvain_partition(
+def _to_igraph(G: nx.Graph) -> tuple[ig.Graph, list[Any]]:
+    nodes = list(G.nodes())
+    pos = {n: i for i, n in enumerate(nodes)}
+    edges = [(pos[u], pos[v], float(d.get("weight", 1.0))) for u, v, d in G.edges(data=True) if u != v]
+    edges = [e for e in edges if e[2] > 0]
+    H = ig.Graph(n=len(nodes), edges=[e[:2] for e in edges], edge_attrs={"weight": [e[2] for e in edges]})
+    return H, nodes
+
+
+def leiden_partition(
     G: nx.Graph,
     *,
     random_state: int = 42,
     resolution: float = 1.0,
+    n_runs: int = 20,
 ) -> tuple[dict[Any, int], float]:
-    if G.number_of_nodes() == 0 or community_louvain is None:
+    """Leiden algorithm (Traag, Waltman and van Eck 2019) for modularity with a resolution parameter.
+
+    Each run repeats the algorithm until the partition no longer changes. Of `n_runs` runs with different
+    seeds the one with the highest quality is kept. Returns (country -> community, modularity at resolution 1).
+    """
+    if G.number_of_nodes() == 0:
         return {}, float("nan")
-    part = community_louvain.best_partition(
-        G, weight="weight", random_state=random_state, resolution=resolution
-    )
-    mod = community_louvain.modularity(part, G, weight="weight")
-    return part, float(mod)
+    H, nodes = _to_igraph(G)
+    runs = [
+        leidenalg.find_partition(
+            H,
+            leidenalg.RBConfigurationVertexPartition,
+            weights="weight",
+            resolution_parameter=resolution,
+            n_iterations=-1,
+            seed=random_state + r,
+        )
+        for r in range(n_runs)
+    ]
+    best = max(runs, key=lambda p: p.quality())
+    mod = H.modularity(best.membership, weights="weight") if H.ecount() else float("nan")
+    return dict(zip(nodes, best.membership)), float(mod)
 
 
 def partitions_by_year(
@@ -46,19 +69,19 @@ def partitions_by_year(
     vote_weight_col: str = "vote_align",
     political_col: str = "vote_align",
 ) -> tuple[dict[int, dict], dict[int, dict], pd.DataFrame]:
-    """Returns (wtn_sym_partitions, vote_partitions, louvain_q_df)."""
+    """Returns (wtn_sym_partitions, vote_partitions, leiden_q_df)."""
     work = prepare_work_df(df, political_col=political_col)
     wtn_parts: dict[int, dict] = {}
     vote_parts: dict[int, dict] = {}
     rows = []
     for year in years:
         Gu_wtn = build_trade_symmetrized_graph(work, year)
-        pw, Qw = louvain_partition(Gu_wtn, random_state=random_state, resolution=resolution)
+        pw, Qw = leiden_partition(Gu_wtn, random_state=random_state, resolution=resolution)
         wtn_parts[year] = pw
         Gu_v = build_vote_graph(
             work, year, min_quantile=vote_min_quantile, weight_col=vote_weight_col
         )
-        pv, Qv = louvain_partition(Gu_v, random_state=random_state, resolution=resolution)
+        pv, Qv = leiden_partition(Gu_v, random_state=random_state, resolution=resolution)
         vote_parts[year] = pv
         rows.append(
             {
@@ -72,7 +95,7 @@ def partitions_by_year(
     return wtn_parts, vote_parts, pd.DataFrame(rows)
 
 
-def louvain_resolution_sensitivity(
+def leiden_resolution_sensitivity(
     df: pd.DataFrame,
     years: list[int],
     resolutions: list[float],
@@ -85,7 +108,7 @@ def louvain_resolution_sensitivity(
     bidirectional: bool = False,
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
     """
-    Sweep Louvain resolution; return (cross_nmi_detail, summary_by_resolution).
+    Sweep Leiden resolution; return (cross_nmi_detail, summary_by_resolution).
 
     Cross-network NMI uses the primary lead-lag spec (trade at t vs vote at t−τ).
     Summary also reports same-year trade–vote congruence NMI for comparison.
@@ -107,14 +130,14 @@ def louvain_resolution_sensitivity(
         cross = temporal_nmi_cross_network(
             wtn_parts, vote_parts, years, cross_taus, bidirectional=bidirectional
         )
-        cross["louvain_resolution"] = float(res)
+        cross["leiden_resolution"] = float(res)
         cross_frames.append(cross)
 
         congruence = congruence_by_year(wtn_parts, vote_parts, years)
         cross_valid = cross["nmi"].dropna()
         summary_rows.append(
             {
-                "louvain_resolution": float(res),
+                "leiden_resolution": float(res),
                 "mean_cross_nmi": float(cross_valid.mean()) if len(cross_valid) else float("nan"),
                 "std_cross_nmi": float(cross_valid.std()) if len(cross_valid) > 1 else float("nan"),
                 "n_cross_obs": int(len(cross_valid)),
@@ -308,15 +331,15 @@ def community_crosstabs_for_year(
     terc = _ideal_point_tercile(unga_year)
     merged["ideal_point_bin"] = merged["iso3"].map(terc.to_dict())
     out: dict[str, pd.DataFrame] = {}
-    if "louvain_community_wtn" in merged.columns and merged["ideal_point_bin"].notna().any():
+    if "leiden_community_wtn" in merged.columns and merged["ideal_point_bin"].notna().any():
         out["wtn_community_x_idealpoint"] = pd.crosstab(
-            merged["louvain_community_wtn"],
+            merged["leiden_community_wtn"],
             merged["ideal_point_bin"],
         )
-    if "louvain_community_wtn" in merged.columns and "louvain_community_un" in merged.columns:
+    if "leiden_community_wtn" in merged.columns and "leiden_community_un" in merged.columns:
         out["wtn_community_x_un_community"] = pd.crosstab(
-            merged["louvain_community_wtn"],
-            merged["louvain_community_un"],
+            merged["leiden_community_wtn"],
+            merged["leiden_community_un"],
         )
     return out
 

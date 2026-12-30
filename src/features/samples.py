@@ -6,6 +6,18 @@ import pandas as pd
 
 SAMPLE_IDS = ("full_trade", "qap_ready", "ppml_ready", "core_unga")
 
+# Left out of the primary samples (qap_ready, ppml_ready). None = every year.
+# SCG is the code of Serbia and Montenegro until 2005. core_unga keeps both countries.
+PRIMARY_EXCLUSIONS: dict[str, tuple[int, ...] | None] = {"SRB": None, "SCG": None, "CIV": (2024,)}
+
+
+def drop_primary_exclusions(df: pd.DataFrame) -> pd.DataFrame:
+    drop = pd.Series(False, index=df.index)
+    for iso3, years in PRIMARY_EXCLUSIONS.items():
+        hit = (df["iso3_exporter"] == iso3) | (df["iso3_importer"] == iso3)
+        drop |= hit if years is None else hit & df["year"].isin(years)
+    return df[~drop]
+
 
 def filter_full_trade(df: pd.DataFrame) -> pd.DataFrame:
     return df.copy()
@@ -27,6 +39,7 @@ def filter_qap_ready(df: pd.DataFrame, *, political_col: str = "vote_align") -> 
     out = df.dropna(
         subset=["trade_weight", political_col, "distw_harmonic", "contig", "comlang_off"]
     )
+    out = drop_primary_exclusions(out)
     return out[out["iso3_exporter"] != out["iso3_importer"]].copy()
 
 

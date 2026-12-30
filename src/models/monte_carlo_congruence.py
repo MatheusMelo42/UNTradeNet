@@ -85,7 +85,7 @@ def run(
     config = config or load_config("config/analysis.yaml")
     processed = ensure_dir(resolve_path(config, "processed"))
     n_perm = permutation_count(config, "monte_carlo")
-    rng = np.random.default_rng(int(config.get("graphs", {}).get("louvain_random_state", 42)))
+    rng = np.random.default_rng(int(config.get("graphs", {}).get("leiden_random_state", 42)))
 
     if reuse_topology:
         topo = run_topology(config, panel=panel, vote_rule=vote_rule)

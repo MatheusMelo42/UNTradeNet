@@ -1,4 +1,4 @@
-"""Louvain resolution sensitivity → reports/tables (primary panel, config graphs)."""
+"""Leiden resolution sensitivity → reports/tables (primary panel, config graphs)."""
 
 from __future__ import annotations
 
@@ -24,11 +24,11 @@ from src.data.io_utils import (
     vote_graph_weight_col,
     vote_min_quantile,
 )
-from src.eda.community_stability import louvain_resolution_sensitivity
+from src.eda.community_stability import leiden_resolution_sensitivity
 from src.features.samples import get_sample
 from src.features.weights import enrich_master_features
 
-# Resolution grid: 0.5–3.0 inclusive, step 0.25 (default Louvain resolution = 1.0)
+# Resolution grid: 0.5–3.0 inclusive, step 0.25 (default Leiden resolution = 1.0)
 RESOLUTION_MIN = 0.5
 RESOLUTION_MAX = 3.0
 RESOLUTION_STEP = 0.25
@@ -42,7 +42,7 @@ def main() -> None:
 
     y0, y1 = inference_year_bounds(config)
     gc = config.get("graphs", {})
-    rs = int(gc.get("louvain_random_state", 42))
+    rs = int(gc.get("leiden_random_state", 42))
     cross_taus = list(gc.get("temporal_cross_nmi_tau", gc.get("temporal_nmi_tau", [1, 2, 3])))
     cross_bidir = bool(gc.get("cross_nmi_bidirectional", False))
     vote_q = vote_min_quantile(config)
@@ -62,8 +62,8 @@ def main() -> None:
     work = get_sample(work, sample_id, unga_country_year=unga, political_col=pol_col)
     years = sorted(int(y) for y in work["year"].unique())
 
-    with timed_step("louvain_resolution_sensitivity"):
-        detail, summary = louvain_resolution_sensitivity(
+    with timed_step("leiden_resolution_sensitivity"):
+        detail, summary = leiden_resolution_sensitivity(
             work,
             years,
             resolutions,
@@ -86,16 +86,16 @@ def main() -> None:
         "resolution_min": RESOLUTION_MIN,
         "resolution_max": RESOLUTION_MAX,
         "resolution_step": RESOLUTION_STEP,
-        "louvain_random_state": rs,
+        "leiden_random_state": rs,
     }
     for col, val in meta.items():
         detail[col] = val if not isinstance(val, list) else str(val)
         summary[col] = val if not isinstance(val, list) else str(val)
 
-    detail_path = tab / "louvain_resolution_cross_nmi_detail.csv"
-    summary_path = tab / "louvain_resolution_sensitivity_summary.csv"
+    detail_path = tab / "leiden_resolution_cross_nmi_detail.csv"
+    summary_path = tab / "leiden_resolution_sensitivity_summary.csv"
     detail.to_csv(detail_path, index=False)
-    summary.sort_values("louvain_resolution").to_csv(summary_path, index=False)
+    summary.sort_values("leiden_resolution").to_csv(summary_path, index=False)
     print(f"Wrote {summary_path} ({len(summary)} resolutions, years {y0}–{y1})")
 
 

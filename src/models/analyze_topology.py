@@ -1,4 +1,4 @@
-"""Phase 3: Louvain partitions, congruence, temporal NMI → data/processed."""
+"""Phase 3: Leiden partitions, congruence, temporal NMI → data/processed."""
 
 from __future__ import annotations
 
@@ -53,7 +53,7 @@ def run(
     vote_q = vote_min_quantile(config, vote_rule)
     vote_wcol = vote_graph_weight_col(config)
     pol_col = political_column(config)
-    rs = int(config.get("graphs", {}).get("louvain_random_state", 42))
+    rs = int(config.get("graphs", {}).get("leiden_random_state", 42))
     taus = list(config.get("graphs", {}).get("temporal_nmi_tau", [1, 2, 3]))
     cross_taus = list(config.get("graphs", {}).get("temporal_cross_nmi_tau", taus))
     cross_bidir = bool(config.get("graphs", {}).get("cross_nmi_bidirectional", False))
@@ -65,7 +65,7 @@ def run(
     work = get_sample(work, sample_id, unga_country_year=unga, political_col=pol_col)
     years = sorted(int(y) for y in work["year"].unique())
 
-    wtn_parts, vote_parts, louvain_q = partitions_by_year(
+    wtn_parts, vote_parts, leiden_q = partitions_by_year(
         work,
         years,
         random_state=rs,
@@ -77,7 +77,7 @@ def run(
     for year in years:
         pw, pv = wtn_parts[year], vote_parts[year]
         nodes = sorted(set(pw.keys()) | set(pv.keys()))
-        q_row = louvain_q[louvain_q["year"] == year]
+        q_row = leiden_q[leiden_q["year"] == year]
         qw = float(q_row["Q_wtn"].iloc[0]) if len(q_row) else float("nan")
         qv = float(q_row["Q_un_primary"].iloc[0]) if len(q_row) else float("nan")
         for iso in nodes:

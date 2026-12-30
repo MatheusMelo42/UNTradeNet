@@ -12,8 +12,8 @@ from src.eda.graph_topology import (
 )
 
 
-def h1_modularity_trend(louvain_q: pd.DataFrame, break_year: int = 2018) -> pd.DataFrame:
-    q = louvain_q.copy()
+def h1_modularity_trend(leiden_q: pd.DataFrame, break_year: int = 2018) -> pd.DataFrame:
+    q = leiden_q.copy()
     q["period"] = q["year"].apply(lambda y: "post_break" if y >= break_year else "pre_break")
     summary = q.groupby("period")["Q_wtn"].agg(["mean", "count", "min", "max"]).reset_index()
     if len(q) >= 2:
