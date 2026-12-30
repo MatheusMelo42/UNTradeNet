@@ -608,3 +608,9 @@ reports/figures/agree_fp_p90/eda_un_vote_communities_2018.png
 reports/figures/agree_fp_p90/eda_un_vote_communities_2024.html
 reports/figures/agree_fp_p90/eda_un_vote_communities_2024.pdf
 reports/figures/agree_fp_p90/eda_un_vote_communities_2024.png
+
+# Raw data extracts and temporary BACI files
+thesis/experiments/votes.csv.gz
+thesis/experiments/ideal.csv.gz
+thesis/experiments/trade_pairs.csv.gz
+data/interim/.baci_year_staging/
