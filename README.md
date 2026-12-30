@@ -59,7 +59,7 @@ Optional robustness (longer):
 python scripts/run_inference.py --robustness full_panel,vote_full,core_unga,ppml_lags
 ```
 
-Outputs land in **`data/processed/`** (partitions, congruence NMI/ARI, Monte Carlo p-values, MRQAP, PPML). **`temporal_nmi_*`** = same-network stability; **`temporal_cross_nmi_*`** = cross-network lead–lag robustness (trade partition at *t* vs vote at *t−τ*). Thesis gravity table: **`reports/tables/gravity_ppml_main.tex`** / **`.csv`** (six progressive PPML specs). Notebooks **`10_inference_results.ipynb`** and **`11_gravity_regression_table.ipynb`** summarize CSVs.
+Outputs land in **`data/processed/`** (partitions, congruence NMI/ARI, Monte Carlo p-values, MRQAP, PPML). **`temporal_nmi_*`** = same-network stability; **`temporal_cross_nmi_*`** = cross-network lead–lag robustness (trade partition at *t* vs vote at *t−τ*). Regressions reported in the thesis: `python src/regressions/thesis/run_all.py`, output in **`data/processed/thesis_regressions/`**. The older PPML grid is in `reports/tables/gravity_ppml_main.tex` / `.csv` and is superseded. Notebooks **`10_inference_results.ipynb`** and **`11_gravity_regression_table.ipynb`** summarize CSVs.
 
 **Advisor preliminary report (TCC-style PDF):** `python scripts/build_advisor_report.py` → [`reports/preliminary_advisor_report.pdf`](reports/preliminary_advisor_report.pdf) (includes the full six-column PPML table and methodology formulas).
 

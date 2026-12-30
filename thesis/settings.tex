@@ -1,0 +1,38 @@
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{mathptmx}                       % Times 12pt
+\usepackage[left=2.5cm,right=2.5cm,top=2.5cm,bottom=2.5cm]{geometry}
+\usepackage[onehalfspacing]{setspace}       % justified text is the LaTeX default
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\graphicspath{{figures/}}
+\usepackage{booktabs,makecell,threeparttable,pdflscape}
+\usepackage{csquotes}
+\usepackage[font=small,labelfont=bf]{caption}
+\addto\captionsenglish{\renewcommand{\figurename}{Fig.}\renewcommand{\tablename}{Tab.}}
+
+% Lists of figures and tables read "Fig. 1: ..." / "Tab. 1: ..."
+\usepackage{tocloft}
+\renewcommand{\cftfigpresnum}{Fig.~}
+\renewcommand{\cftfigaftersnum}{:}
+\renewcommand{\cfttabpresnum}{Tab.~}
+\renewcommand{\cfttabaftersnum}{:}
+\setlength{\cftfignumwidth}{4.5em}
+\setlength{\cfttabnumwidth}{4.5em}
+\usepackage[nottoc]{tocbibind}              % lists and bibliography appear in the TOC
+
+% Harvard author-year: Melitz (2003) / (Levinsohn and Petrin 2003)
+\usepackage[authoryear,round]{natbib}
+\bibpunct{(}{)}{;}{a}{}{,}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+% Thesis data: fill in once
+\newcommand{\thesistitle}{The Structural Fragmentation of Global Trade}  % TODO: must match the examination office confirmation exactly
+\newcommand{\thesisauthor}{Matheus Santos Melo}
+\newcommand{\matriculation}{TODO}
+\newcommand{\examiner}{TODO}
+\newcommand{\supervisor}{TODO}
+\newcommand{\submissiondate}{TODO}

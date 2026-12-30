@@ -1,0 +1,178 @@
+# Single source of truth for Phase 0-1 ingestion and EDA
+
+paths:
+  raw_baci_trade_main: "data/raw/Trade Main"
+  raw_baci_hs22: "data/raw/Trade Main/BACI_HS22_V202601"
+  raw_baci_hs17: "data/raw/Trade Main/BACI_HS17_V202601"
+  raw_baci_hs02: "data/raw/Trade Main/BACI_HS02_V202601"
+  raw_unga: "data/raw/UN/dataverse_files"
+  raw_un_votes: "data/raw/UN/raw_votes"
+  raw_gravity: "data/raw/Trade complementary/Gravity_csv_V202211"
+  interim: "data/interim"
+  processed: "data/processed"
+  reports_figures: "reports/figures"
+  reports_tables: "reports/tables"
+
+trade:
+  hs_revision_target: "HS17"
+  hs_revision_bootstrap: "HS22"
+  # First folder with trade CSVs wins (HS17 preferred when present)
+  hs_revision_order: ["HS17", "HS22", "HS02"]
+  # Values in BACI CSV are thousand USD; multiply by this for USD
+  value_thousand_usd_to_usd: 1000
+
+years:
+  analysis_start: 2002
+  analysis_end: 2024
+  bootstrap_start: 2022
+  bootstrap_end: 2024
+
+unga:
+  measure: "IdealPointFP"
+  source_file: "IdealpointestimatesFP_2026FP.csv"
+  dyads_file: "IdealPointDyads1946-2025.csv"
+  include_2025: true
+  unga_2025_sensitivity: true
+
+unga_rollcalls:
+  enabled: true
+  path_key: raw_un_votes
+  source_file: "2026_10_15_votes_ga.csv"
+  vote_yes: "Y"
+  vote_no: "N"
+  exclude: ["A", "X"]
+  min_mutual_votes: 5
+  chunk_size: 500000
+
+gravity:
+  main_file: "Gravity_V202211.csv"
+  countries_file: "Countries_V202211.csv"
+
+ingestion:
+  baci_chunk_size: 500_000
+  gravity_chunk_size: 500_000
+  # When only HS22 exists, use bootstrap years; HS02/HS17 use analysis_start–end
+  prefer_bootstrap_when_target_missing: false
+  # Write one interim parquet per year while reading large product-level CSVs
+  baci_stage_per_year: true
+
+# Plotly EDA + thesis figure exports (requires kaleido for PNG/PDF)
+visualization:
+  plotly:
+    export_html: true
+    export_png: true
+    export_pdf: true
+    width: 900
+    height: 450
+    scale: 2
+
+graphs:
+  vote_edge_min_quantile: 0.0   # full vote similarity graph (all non-null dyads)
+  vote_edge_weight_col: agree_fp
+  louvain_random_state: 42
+  temporal_nmi_tau: [1, 2, 3]
+  temporal_cross_nmi_tau: [1, 2, 3]
+  cross_nmi_bidirectional: false
+  core_periphery:
+    trade_core_quantile: 0.75
+  hypothesis:
+    h1_break_year: 2018
+  topology:
+    top_k_nodes: 15
+    heatmap_max_nodes: 80
+    path_sample_max_nodes: 250
+  gephi:
+    output_dir: data/processed/gephi
+    reports_dir: reports/gephi
+    min_trade_weight: 0.0
+    snapshot_years: [2012, 2018, 2024]
+    include_gexf: true
+    include_temporal_gexf: true
+  network_plots:
+    years: [2012, 2024]
+    max_nodes: 50
+    layout_seed: 42
+    label_top_betweenness: 15
+    subgraph_mode: stratified
+    plot_edge_min_quantile: 0.75
+
+# Thesis inference (Phases 2–8): primary 2012–2024, robustness full panel from analysis_start
+inference:
+  primary_start: 2012
+  primary_end: 2024
+  robustness_start: 2002
+  sample_id: qap_ready
+  political:
+    column: agree_fp
+  monte_carlo:
+    permutations: 9999
+    dev_permutations: 499
+    use_dev: false
+  mrqap:
+    permutations: 5000
+    dev_permutations: 499
+    use_dev: false
+    controls:
+      - log_distw_harmonic
+      - contig
+      - comlang_off
+  ppml:
+    lags: [1, 2, 3]
+    fe_exporter_year: true
+    fe_importer_year: true
+    table_export: true
+    specs:
+      - id: "(1)"
+        label: Baseline gravity
+        include_vote: false
+        include_gdp: true
+        lag: 1
+        fe_exporter_year: false
+        fe_importer_year: false
+        panel: primary
+        sample_id: ppml_ready
+      - id: "(2)"
+        label: "+ Political alignment"
+        include_vote: true
+        include_gdp: true
+        lag: 1
+        fe_exporter_year: false
+        fe_importer_year: false
+        panel: primary
+        sample_id: ppml_ready
+      - id: "(3)"
+        label: Full PPML (main)
+        include_vote: true
+        include_gdp: false
+        lag: 1
+        fe_exporter_year: true
+        fe_importer_year: true
+        panel: primary
+        sample_id: ppml_ready
+      - id: "(4)"
+        label: Long panel
+        include_vote: true
+        include_gdp: false
+        lag: 1
+        fe_exporter_year: true
+        fe_importer_year: true
+        panel: full
+        sample_id: ppml_ready
+      - id: "(5)"
+        label: Core UNGA
+        include_vote: true
+        include_gdp: false
+        lag: 1
+        fe_exporter_year: true
+        fe_importer_year: true
+        panel: primary
+        sample_id: core_unga
+      - id: "(6)"
+        label: Lag t-2
+        include_vote: true
+        include_gdp: false
+        lag: 2
+        fe_exporter_year: true
+        fe_importer_year: true
+        panel: primary
+        sample_id: ppml_ready

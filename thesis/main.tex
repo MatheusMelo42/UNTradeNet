@@ -1,0 +1,38 @@
+% Bachelor thesis, LMU Munich, Department of Economics.
+% Layout follows the chair's "Guidelines for Writing a Seminar, Bachelor or Master Thesis".
+\documentclass[12pt,a4paper]{article}
+\input{settings}
+
+\begin{document}
+
+\input{frontmatter/titlepage}
+
+% Front matter: Roman page numbers, none on the title page
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+\listoffigures
+\listoftables
+\input{frontmatter/abbreviations}
+\clearpage
+
+% Main text: Arabic numbers from the first text page to the last page
+\pagenumbering{arabic}
+\input{chapters/01_introduction}
+\input{chapters/02_literature}
+\input{chapters/03_empirical}
+\input{chapters/04_discussion}
+\input{chapters/05_conclusion}
+
+\clearpage
+\appendix
+\input{backmatter/appendix}
+
+\clearpage
+\bibliographystyle{lmuecon}
+\bibliography{references}   % cited entries only: never add \nocite{*}
+
+\clearpage
+\input{backmatter/declaration}
+
+\end{document}
