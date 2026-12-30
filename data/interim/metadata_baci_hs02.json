@@ -1,7 +1,7 @@
 {
   "hs_revision": "HS02",
   "hs_revision_target": "HS17",
-  "source_dir": "C:\\Users\\matheus.melo\\Projetos\\UNTradeNet\\data\\raw\\Trade Main\\BACI_HS02_V202601",
+  "source_dir": "/Users/sternengreifer/Library/CloudStorage/GoogleDrive-megdom.matheusmegdom@gmail.com/My Drive/Documents_sync/Projects/UNTradeNet/data/raw/Trade Main/BACI_HS02_V202601",
   "used_bootstrap": false,
   "coverage_incomplete": true,
   "years_requested": [

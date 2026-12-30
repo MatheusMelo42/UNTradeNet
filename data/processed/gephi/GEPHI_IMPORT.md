@@ -44,10 +44,10 @@ Vote edges include **all** non-null dyadic `agree_fp` values (full graph).
 
 ## Node attributes
 
-- **ModularityClass** — Louvain community on that network (trade or vote).
+- **ModularityClass** — Leiden community on that network (trade or vote).
 - **TradeCommunity** / **VoteCommunity** — community on the *other* network (for comparison).
 - **ideal_point_fp** — UNGA ideal point (when merged from partitions export).
-- **Q_wtn**, **Q_vote** — modularity quality for that year's Louvain run.
+- **Q_wtn**, **Q_vote** — modularity quality for that year's Leiden run.
 - **iso3** — ISO 3166-1 alpha-3 code (nodes only).
 
 Regenerate: `python scripts/export_gephi.py`

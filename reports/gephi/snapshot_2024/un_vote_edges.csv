@@ -23,7 +23,6 @@ Angola,Canada,0.55607476635514,Undirected
 Angola,Switzerland,0.654205607476635,Undirected
 Angola,Chile,0.901869158878505,Undirected
 Angola,China,0.834905660377358,Undirected
-Angola,CÃ´te d'Ivoire,0.924418604651163,Undirected
 Angola,Cameroon,0.870967741935484,Undirected
 Angola,Dem. Rep. of the Congo,0.924050632911392,Undirected
 Angola,Congo,0.968085106382979,Undirected
@@ -116,7 +115,6 @@ Angola,Singapore,0.920560747663551,Undirected
 Angola,Sierra Leone,0.953125,Undirected
 Angola,El Salvador,0.933333333333333,Undirected
 Angola,Somalia,0.992537313432836,Undirected
-Angola,Serbia,0.797619047619048,Undirected
 Angola,Sao Tome and Principe,0.932432432432432,Undirected
 Angola,Slovakia,0.588785046728972,Undirected
 Angola,Slovenia,0.621495327102804,Undirected
@@ -197,7 +195,6 @@ Albania,Canada,0.929824561403509,Undirected
 Albania,Switzerland,0.899122807017544,Undirected
 Albania,Chile,0.684210526315789,Undirected
 Albania,China,0.504424778761062,Undirected
-Albania,CÃ´te d'Ivoire,0.640449438202247,Undirected
 Albania,Colombia,0.644736842105263,Undirected
 Albania,Costa Rica,0.685840707964602,Undirected
 Albania,Cyprus,0.855263157894737,Undirected
@@ -269,7 +266,6 @@ Albania,Saudi Arabia,0.548672566371681,Undirected
 Albania,Senegal,0.58411214953271,Undirected
 Albania,Singapore,0.649122807017544,Undirected
 Albania,El Salvador,0.629464285714286,Undirected
-Albania,Serbia,0.777777777777778,Undirected
 Albania,Suriname,0.65,Undirected
 Albania,Slovakia,0.960526315789474,Undirected
 Albania,Slovenia,0.947368421052632,Undirected
@@ -326,7 +322,6 @@ Andorra,Canada,0.86036036036036,Undirected
 Andorra,Switzerland,0.923423423423423,Undirected
 Andorra,Chile,0.783783783783784,Undirected
 Andorra,China,0.536363636363636,Undirected
-Andorra,CÃ´te d'Ivoire,0.758620689655172,Undirected
 Andorra,Colombia,0.743243243243243,Undirected
 Andorra,Costa Rica,0.772727272727273,Undirected
 Andorra,Cyprus,0.968468468468468,Undirected
@@ -392,7 +387,6 @@ Andorra,Saudi Arabia,0.627272727272727,Undirected
 Andorra,Senegal,0.682692307692308,Undirected
 Andorra,Singapore,0.725225225225225,Undirected
 Andorra,El Salvador,0.729357798165138,Undirected
-Andorra,Serbia,0.814606741573034,Undirected
 Andorra,Slovakia,0.887387387387387,Undirected
 Andorra,Slovenia,0.936936936936937,Undirected
 Andorra,Sweden,0.905405405405405,Undirected
@@ -432,7 +426,6 @@ United Arab Emirates,Canada,0.553097345132743,Undirected
 United Arab Emirates,Switzerland,0.63716814159292,Undirected
 United Arab Emirates,Chile,0.86283185840708,Undirected
 United Arab Emirates,China,0.857142857142857,Undirected
-United Arab Emirates,CÃ´te d'Ivoire,0.892045454545455,Undirected
 United Arab Emirates,Colombia,0.884955752212389,Undirected
 United Arab Emirates,Cabo Verde,0.889473684210526,Undirected
 United Arab Emirates,Costa Rica,0.870535714285714,Undirected
@@ -511,7 +504,6 @@ United Arab Emirates,Saudi Arabia,0.946428571428571,Undirected
 United Arab Emirates,Senegal,0.94392523364486,Undirected
 United Arab Emirates,Singapore,0.898230088495575,Undirected
 United Arab Emirates,El Salvador,0.905405405405405,Undirected
-United Arab Emirates,Serbia,0.769662921348315,Undirected
 United Arab Emirates,Suriname,0.903669724770642,Undirected
 United Arab Emirates,Slovakia,0.566371681415929,Undirected
 United Arab Emirates,Slovenia,0.597345132743363,Undirected
@@ -556,7 +548,6 @@ Argentina,Canada,0.758771929824561,Undirected
 Argentina,Switzerland,0.728070175438597,Undirected
 Argentina,Chile,0.592105263157895,Undirected
 Argentina,China,0.429203539823009,Undirected
-Argentina,CÃ´te d'Ivoire,0.528089887640449,Undirected
 Argentina,Cameroon,0.595959595959596,Undirected
 Argentina,Dem. Rep. of the Congo,0.593023255813954,Undirected
 Argentina,Congo,0.510526315789474,Undirected
@@ -656,7 +647,6 @@ Argentina,Saudi Arabia,0.473451327433628,Undirected
 Argentina,Senegal,0.490654205607477,Undirected
 Argentina,Singapore,0.557017543859649,Undirected
 Argentina,El Salvador,0.549107142857143,Undirected
-Argentina,Serbia,0.672222222222222,Undirected
 Argentina,Suriname,0.581818181818182,Undirected
 Argentina,Slovakia,0.771929824561403,Undirected
 Argentina,Slovenia,0.741228070175439,Undirected
@@ -721,7 +711,6 @@ Armenia,Canada,0.696969696969697,Undirected
 Armenia,Switzerland,0.782828282828283,Undirected
 Armenia,Chile,0.833333333333333,Undirected
 Armenia,China,0.785714285714286,Undirected
-Armenia,CÃ´te d'Ivoire,0.837209302325581,Undirected
 Armenia,Colombia,0.838383838383838,Undirected
 Armenia,Cabo Verde,0.796511627906977,Undirected
 Armenia,Costa Rica,0.826530612244898,Undirected
@@ -805,7 +794,6 @@ Armenia,Saudi Arabia,0.775510204081633,Undirected
 Armenia,Senegal,0.809782608695652,Undirected
 Armenia,Singapore,0.838383838383838,Undirected
 Armenia,El Salvador,0.829896907216495,Undirected
-Armenia,Serbia,0.863636363636364,Undirected
 Armenia,Slovakia,0.752525252525252,Undirected
 Armenia,Slovenia,0.787878787878788,Undirected
 Armenia,Sweden,0.752525252525252,Undirected
@@ -885,7 +873,6 @@ Antigua and Barbuda,Canada,0.635416666666667,Undirected
 Antigua and Barbuda,Switzerland,0.723958333333333,Undirected
 Antigua and Barbuda,Chile,0.932291666666667,Undirected
 Antigua and Barbuda,China,0.794736842105263,Undirected
-Antigua and Barbuda,CÃ´te d'Ivoire,0.93452380952381,Undirected
 Antigua and Barbuda,Colombia,0.9375,Undirected
 Antigua and Barbuda,Costa Rica,0.9375,Undirected
 Antigua and Barbuda,Cyprus,0.78125,Undirected
@@ -952,7 +939,6 @@ Antigua and Barbuda,Senegal,0.916666666666667,Undirected
 Antigua and Barbuda,Singapore,0.921875,Undirected
 Antigua and Barbuda,El Salvador,0.914893617021277,Undirected
 Antigua and Barbuda,San Marino,0.760416666666667,Undirected
-Antigua and Barbuda,Serbia,0.814102564102564,Undirected
 Antigua and Barbuda,Suriname,0.968085106382979,Undirected
 Antigua and Barbuda,Slovakia,0.661458333333333,Undirected
 Antigua and Barbuda,Slovenia,0.692708333333333,Undirected
@@ -1031,7 +1017,6 @@ Australia,Canada,0.933628318584071,Undirected
 Australia,Switzerland,0.876106194690266,Undirected
 Australia,Chile,0.707964601769911,Undirected
 Australia,China,0.517857142857143,Undirected
-Australia,CÃ´te d'Ivoire,0.662921348314607,Undirected
 Australia,Cameroon,0.576530612244898,Undirected
 Australia,Dem. Rep. of the Congo,0.617647058823529,Undirected
 Australia,Congo,0.627659574468085,Undirected
@@ -1151,7 +1136,6 @@ Australia,Solomon Isds,0.621794871794872,Undirected
 Australia,Sierra Leone,0.648514851485149,Undirected
 Australia,El Salvador,0.653153153153153,Undirected
 Australia,Somalia,0.619718309859155,Undirected
-Australia,Serbia,0.788888888888889,Undirected
 Australia,South Sudan,0.62,Undirected
 Australia,Suriname,0.672727272727273,Undirected
 Australia,Slovakia,0.929203539823009,Undirected
@@ -1209,7 +1193,6 @@ Austria,Canada,0.87719298245614,Undirected
 Austria,Switzerland,0.934210526315789,Undirected
 Austria,Chile,0.736842105263158,Undirected
 Austria,China,0.508849557522124,Undirected
-Austria,CÃ´te d'Ivoire,0.713483146067416,Undirected
 Austria,Cameroon,0.611111111111111,Undirected
 Austria,Dem. Rep. of the Congo,0.668604651162791,Undirected
 Austria,Congo,0.689473684210526,Undirected
@@ -1331,7 +1314,6 @@ Austria,Sierra Leone,0.683168316831683,Undirected
 Austria,El Salvador,0.683035714285714,Undirected
 Austria,San Marino,0.956140350877193,Undirected
 Austria,Somalia,0.654929577464789,Undirected
-Austria,Serbia,0.788888888888889,Undirected
 Austria,South Sudan,0.7,Undirected
 Austria,Sao Tome and Principe,0.77027027027027,Undirected
 Austria,Suriname,0.704545454545455,Undirected
@@ -1381,7 +1363,6 @@ Azerbaijan,Canada,0.585526315789474,Undirected
 Azerbaijan,Switzerland,0.664473684210526,Undirected
 Azerbaijan,Chile,0.940789473684211,Undirected
 Azerbaijan,China,0.926666666666667,Undirected
-Azerbaijan,CÃ´te d'Ivoire,0.927536231884058,Undirected
 Azerbaijan,Colombia,0.967105263157895,Undirected
 Azerbaijan,Costa Rica,0.940789473684211,Undirected
 Azerbaijan,Cyprus,0.723684210526316,Undirected
@@ -1464,7 +1445,6 @@ Azerbaijan,Senegal,0.964285714285714,Undirected
 Azerbaijan,Singapore,0.960526315789474,Undirected
 Azerbaijan,El Salvador,0.953333333333333,Undirected
 Azerbaijan,San Marino,0.710526315789474,Undirected
-Azerbaijan,Serbia,0.785714285714286,Undirected
 Azerbaijan,Slovakia,0.585526315789474,Undirected
 Azerbaijan,Slovenia,0.644736842105263,Undirected
 Azerbaijan,Sweden,0.598684210526316,Undirected
@@ -1525,7 +1505,6 @@ Burundi,Central African Rep.,0.919117647058823,Undirected
 Burundi,Canada,0.505102040816326,Undirected
 Burundi,Switzerland,0.607142857142857,Undirected
 Burundi,China,0.876288659793814,Undirected
-Burundi,CÃ´te d'Ivoire,0.879310344827586,Undirected
 Burundi,Cyprus,0.653061224489796,Undirected
 Burundi,Czechia,0.459183673469388,Undirected
 Burundi,Germany,0.515463917525773,Undirected
@@ -1571,7 +1550,6 @@ Burundi,Romania,0.5,Undirected
 Burundi,Saudi Arabia,0.876288659793814,Undirected
 Burundi,Senegal,0.91304347826087,Undirected
 Burundi,Singapore,0.903061224489796,Undirected
-Burundi,Serbia,0.75609756097561,Undirected
 Burundi,Slovakia,0.525510204081633,Undirected
 Burundi,Slovenia,0.561224489795918,Undirected
 Burundi,Sweden,0.525510204081633,Undirected
@@ -1621,7 +1599,6 @@ Belgium,Canada,0.894736842105263,Undirected
 Belgium,Switzerland,0.907894736842105,Undirected
 Belgium,Chile,0.710526315789474,Undirected
 Belgium,China,0.517699115044248,Undirected
-Belgium,CÃ´te d'Ivoire,0.668539325842697,Undirected
 Belgium,Cameroon,0.555555555555556,Undirected
 Belgium,Dem. Rep. of the Congo,0.593023255813954,Undirected
 Belgium,Congo,0.642105263157895,Undirected
@@ -1742,7 +1719,6 @@ Belgium,Sierra Leone,0.648514851485149,Undirected
 Belgium,El Salvador,0.65625,Undirected
 Belgium,San Marino,0.929824561403509,Undirected
 Belgium,Somalia,0.612676056338028,Undirected
-Belgium,Serbia,0.794444444444444,Undirected
 Belgium,South Sudan,0.66,Undirected
 Belgium,Sao Tome and Principe,0.621621621621622,Undirected
 Belgium,Suriname,0.672727272727273,Undirected
@@ -1792,7 +1768,6 @@ Benin,Canada,0.575757575757576,Undirected
 Benin,Switzerland,0.696969696969697,Undirected
 Benin,Chile,0.924242424242424,Undirected
 Benin,China,0.807692307692308,Undirected
-Benin,CÃ´te d'Ivoire,0.943548387096774,Undirected
 Benin,Cameroon,0.872881355932203,Undirected
 Benin,Dem. Rep. of the Congo,0.942307692307692,Undirected
 Benin,Congo,0.975409836065574,Undirected
@@ -1875,7 +1850,6 @@ Benin,Saudi Arabia,0.892307692307692,Undirected
 Benin,Senegal,0.953125,Undirected
 Benin,Singapore,0.939393939393939,Undirected
 Benin,El Salvador,0.962121212121212,Undirected
-Benin,Serbia,0.805084745762712,Undirected
 Benin,Slovakia,0.636363636363636,Undirected
 Benin,Slovenia,0.659090909090909,Undirected
 Benin,Sweden,0.621212121212121,Undirected
@@ -1928,7 +1902,6 @@ Burkina Faso,Canada,0.528735632183908,Undirected
 Burkina Faso,Switzerland,0.609195402298851,Undirected
 Burkina Faso,Chile,0.913793103448276,Undirected
 Burkina Faso,China,0.877906976744186,Undirected
-Burkina Faso,CÃ´te d'Ivoire,0.935064935064935,Undirected
 Burkina Faso,Cameroon,0.878205128205128,Undirected
 Burkina Faso,Dem. Rep. of the Congo,0.9375,Undirected
 Burkina Faso,Congo,0.96,Undirected
@@ -2013,7 +1986,6 @@ Burkina Faso,Senegal,0.9625,Undirected
 Burkina Faso,Singapore,0.931034482758621,Undirected
 Burkina Faso,Sierra Leone,0.976190476190476,Undirected
 Burkina Faso,San Marino,0.64367816091954,Undirected
-Burkina Faso,Serbia,0.78,Undirected
 Burkina Faso,Slovakia,0.522988505747126,Undirected
 Burkina Faso,Slovenia,0.568965517241379,Undirected
 Burkina Faso,Sweden,0.528735632183908,Undirected
@@ -2078,7 +2050,6 @@ Bangladesh,Canada,0.592920353982301,Undirected
 Bangladesh,Switzerland,0.672566371681416,Undirected
 Bangladesh,Chile,0.893805309734513,Undirected
 Bangladesh,China,0.825892857142857,Undirected
-Bangladesh,CÃ´te d'Ivoire,0.909090909090909,Undirected
 Bangladesh,Colombia,0.933628318584071,Undirected
 Bangladesh,Cabo Verde,0.930851063829787,Undirected
 Bangladesh,Costa Rica,0.892857142857143,Undirected
@@ -2157,7 +2128,6 @@ Bangladesh,Saudi Arabia,0.919642857142857,Undirected
 Bangladesh,Senegal,0.981132075471698,Undirected
 Bangladesh,Singapore,0.929203539823009,Undirected
 Bangladesh,El Salvador,0.932432432432432,Undirected
-Bangladesh,Serbia,0.758426966292135,Undirected
 Bangladesh,Suriname,0.917431192660551,Undirected
 Bangladesh,Slovakia,0.584070796460177,Undirected
 Bangladesh,Slovenia,0.632743362831858,Undirected
@@ -2194,7 +2164,6 @@ Bulgaria,Canada,0.912280701754386,Undirected
 Bulgaria,Switzerland,0.925438596491228,Undirected
 Bulgaria,Chile,0.684210526315789,Undirected
 Bulgaria,China,0.5,Undirected
-Bulgaria,CÃ´te d'Ivoire,0.646067415730337,Undirected
 Bulgaria,Cameroon,0.555555555555556,Undirected
 Bulgaria,Dem. Rep. of the Congo,0.598837209302326,Undirected
 Bulgaria,Congo,0.626315789473684,Undirected
@@ -2313,7 +2282,6 @@ Bulgaria,Sierra Leone,0.623762376237624,Undirected
 Bulgaria,El Salvador,0.629464285714286,Undirected
 Bulgaria,San Marino,0.903508771929825,Undirected
 Bulgaria,Somalia,0.584507042253521,Undirected
-Bulgaria,Serbia,0.788888888888889,Undirected
 Bulgaria,South Sudan,0.72,Undirected
 Bulgaria,Suriname,0.65,Undirected
 Bulgaria,Slovakia,0.960526315789474,Undirected
@@ -2359,7 +2327,6 @@ Bahrain,Canada,0.56140350877193,Undirected
 Bahrain,Switzerland,0.644736842105263,Undirected
 Bahrain,Chile,0.87719298245614,Undirected
 Bahrain,China,0.86283185840708,Undirected
-Bahrain,CÃ´te d'Ivoire,0.910112359550562,Undirected
 Bahrain,Cameroon,0.893939393939394,Undirected
 Bahrain,Dem. Rep. of the Congo,0.918604651162791,Undirected
 Bahrain,Colombia,0.899122807017544,Undirected
@@ -2456,7 +2423,6 @@ Bahrain,Singapore,0.921052631578947,Undirected
 Bahrain,El Salvador,0.919642857142857,Undirected
 Bahrain,San Marino,0.657894736842105,Undirected
 Bahrain,Somalia,0.971830985915493,Undirected
-Bahrain,Serbia,0.783333333333333,Undirected
 Bahrain,South Sudan,0.8,Undirected
 Bahrain,Slovakia,0.574561403508772,Undirected
 Bahrain,Slovenia,0.605263157894737,Undirected
@@ -2520,7 +2486,6 @@ Bahamas,Canada,0.639423076923077,Undirected
 Bahamas,Switzerland,0.716346153846154,Undirected
 Bahamas,Chile,0.947115384615385,Undirected
 Bahamas,China,0.796116504854369,Undirected
-Bahamas,CÃ´te d'Ivoire,0.936046511627907,Undirected
 Bahamas,Colombia,0.942307692307692,Undirected
 Bahamas,Costa Rica,0.947115384615385,Undirected
 Bahamas,Cuba,0.83495145631068,Undirected
@@ -2591,7 +2556,6 @@ Bahamas,Saudi Arabia,0.87378640776699,Undirected
 Bahamas,Senegal,0.917525773195876,Undirected
 Bahamas,Singapore,0.956730769230769,Undirected
 Bahamas,El Salvador,0.926470588235294,Undirected
-Bahamas,Serbia,0.794117647058823,Undirected
 Bahamas,Suriname,0.985,Undirected
 Bahamas,Slovakia,0.658653846153846,Undirected
 Bahamas,Slovenia,0.692307692307692,Undirected
@@ -2633,7 +2597,6 @@ Bosnia Herzegovina,Canada,0.916666666666667,Undirected
 Bosnia Herzegovina,Switzerland,0.912280701754386,Undirected
 Bosnia Herzegovina,Chile,0.75,Undirected
 Bosnia Herzegovina,China,0.566371681415929,Undirected
-Bosnia Herzegovina,CÃ´te d'Ivoire,0.719101123595506,Undirected
 Bosnia Herzegovina,Cameroon,0.595959595959596,Undirected
 Bosnia Herzegovina,Dem. Rep. of the Congo,0.656976744186046,Undirected
 Bosnia Herzegovina,Congo,0.678947368421053,Undirected
@@ -2731,7 +2694,6 @@ Bosnia Herzegovina,Sierra Leone,0.707920792079208,Undirected
 Bosnia Herzegovina,El Salvador,0.705357142857143,Undirected
 Bosnia Herzegovina,San Marino,0.934210526315789,Undirected
 Bosnia Herzegovina,Somalia,0.690140845070423,Undirected
-Bosnia Herzegovina,Serbia,0.838888888888889,Undirected
 Bosnia Herzegovina,Suriname,0.727272727272727,Undirected
 Bosnia Herzegovina,Slovakia,0.912280701754386,Undirected
 Bosnia Herzegovina,Slovenia,0.951754385964912,Undirected
@@ -2792,7 +2754,6 @@ Belarus,Canada,0.472972972972973,Undirected
 Belarus,Switzerland,0.54954954954955,Undirected
 Belarus,Chile,0.734234234234234,Undirected
 Belarus,China,0.845454545454545,Undirected
-Belarus,CÃ´te d'Ivoire,0.784090909090909,Undirected
 Belarus,Colombia,0.765765765765766,Undirected
 Belarus,Costa Rica,0.740909090909091,Undirected
 Belarus,Cyprus,0.576576576576577,Undirected
@@ -2864,7 +2825,6 @@ Belarus,Saudi Arabia,0.809090909090909,Undirected
 Belarus,Senegal,0.8125,Undirected
 Belarus,Singapore,0.774774774774775,Undirected
 Belarus,El Salvador,0.784403669724771,Undirected
-Belarus,Serbia,0.738888888888889,Undirected
 Belarus,Slovakia,0.495495495495495,Undirected
 Belarus,Slovenia,0.518018018018018,Undirected
 Belarus,Sweden,0.495495495495495,Undirected
@@ -2890,7 +2850,6 @@ Belize,Canada,0.629032258064516,Undirected
 Belize,Switzerland,0.725806451612903,Undirected
 Belize,Chile,0.956989247311828,Undirected
 Belize,China,0.826086956521739,Undirected
-Belize,CÃ´te d'Ivoire,0.929411764705882,Undirected
 Belize,Colombia,0.951612903225806,Undirected
 Belize,Costa Rica,0.956989247311828,Undirected
 Belize,Cuba,0.858695652173913,Undirected
@@ -2965,7 +2924,6 @@ Belize,Saudi Arabia,0.880434782608696,Undirected
 Belize,Senegal,0.948275862068966,Undirected
 Belize,Singapore,0.973118279569892,Undirected
 Belize,El Salvador,0.934065934065934,Undirected
-Belize,Serbia,0.79746835443038,Undirected
 Belize,Suriname,0.978021978021978,Undirected
 Belize,Slovakia,0.650537634408602,Undirected
 Belize,Slovenia,0.698924731182796,Undirected
@@ -3002,7 +2960,6 @@ Bolivia (Plurinational State of),Canada,0.538461538461538,Undirected
 Bolivia (Plurinational State of),Switzerland,0.620192307692308,Undirected
 Bolivia (Plurinational State of),Chile,0.894230769230769,Undirected
 Bolivia (Plurinational State of),China,0.888349514563107,Undirected
-Bolivia (Plurinational State of),CÃ´te d'Ivoire,0.905882352941176,Undirected
 Bolivia (Plurinational State of),Cameroon,0.844086021505376,Undirected
 Bolivia (Plurinational State of),Dem. Rep. of the Congo,0.9,Undirected
 Bolivia (Plurinational State of),Congo,0.936781609195402,Undirected
@@ -3092,7 +3049,6 @@ Bolivia (Plurinational State of),Senegal,0.95360824742268,Undirected
 Bolivia (Plurinational State of),Singapore,0.903846153846154,Undirected
 Bolivia (Plurinational State of),Solomon Isds,0.936619718309859,Undirected
 Bolivia (Plurinational State of),El Salvador,0.926470588235294,Undirected
-Bolivia (Plurinational State of),Serbia,0.761627906976744,Undirected
 Bolivia (Plurinational State of),Suriname,0.925,Undirected
 Bolivia (Plurinational State of),Slovakia,0.543269230769231,Undirected
 Bolivia (Plurinational State of),Slovenia,0.586538461538462,Undirected
@@ -3152,7 +3108,6 @@ Brazil,Canada,0.588495575221239,Undirected
 Brazil,Switzerland,0.707964601769911,Undirected
 Brazil,Chile,0.907079646017699,Undirected
 Brazil,China,0.794642857142857,Undirected
-Brazil,CÃ´te d'Ivoire,0.914772727272727,Undirected
 Brazil,Cameroon,0.858585858585859,Undirected
 Brazil,Dem. Rep. of the Congo,0.895348837209302,Undirected
 Brazil,Congo,0.952127659574468,Undirected
@@ -3273,7 +3228,6 @@ Brazil,Sierra Leone,0.94,Undirected
 Brazil,El Salvador,0.9375,Undirected
 Brazil,San Marino,0.730088495575221,Undirected
 Brazil,Somalia,0.943661971830986,Undirected
-Brazil,Serbia,0.803370786516854,Undirected
 Brazil,South Sudan,0.84,Undirected
 Brazil,Sao Tome and Principe,0.918918918918919,Undirected
 Brazil,Suriname,0.926605504587156,Undirected
@@ -3313,7 +3267,6 @@ Barbados,Canada,0.612745098039216,Undirected
 Barbados,Switzerland,0.705882352941177,Undirected
 Barbados,Chile,0.96078431372549,Undirected
 Barbados,China,0.816831683168317,Undirected
-Barbados,CÃ´te d'Ivoire,0.931034482758621,Undirected
 Barbados,Colombia,0.955882352941177,Undirected
 Barbados,Costa Rica,0.96039603960396,Undirected
 Barbados,Cuba,0.846534653465347,Undirected
@@ -3390,7 +3343,6 @@ Barbados,Russian Federation,0.598039215686274,Undirected
 Barbados,Saudi Arabia,0.886138613861386,Undirected
 Barbados,Singapore,0.96078431372549,Undirected
 Barbados,El Salvador,0.94,Undirected
-Barbados,Serbia,0.791666666666667,Undirected
 Barbados,Suriname,0.99,Undirected
 Barbados,Slovakia,0.647058823529412,Undirected
 Barbados,Slovenia,0.681372549019608,Undirected
@@ -3428,7 +3380,6 @@ Brunei Darussalam,Canada,0.565789473684211,Undirected
 Brunei Darussalam,Switzerland,0.649122807017544,Undirected
 Brunei Darussalam,Chile,0.881578947368421,Undirected
 Brunei Darussalam,China,0.858407079646018,Undirected
-Brunei Darussalam,CÃ´te d'Ivoire,0.893258426966292,Undirected
 Brunei Darussalam,Colombia,0.903508771929825,Undirected
 Brunei Darussalam,Costa Rica,0.880530973451327,Undirected
 Brunei Darussalam,Cyprus,0.666666666666667,Undirected
@@ -3496,7 +3447,6 @@ Brunei Darussalam,Saudi Arabia,0.951327433628319,Undirected
 Brunei Darussalam,Senegal,0.967289719626168,Undirected
 Brunei Darussalam,Singapore,0.925438596491228,Undirected
 Brunei Darussalam,El Salvador,0.910714285714286,Undirected
-Brunei Darussalam,Serbia,0.755555555555556,Undirected
 Brunei Darussalam,Slovakia,0.56140350877193,Undirected
 Brunei Darussalam,Slovenia,0.609649122807018,Undirected
 Brunei Darussalam,Sweden,0.578947368421053,Undirected
@@ -3546,7 +3496,6 @@ Brunei Darussalam,Zimbabwe,0.90952380952381,Undirected
 Bhutan,Canada,0.607476635514019,Undirected
 Bhutan,Switzerland,0.696261682242991,Undirected
 Bhutan,China,0.830188679245283,Undirected
-Bhutan,CÃ´te d'Ivoire,0.936781609195402,Undirected
 Bhutan,Colombia,0.957943925233645,Undirected
 Bhutan,Czechia,0.560747663551402,Undirected
 Bhutan,Germany,0.613207547169811,Undirected
@@ -3590,7 +3539,6 @@ Bhutan,Paraguay,0.773584905660377,Undirected
 Bhutan,Romania,0.593457943925234,Undirected
 Bhutan,Saudi Arabia,0.882075471698113,Undirected
 Bhutan,Singapore,0.939252336448598,Undirected
-Bhutan,Serbia,0.792134831460674,Undirected
 Bhutan,Slovakia,0.621495327102804,Undirected
 Bhutan,Slovenia,0.654205607476635,Undirected
 Bhutan,Sweden,0.621495327102804,Undirected
@@ -3614,7 +3562,6 @@ Botswana,Canada,0.539325842696629,Undirected
 Botswana,Switzerland,0.640449438202247,Undirected
 Botswana,Chile,0.926966292134832,Undirected
 Botswana,China,0.823863636363636,Undirected
-Botswana,CÃ´te d'Ivoire,0.945945945945946,Undirected
 Botswana,Colombia,0.938202247191011,Undirected
 Botswana,Costa Rica,0.920454545454545,Undirected
 Botswana,Cyprus,0.713483146067416,Undirected
@@ -3669,7 +3616,6 @@ Botswana,Romania,0.550561797752809,Undirected
 Botswana,Saudi Arabia,0.904494382022472,Undirected
 Botswana,Singapore,0.966292134831461,Undirected
 Botswana,El Salvador,0.9375,Undirected
-Botswana,Serbia,0.767605633802817,Undirected
 Botswana,Slovakia,0.573033707865168,Undirected
 Botswana,Slovenia,0.612359550561798,Undirected
 Botswana,Sweden,0.573033707865168,Undirected
@@ -3695,7 +3641,6 @@ Botswana,Senegal,0.939024390243902,Undirected
 Central African Rep.,Canada,0.563380281690141,Undirected
 Central African Rep.,Switzerland,0.669014084507042,Undirected
 Central African Rep.,China,0.814285714285714,Undirected
-Central African Rep.,CÃ´te d'Ivoire,0.954545454545455,Undirected
 Central African Rep.,Cameroon,0.933333333333333,Undirected
 Central African Rep.,Colombia,0.957746478873239,Undirected
 Central African Rep.,Costa Rica,0.943661971830986,Undirected
@@ -3753,7 +3698,6 @@ Central African Rep.,Saudi Arabia,0.914285714285714,Undirected
 Central African Rep.,Senegal,0.971428571428571,Undirected
 Central African Rep.,Singapore,0.950704225352113,Undirected
 Central African Rep.,El Salvador,0.957142857142857,Undirected
-Central African Rep.,Serbia,0.782258064516129,Undirected
 Central African Rep.,Slovakia,0.577464788732394,Undirected
 Central African Rep.,Slovenia,0.605633802816901,Undirected
 Central African Rep.,Sweden,0.577464788732394,Undirected
@@ -3802,7 +3746,6 @@ Central African Rep.,Yemen,0.950704225352113,Undirected
 Canada,Switzerland,0.87280701754386,Undirected
 Canada,Chile,0.675438596491228,Undirected
 Canada,China,0.495575221238938,Undirected
-Canada,CÃ´te d'Ivoire,0.646067415730337,Undirected
 Canada,Cameroon,0.575757575757576,Undirected
 Canada,Dem. Rep. of the Congo,0.61046511627907,Undirected
 Canada,Congo,0.6,Undirected
@@ -3919,7 +3862,6 @@ Canada,Solomon Isds,0.596153846153846,Undirected
 Canada,Sierra Leone,0.618811881188119,Undirected
 Canada,El Salvador,0.620535714285714,Undirected
 Canada,Somalia,0.577464788732394,Undirected
-Canada,Serbia,0.761111111111111,Undirected
 Canada,South Sudan,0.62,Undirected
 Canada,Sao Tome and Principe,0.635135135135135,Undirected
 Canada,Suriname,0.640909090909091,Undirected
@@ -3956,7 +3898,6 @@ Canada,Zimbabwe,0.504761904761905,Undirected
 Canada,Nauru,0.564814814814815,Undirected
 Switzerland,Chile,0.741228070175439,Undirected
 Switzerland,China,0.548672566371681,Undirected
-Switzerland,CÃ´te d'Ivoire,0.724719101123595,Undirected
 Switzerland,Cameroon,0.616161616161616,Undirected
 Switzerland,Dem. Rep. of the Congo,0.656976744186046,Undirected
 Switzerland,Congo,0.7,Undirected
@@ -4077,7 +4018,6 @@ Switzerland,Sierra Leone,0.693069306930693,Undirected
 Switzerland,El Salvador,0.705357142857143,Undirected
 Switzerland,San Marino,0.925438596491228,Undirected
 Switzerland,Somalia,0.683098591549296,Undirected
-Switzerland,Serbia,0.827777777777778,Undirected
 Switzerland,South Sudan,0.72,Undirected
 Switzerland,Sao Tome and Principe,0.77027027027027,Undirected
 Switzerland,Suriname,0.709090909090909,Undirected
@@ -4112,7 +4052,6 @@ Switzerland,South Africa,0.671052631578947,Undirected
 Switzerland,Zambia,0.645569620253165,Undirected
 Switzerland,Zimbabwe,0.59047619047619,Undirected
 Chile,China,0.747787610619469,Undirected
-Chile,CÃ´te d'Ivoire,0.926966292134832,Undirected
 Chile,Cameroon,0.823232323232323,Undirected
 Chile,Dem. Rep. of the Congo,0.918604651162791,Undirected
 Chile,Congo,0.905263157894737,Undirected
@@ -4221,7 +4160,6 @@ Chile,Singapore,0.921052631578947,Undirected
 Chile,Sierra Leone,0.95049504950495,Undirected
 Chile,El Salvador,0.9375,Undirected
 Chile,San Marino,0.780701754385965,Undirected
-Chile,Serbia,0.783333333333333,Undirected
 Chile,Suriname,0.963636363636364,Undirected
 Chile,Slovakia,0.671052631578947,Undirected
 Chile,Slovenia,0.719298245614035,Undirected
@@ -4259,7 +4197,6 @@ Chile,Tuvalu,0.892857142857143,Undirected
 Chile,Vanuatu,0.946808510638298,Undirected
 Chile,Yemen,0.881578947368421,Undirected
 Chile,Zimbabwe,0.819047619047619,Undirected
-China,CÃ´te d'Ivoire,0.784090909090909,Undirected
 China,Cameroon,0.780612244897959,Undirected
 China,Dem. Rep. of the Congo,0.811764705882353,Undirected
 China,Congo,0.797872340425532,Undirected
@@ -4381,7 +4318,6 @@ China,Sierra Leone,0.835,Undirected
 China,El Salvador,0.792792792792793,Undirected
 China,San Marino,0.535398230088496,Undirected
 China,Somalia,0.885714285714286,Undirected
-China,Serbia,0.741573033707865,Undirected
 China,South Sudan,0.64,Undirected
 China,Sao Tome and Principe,0.763888888888889,Undirected
 China,Suriname,0.788990825688073,Undirected
@@ -4416,149 +4352,6 @@ China,Yemen,0.849557522123894,Undirected
 China,South Africa,0.81858407079646,Undirected
 China,Zambia,0.794871794871795,Undirected
 China,Zimbabwe,0.908653846153846,Undirected
-CÃ´te d'Ivoire,Cameroon,0.88125,Undirected
-CÃ´te d'Ivoire,Dem. Rep. of the Congo,0.935714285714286,Undirected
-CÃ´te d'Ivoire,Congo,0.925925925925926,Undirected
-CÃ´te d'Ivoire,Colombia,0.932584269662921,Undirected
-CÃ´te d'Ivoire,Comoros,0.948529411764706,Undirected
-CÃ´te d'Ivoire,Cabo Verde,0.922077922077922,Undirected
-CÃ´te d'Ivoire,Costa Rica,0.926966292134832,Undirected
-CÃ´te d'Ivoire,Cyprus,0.769662921348315,Undirected
-CÃ´te d'Ivoire,Czechia,0.595505617977528,Undirected
-CÃ´te d'Ivoire,Germany,0.642045454545455,Undirected
-CÃ´te d'Ivoire,Djibouti,0.925287356321839,Undirected
-CÃ´te d'Ivoire,Denmark,0.646067415730337,Undirected
-CÃ´te d'Ivoire,Dominican Rep.,0.943820224719101,Undirected
-CÃ´te d'Ivoire,Algeria,0.893258426966292,Undirected
-CÃ´te d'Ivoire,Ecuador,0.941176470588235,Undirected
-CÃ´te d'Ivoire,Egypt,0.865168539325843,Undirected
-CÃ´te d'Ivoire,Spain,0.674157303370786,Undirected
-CÃ´te d'Ivoire,Estonia,0.629213483146067,Undirected
-CÃ´te d'Ivoire,Ethiopia,0.890804597701149,Undirected
-CÃ´te d'Ivoire,Finland,0.657303370786517,Undirected
-CÃ´te d'Ivoire,Fiji,0.873417721518987,Undirected
-CÃ´te d'Ivoire,France,0.601123595505618,Undirected
-CÃ´te d'Ivoire,Gabon,0.944444444444444,Undirected
-CÃ´te d'Ivoire,United Kingdom,0.561797752808989,Undirected
-CÃ´te d'Ivoire,Ghana,0.936046511627907,Undirected
-CÃ´te d'Ivoire,Guinea,0.916666666666667,Undirected
-CÃ´te d'Ivoire,Gambia,0.939024390243902,Undirected
-CÃ´te d'Ivoire,Guinea-Bissau,0.922077922077922,Undirected
-CÃ´te d'Ivoire,Equatorial Guinea,0.963235294117647,Undirected
-CÃ´te d'Ivoire,Greece,0.691011235955056,Undirected
-CÃ´te d'Ivoire,Guatemala,0.960674157303371,Undirected
-CÃ´te d'Ivoire,Guyana,0.926966292134832,Undirected
-CÃ´te d'Ivoire,Croatia,0.640449438202247,Undirected
-CÃ´te d'Ivoire,Haiti,0.955128205128205,Undirected
-CÃ´te d'Ivoire,Hungary,0.578651685393258,Undirected
-CÃ´te d'Ivoire,Indonesia,0.882022471910112,Undirected
-CÃ´te d'Ivoire,India,0.814606741573034,Undirected
-CÃ´te d'Ivoire,Ireland,0.752808988764045,Undirected
-CÃ´te d'Ivoire,Iran,0.773255813953488,Undirected
-CÃ´te d'Ivoire,Iraq,0.887640449438202,Undirected
-CÃ´te d'Ivoire,Iceland,0.693181818181818,Undirected
-CÃ´te d'Ivoire,Israel,0.350574712643678,Undirected
-CÃ´te d'Ivoire,Italy,0.657303370786517,Undirected
-CÃ´te d'Ivoire,Jamaica,0.935294117647059,Undirected
-CÃ´te d'Ivoire,Jordan,0.909090909090909,Undirected
-CÃ´te d'Ivoire,Japan,0.719101123595506,Undirected
-CÃ´te d'Ivoire,Kazakhstan,0.916666666666667,Undirected
-CÃ´te d'Ivoire,Kenya,0.914772727272727,Undirected
-CÃ´te d'Ivoire,Kyrgyzstan,0.914634146341463,Undirected
-CÃ´te d'Ivoire,Cambodia,0.936046511627907,Undirected
-CÃ´te d'Ivoire,Rep. of Korea,0.651685393258427,Undirected
-CÃ´te d'Ivoire,Kuwait,0.897727272727273,Undirected
-CÃ´te d'Ivoire,Lebanon,0.903409090909091,Undirected
-CÃ´te d'Ivoire,Liberia,0.897260273972603,Undirected
-CÃ´te d'Ivoire,Libya,0.88953488372093,Undirected
-CÃ´te d'Ivoire,Sri Lanka,0.910112359550562,Undirected
-CÃ´te d'Ivoire,Lesotho,0.918604651162791,Undirected
-CÃ´te d'Ivoire,Lithuania,0.612359550561798,Undirected
-CÃ´te d'Ivoire,Luxembourg,0.668539325842697,Undirected
-CÃ´te d'Ivoire,Latvia,0.634831460674157,Undirected
-CÃ´te d'Ivoire,Morocco,0.91566265060241,Undirected
-CÃ´te d'Ivoire,Rep. of Moldova,0.724719101123595,Undirected
-CÃ´te d'Ivoire,Madagascar,0.94375,Undirected
-CÃ´te d'Ivoire,Maldives,0.920454545454545,Undirected
-CÃ´te d'Ivoire,Mexico,0.9375,Undirected
-CÃ´te d'Ivoire,North Macedonia,0.662790697674419,Undirected
-CÃ´te d'Ivoire,Mali,0.863636363636364,Undirected
-CÃ´te d'Ivoire,Malta,0.752808988764045,Undirected
-CÃ´te d'Ivoire,Montenegro,0.674157303370786,Undirected
-CÃ´te d'Ivoire,Mozambique,0.932926829268293,Undirected
-CÃ´te d'Ivoire,Mauritania,0.906976744186046,Undirected
-CÃ´te d'Ivoire,Mauritius,0.936046511627907,Undirected
-CÃ´te d'Ivoire,Malawi,0.9,Undirected
-CÃ´te d'Ivoire,Malaysia,0.910112359550562,Undirected
-CÃ´te d'Ivoire,Namibia,0.919540229885057,Undirected
-CÃ´te d'Ivoire,Niger,0.892857142857143,Undirected
-CÃ´te d'Ivoire,Nigeria,0.918604651162791,Undirected
-CÃ´te d'Ivoire,Nicaragua,0.795454545454545,Undirected
-CÃ´te d'Ivoire,Netherlands,0.653409090909091,Undirected
-CÃ´te d'Ivoire,Norway,0.707865168539326,Undirected
-CÃ´te d'Ivoire,New Zealand,0.741573033707865,Undirected
-CÃ´te d'Ivoire,Oman,0.880681818181818,Undirected
-CÃ´te d'Ivoire,Pakistan,0.801136363636364,Undirected
-CÃ´te d'Ivoire,Peru,0.938202247191011,Undirected
-CÃ´te d'Ivoire,Philippines,0.943820224719101,Undirected
-CÃ´te d'Ivoire,Poland,0.629213483146067,Undirected
-CÃ´te d'Ivoire,Dem. People's Rep. of Korea,0.654320987654321,Undirected
-CÃ´te d'Ivoire,Portugal,0.679775280898876,Undirected
-CÃ´te d'Ivoire,Paraguay,0.823863636363636,Undirected
-CÃ´te d'Ivoire,Qatar,0.904494382022472,Undirected
-CÃ´te d'Ivoire,Romania,0.623595505617977,Undirected
-CÃ´te d'Ivoire,Russian Federation,0.601123595505618,Undirected
-CÃ´te d'Ivoire,Rwanda,0.944444444444444,Undirected
-CÃ´te d'Ivoire,Saudi Arabia,0.857954545454545,Undirected
-CÃ´te d'Ivoire,Sudan,0.857954545454545,Undirected
-CÃ´te d'Ivoire,Senegal,0.903614457831325,Undirected
-CÃ´te d'Ivoire,Singapore,0.926966292134832,Undirected
-CÃ´te d'Ivoire,Sierra Leone,0.936046511627907,Undirected
-CÃ´te d'Ivoire,Somalia,0.924242424242424,Undirected
-CÃ´te d'Ivoire,Serbia,0.794871794871795,Undirected
-CÃ´te d'Ivoire,Suriname,0.942528735632184,Undirected
-CÃ´te d'Ivoire,Slovakia,0.640449438202247,Undirected
-CÃ´te d'Ivoire,Slovenia,0.685393258426966,Undirected
-CÃ´te d'Ivoire,Sweden,0.651685393258427,Undirected
-CÃ´te d'Ivoire,Seychelles,0.939024390243902,Undirected
-CÃ´te d'Ivoire,Syria,0.746376811594203,Undirected
-CÃ´te d'Ivoire,Chad,0.933734939759036,Undirected
-CÃ´te d'Ivoire,Togo,0.911764705882353,Undirected
-CÃ´te d'Ivoire,Thailand,0.932584269662921,Undirected
-CÃ´te d'Ivoire,Tunisia,0.908045977011494,Undirected
-CÃ´te d'Ivoire,United Rep. of Tanzania,0.925925925925926,Undirected
-CÃ´te d'Ivoire,Uganda,0.908536585365854,Undirected
-CÃ´te d'Ivoire,Ukraine,0.619318181818182,Undirected
-CÃ´te d'Ivoire,Uruguay,0.926966292134832,Undirected
-CÃ´te d'Ivoire,USA,0.386363636363636,Undirected
-CÃ´te d'Ivoire,Uzbekistan,0.888888888888889,Undirected
-CÃ´te d'Ivoire,Viet Nam,0.912790697674419,Undirected
-CÃ´te d'Ivoire,Yemen,0.887640449438202,Undirected
-CÃ´te d'Ivoire,South Africa,0.898876404494382,Undirected
-CÃ´te d'Ivoire,Zambia,0.947761194029851,Undirected
-CÃ´te d'Ivoire,Zimbabwe,0.848837209302326,Undirected
-CÃ´te d'Ivoire,Cuba,0.831460674157303,Undirected
-CÃ´te d'Ivoire,Eritrea,0.898876404494382,Undirected
-CÃ´te d'Ivoire,Georgia,0.695402298850575,Undirected
-CÃ´te d'Ivoire,Honduras,0.948863636363636,Undirected
-CÃ´te d'Ivoire,Saint Kitts and Nevis,0.915584415584416,Undirected
-CÃ´te d'Ivoire,Lao People's Dem. Rep.,0.913793103448276,Undirected
-CÃ´te d'Ivoire,Marshall Isds,0.786585365853659,Undirected
-CÃ´te d'Ivoire,Myanmar,0.925287356321839,Undirected
-CÃ´te d'Ivoire,Mongolia,0.926136363636364,Undirected
-CÃ´te d'Ivoire,Nepal,0.923529411764706,Undirected
-CÃ´te d'Ivoire,Nauru,0.71875,Undirected
-CÃ´te d'Ivoire,Panama,0.920454545454545,Undirected
-CÃ´te d'Ivoire,El Salvador,0.931034482758621,Undirected
-CÃ´te d'Ivoire,San Marino,0.758426966292135,Undirected
-CÃ´te d'Ivoire,Sao Tome and Principe,0.971428571428571,Undirected
-CÃ´te d'Ivoire,Eswatini,0.956896551724138,Undirected
-CÃ´te d'Ivoire,Turkmenistan,0.932203389830508,Undirected
-CÃ´te d'Ivoire,Timor-Leste,0.952380952380952,Undirected
-CÃ´te d'Ivoire,Tonga,0.798701298701299,Undirected
-CÃ´te d'Ivoire,Trinidad and Tobago,0.926966292134832,Undirected
-CÃ´te d'Ivoire,Saint Vincent and the Grenadines,0.935897435897436,Undirected
-CÃ´te d'Ivoire,Samoa,0.928571428571429,Undirected
 Cameroon,Colombia,0.843434343434343,Undirected
 Cameroon,Cabo Verde,0.835294117647059,Undirected
 Cameroon,Costa Rica,0.846938775510204,Undirected
@@ -4634,7 +4427,6 @@ Cameroon,Saudi Arabia,0.841836734693878,Undirected
 Cameroon,Senegal,0.885869565217391,Undirected
 Cameroon,Singapore,0.853535353535353,Undirected
 Cameroon,El Salvador,0.846938775510204,Undirected
-Cameroon,Serbia,0.7375,Undirected
 Cameroon,Suriname,0.869791666666667,Undirected
 Cameroon,Slovakia,0.55050505050505,Undirected
 Cameroon,Slovenia,0.555555555555556,Undirected
@@ -4710,7 +4502,6 @@ Dem. Rep. of the Congo,Saudi Arabia,0.852941176470588,Undirected
 Dem. Rep. of the Congo,Senegal,0.9,Undirected
 Dem. Rep. of the Congo,Singapore,0.924418604651163,Undirected
 Dem. Rep. of the Congo,El Salvador,0.911764705882353,Undirected
-Dem. Rep. of the Congo,Serbia,0.807142857142857,Undirected
 Dem. Rep. of the Congo,Slovakia,0.593023255813954,Undirected
 Dem. Rep. of the Congo,Slovenia,0.604651162790698,Undirected
 Dem. Rep. of the Congo,Sweden,0.593023255813954,Undirected
@@ -4796,7 +4587,6 @@ Congo,Saudi Arabia,0.888297872340426,Undirected
 Congo,Senegal,0.960227272727273,Undirected
 Congo,Singapore,0.926315789473684,Undirected
 Congo,El Salvador,0.93010752688172,Undirected
-Congo,Serbia,0.802631578947368,Undirected
 Congo,Slovakia,0.626315789473684,Undirected
 Congo,Slovenia,0.652631578947368,Undirected
 Congo,Sweden,0.626315789473684,Undirected
@@ -4926,7 +4716,6 @@ Colombia,Senegal,0.934579439252336,Undirected
 Colombia,Singapore,0.934210526315789,Undirected
 Colombia,Sierra Leone,0.965346534653465,Undirected
 Colombia,El Salvador,0.982142857142857,Undirected
-Colombia,Serbia,0.766666666666667,Undirected
 Colombia,Suriname,0.959090909090909,Undirected
 Colombia,Slovakia,0.631578947368421,Undirected
 Colombia,Slovenia,0.679824561403509,Undirected
@@ -5006,7 +4795,6 @@ Comoros,Paraguay,0.790123456790123,Undirected
 Comoros,Saudi Arabia,0.884146341463415,Undirected
 Comoros,Singapore,0.920731707317073,Undirected
 Comoros,El Salvador,0.93125,Undirected
-Comoros,Serbia,0.78169014084507,Undirected
 Comoros,Slovakia,0.597560975609756,Undirected
 Comoros,Slovenia,0.634146341463415,Undirected
 Comoros,Sweden,0.591463414634146,Undirected
@@ -5081,7 +4869,6 @@ Cabo Verde,Saudi Arabia,0.872340425531915,Undirected
 Cabo Verde,Senegal,0.934782608695652,Undirected
 Cabo Verde,Singapore,0.952631578947368,Undirected
 Cabo Verde,El Salvador,0.946808510638298,Undirected
-Cabo Verde,Serbia,0.772727272727273,Undirected
 Cabo Verde,Slovakia,0.647368421052632,Undirected
 Cabo Verde,Slovenia,0.7,Undirected
 Cabo Verde,Sweden,0.668421052631579,Undirected
@@ -5220,7 +5007,6 @@ Costa Rica,Senegal,0.905660377358491,Undirected
 Costa Rica,Singapore,0.920353982300885,Undirected
 Costa Rica,Sierra Leone,0.95049504950495,Undirected
 Costa Rica,El Salvador,0.936936936936937,Undirected
-Costa Rica,Serbia,0.814606741573034,Undirected
 Costa Rica,Suriname,0.963302752293578,Undirected
 Costa Rica,Slovakia,0.672566371681416,Undirected
 Costa Rica,Slovenia,0.712389380530973,Undirected
@@ -5334,7 +5120,6 @@ Cuba,Romania,0.451327433628319,Undirected
 Cuba,Saudi Arabia,0.848214285714286,Undirected
 Cuba,Singapore,0.81858407079646,Undirected
 Cuba,El Salvador,0.824324324324324,Undirected
-Cuba,Serbia,0.716666666666667,Undirected
 Cuba,Slovakia,0.47787610619469,Undirected
 Cuba,Slovenia,0.508849557522124,Undirected
 Cuba,Sweden,0.47787610619469,Undirected
@@ -5463,7 +5248,6 @@ Cyprus,Singapore,0.732456140350877,Undirected
 Cyprus,Sierra Leone,0.732673267326733,Undirected
 Cyprus,El Salvador,0.736607142857143,Undirected
 Cyprus,Somalia,0.71830985915493,Undirected
-Cyprus,Serbia,0.833333333333333,Undirected
 Cyprus,South Sudan,0.72,Undirected
 Cyprus,Suriname,0.768181818181818,Undirected
 Cyprus,Slovakia,0.87719298245614,Undirected
@@ -5605,7 +5389,6 @@ Czechia,Sierra Leone,0.564356435643564,Undirected
 Czechia,El Salvador,0.575892857142857,Undirected
 Czechia,San Marino,0.850877192982456,Undirected
 Czechia,Somalia,0.507042253521127,Undirected
-Czechia,Serbia,0.722222222222222,Undirected
 Czechia,South Sudan,0.68,Undirected
 Czechia,Suriname,0.595454545454545,Undirected
 Czechia,Slovakia,0.942982456140351,Undirected
@@ -5752,7 +5535,6 @@ Germany,Sierra Leone,0.62,Undirected
 Germany,El Salvador,0.626126126126126,Undirected
 Germany,San Marino,0.902654867256637,Undirected
 Germany,Somalia,0.578571428571429,Undirected
-Germany,Serbia,0.775280898876405,Undirected
 Germany,South Sudan,0.68,Undirected
 Germany,Sao Tome and Principe,0.594594594594595,Undirected
 Germany,Suriname,0.646788990825688,Undirected
@@ -5831,7 +5613,6 @@ Djibouti,Romania,0.580188679245283,Undirected
 Djibouti,Saudi Arabia,0.919047619047619,Undirected
 Djibouti,Senegal,0.965,Undirected
 Djibouti,Singapore,0.943396226415094,Undirected
-Djibouti,Serbia,0.761627906976744,Undirected
 Djibouti,Slovakia,0.584905660377358,Undirected
 Djibouti,Slovenia,0.636792452830189,Undirected
 Djibouti,Sweden,0.60377358490566,Undirected
@@ -5914,7 +5695,6 @@ Dominica,Romania,0.617647058823529,Undirected
 Dominica,Saudi Arabia,0.848484848484849,Undirected
 Dominica,Singapore,0.941176470588235,Undirected
 Dominica,El Salvador,0.863636363636364,Undirected
-Dominica,Serbia,0.775862068965517,Undirected
 Dominica,Suriname,0.96875,Undirected
 Dominica,Slovakia,0.661764705882353,Undirected
 Dominica,Slovenia,0.676470588235294,Undirected
@@ -6041,7 +5821,6 @@ Denmark,Sierra Leone,0.628712871287129,Undirected
 Denmark,El Salvador,0.633928571428571,Undirected
 Denmark,San Marino,0.907894736842105,Undirected
 Denmark,Somalia,0.591549295774648,Undirected
-Denmark,Serbia,0.783333333333333,Undirected
 Denmark,South Sudan,0.68,Undirected
 Denmark,Sao Tome and Principe,0.608108108108108,Undirected
 Denmark,Suriname,0.654545454545455,Undirected
@@ -6162,7 +5941,6 @@ Dominican Rep.,Sudan,0.822727272727273,Undirected
 Dominican Rep.,Senegal,0.897196261682243,Undirected
 Dominican Rep.,Singapore,0.912280701754386,Undirected
 Dominican Rep.,El Salvador,0.928571428571429,Undirected
-Dominican Rep.,Serbia,0.816666666666667,Undirected
 Dominican Rep.,Sao Tome and Principe,0.959459459459459,Undirected
 Dominican Rep.,Suriname,0.972727272727273,Undirected
 Dominican Rep.,Slovakia,0.679824561403509,Undirected
@@ -6271,7 +6049,6 @@ Algeria,Saudi Arabia,0.907079646017699,Undirected
 Algeria,Senegal,0.934579439252336,Undirected
 Algeria,Singapore,0.87280701754386,Undirected
 Algeria,El Salvador,0.901785714285714,Undirected
-Algeria,Serbia,0.761111111111111,Undirected
 Algeria,Suriname,0.890909090909091,Undirected
 Algeria,Slovakia,0.543859649122807,Undirected
 Algeria,Slovenia,0.574561403508772,Undirected
@@ -6380,7 +6157,6 @@ Ecuador,Senegal,0.888888888888889,Undirected
 Ecuador,Singapore,0.891752577319588,Undirected
 Ecuador,Sierra Leone,0.925287356321839,Undirected
 Ecuador,El Salvador,0.905263157894737,Undirected
-Ecuador,Serbia,0.761904761904762,Undirected
 Ecuador,Suriname,0.935483870967742,Undirected
 Ecuador,Slovakia,0.649484536082474,Undirected
 Ecuador,Slovenia,0.695876288659794,Undirected
@@ -6519,7 +6295,6 @@ Egypt,Sierra Leone,0.920792079207921,Undirected
 Egypt,El Salvador,0.897321428571429,Undirected
 Egypt,San Marino,0.635964912280702,Undirected
 Egypt,Somalia,0.957746478873239,Undirected
-Egypt,Serbia,0.738888888888889,Undirected
 Egypt,South Sudan,0.74,Undirected
 Egypt,Sao Tome and Principe,0.810810810810811,Undirected
 Egypt,Suriname,0.872727272727273,Undirected
@@ -6595,7 +6370,6 @@ Eritrea,Portugal,0.557522123893805,Undirected
 Eritrea,Saudi Arabia,0.867256637168142,Undirected
 Eritrea,Singapore,0.859649122807018,Undirected
 Eritrea,El Salvador,0.888392857142857,Undirected
-Eritrea,Serbia,0.777777777777778,Undirected
 Eritrea,Slovakia,0.530701754385965,Undirected
 Eritrea,Slovenia,0.56140350877193,Undirected
 Eritrea,Sweden,0.530701754385965,Undirected
@@ -6716,7 +6490,6 @@ Spain,Sierra Leone,0.653465346534653,Undirected
 Spain,El Salvador,0.660714285714286,Undirected
 Spain,San Marino,0.925438596491228,Undirected
 Spain,Somalia,0.619718309859155,Undirected
-Spain,Serbia,0.8,Undirected
 Spain,South Sudan,0.68,Undirected
 Spain,Sao Tome and Principe,0.621621621621622,Undirected
 Spain,Suriname,0.677272727272727,Undirected
@@ -6843,7 +6616,6 @@ Estonia,Sierra Leone,0.613861386138614,Undirected
 Estonia,El Salvador,0.620535714285714,Undirected
 Estonia,San Marino,0.890350877192982,Undirected
 Estonia,Somalia,0.570422535211268,Undirected
-Estonia,Serbia,0.772222222222222,Undirected
 Estonia,South Sudan,0.68,Undirected
 Estonia,Suriname,0.640909090909091,Undirected
 Estonia,Slovakia,0.956140350877193,Undirected
@@ -6939,7 +6711,6 @@ Ethiopia,Saudi Arabia,0.92156862745098,Undirected
 Ethiopia,Senegal,0.947916666666667,Undirected
 Ethiopia,Singapore,0.922330097087379,Undirected
 Ethiopia,El Salvador,0.925742574257426,Undirected
-Ethiopia,Serbia,0.781609195402299,Undirected
 Ethiopia,Slovakia,0.572815533980582,Undirected
 Ethiopia,Slovenia,0.587378640776699,Undirected
 Ethiopia,Sweden,0.563106796116505,Undirected
@@ -7055,7 +6826,6 @@ Finland,Sierra Leone,0.633663366336634,Undirected
 Finland,El Salvador,0.642857142857143,Undirected
 Finland,San Marino,0.912280701754386,Undirected
 Finland,Somalia,0.598591549295775,Undirected
-Finland,Serbia,0.788888888888889,Undirected
 Finland,South Sudan,0.66,Undirected
 Finland,Suriname,0.659090909090909,Undirected
 Finland,Slovakia,0.951754385964912,Undirected
@@ -7151,7 +6921,6 @@ Fiji,Singapore,0.847368421052632,Undirected
 Fiji,Solomon Isds,0.875,Undirected
 Fiji,Sierra Leone,0.869318181818182,Undirected
 Fiji,El Salvador,0.827956989247312,Undirected
-Fiji,Serbia,0.690789473684211,Undirected
 Fiji,Slovakia,0.605263157894737,Undirected
 Fiji,Slovenia,0.621052631578947,Undirected
 Fiji,Sweden,0.626315789473684,Undirected
@@ -7284,7 +7053,6 @@ France,Sierra Leone,0.61340206185567,Undirected
 France,El Salvador,0.625,Undirected
 France,San Marino,0.872727272727273,Undirected
 France,Somalia,0.535211267605634,Undirected
-France,Serbia,0.727777777777778,Undirected
 France,South Sudan,0.6,Undirected
 France,Sao Tome and Principe,0.513513513513513,Undirected
 France,Suriname,0.641509433962264,Undirected
@@ -7341,7 +7109,6 @@ FS Micronesia,Portugal,0.770588235294118,Undirected
 FS Micronesia,Paraguay,0.715116279069767,Undirected
 FS Micronesia,Saudi Arabia,0.5,Undirected
 FS Micronesia,Singapore,0.604651162790698,Undirected
-FS Micronesia,Serbia,0.642857142857143,Undirected
 FS Micronesia,Slovakia,0.779069767441861,Undirected
 FS Micronesia,Slovenia,0.773255813953488,Undirected
 FS Micronesia,Sweden,0.790697674418605,Undirected
@@ -7406,7 +7173,6 @@ Gabon,Saudi Arabia,0.895604395604396,Undirected
 Gabon,Senegal,0.970930232558139,Undirected
 Gabon,Singapore,0.929347826086957,Undirected
 Gabon,El Salvador,0.967032967032967,Undirected
-Gabon,Serbia,0.816455696202532,Undirected
 Gabon,Slovakia,0.635869565217391,Undirected
 Gabon,Slovenia,0.668478260869565,Undirected
 Gabon,Sweden,0.630434782608696,Undirected
@@ -7519,7 +7285,6 @@ United Kingdom,Sierra Leone,0.54950495049505,Undirected
 United Kingdom,El Salvador,0.558035714285714,Undirected
 United Kingdom,San Marino,0.833333333333333,Undirected
 United Kingdom,Somalia,0.47887323943662,Undirected
-United Kingdom,Serbia,0.7,Undirected
 United Kingdom,South Sudan,0.62,Undirected
 United Kingdom,Sao Tome and Principe,0.486486486486487,Undirected
 United Kingdom,Suriname,0.581818181818182,Undirected
@@ -7626,7 +7391,6 @@ Georgia,Sudan,0.550925925925926,Undirected
 Georgia,Senegal,0.604761904761905,Undirected
 Georgia,Singapore,0.660714285714286,Undirected
 Georgia,El Salvador,0.644144144144144,Undirected
-Georgia,Serbia,0.820224719101124,Undirected
 Georgia,Slovakia,0.901785714285714,Undirected
 Georgia,Slovenia,0.888392857142857,Undirected
 Georgia,Sweden,0.901785714285714,Undirected
@@ -7714,7 +7478,6 @@ Ghana,Saudi Arabia,0.871428571428571,Undirected
 Ghana,Senegal,0.939393939393939,Undirected
 Ghana,Singapore,0.94811320754717,Undirected
 Ghana,El Salvador,0.923076923076923,Undirected
-Ghana,Serbia,0.811764705882353,Undirected
 Ghana,Slovakia,0.632075471698113,Undirected
 Ghana,Slovenia,0.665094339622642,Undirected
 Ghana,Sweden,0.632075471698113,Undirected
@@ -7783,7 +7546,6 @@ Guinea,Romania,0.566326530612245,Undirected
 Guinea,Saudi Arabia,0.917525773195876,Undirected
 Guinea,Senegal,0.956043956043956,Undirected
 Guinea,Singapore,0.923469387755102,Undirected
-Guinea,Serbia,0.783950617283951,Undirected
 Guinea,Slovakia,0.596938775510204,Undirected
 Guinea,Slovenia,0.63265306122449,Undirected
 Guinea,Sweden,0.596938775510204,Undirected
@@ -7858,7 +7620,6 @@ Gambia,Senegal,0.972222222222222,Undirected
 Gambia,Singapore,0.963541666666667,Undirected
 Gambia,Sierra Leone,1.0,Undirected
 Gambia,El Salvador,0.946808510638298,Undirected
-Gambia,Serbia,0.765822784810127,Undirected
 Gambia,Slovakia,0.59375,Undirected
 Gambia,Slovenia,0.651041666666667,Undirected
 Gambia,Sweden,0.614583333333333,Undirected
@@ -7916,7 +7677,6 @@ Guinea-Bissau,Romania,0.545977011494253,Undirected
 Guinea-Bissau,Saudi Arabia,0.924418604651163,Undirected
 Guinea-Bissau,Senegal,0.970588235294118,Undirected
 Guinea-Bissau,Singapore,0.948275862068966,Undirected
-Guinea-Bissau,Serbia,0.766666666666667,Undirected
 Guinea-Bissau,Slovakia,0.551724137931034,Undirected
 Guinea-Bissau,Slovenia,0.603448275862069,Undirected
 Guinea-Bissau,Sweden,0.568965517241379,Undirected
@@ -7968,7 +7728,6 @@ Equatorial Guinea,Saudi Arabia,0.91358024691358,Undirected
 Equatorial Guinea,Senegal,0.966666666666667,Undirected
 Equatorial Guinea,Singapore,0.944444444444444,Undirected
 Equatorial Guinea,El Salvador,0.9625,Undirected
-Equatorial Guinea,Serbia,0.813432835820896,Undirected
 Equatorial Guinea,Slovakia,0.567901234567901,Undirected
 Equatorial Guinea,Slovenia,0.58641975308642,Undirected
 Equatorial Guinea,Togo,0.954545454545455,Undirected
@@ -8083,7 +7842,6 @@ Greece,Sierra Leone,0.653465346534653,Undirected
 Greece,El Salvador,0.665178571428571,Undirected
 Greece,San Marino,0.925438596491228,Undirected
 Greece,Somalia,0.640845070422535,Undirected
-Greece,Serbia,0.833333333333333,Undirected
 Greece,South Sudan,0.74,Undirected
 Greece,Sao Tome and Principe,0.702702702702703,Undirected
 Greece,Suriname,0.695454545454545,Undirected
@@ -8190,7 +7948,6 @@ Grenada,Qatar,0.909090909090909,Undirected
 Grenada,Romania,0.577922077922078,Undirected
 Grenada,Sierra Leone,0.964788732394366,Undirected
 Grenada,El Salvador,0.92,Undirected
-Grenada,Serbia,0.784615384615385,Undirected
 Grenada,Togo,0.898648648648649,Undirected
 Grenada,Uganda,0.949275362318841,Undirected
 Grenada,Viet Nam,0.944444444444444,Undirected
@@ -8262,7 +8019,6 @@ Guatemala,Sudan,0.818181818181818,Undirected
 Guatemala,Senegal,0.892523364485981,Undirected
 Guatemala,Singapore,0.907894736842105,Undirected
 Guatemala,El Salvador,0.924107142857143,Undirected
-Guatemala,Serbia,0.811111111111111,Undirected
 Guatemala,Sao Tome and Principe,0.959459459459459,Undirected
 Guatemala,Suriname,0.968181818181818,Undirected
 Guatemala,Slovakia,0.666666666666667,Undirected
@@ -8361,7 +8117,6 @@ Guyana,Saudi Arabia,0.876106194690266,Undirected
 Guyana,Senegal,0.929906542056075,Undirected
 Guyana,Singapore,0.956140350877193,Undirected
 Guyana,El Salvador,0.919642857142857,Undirected
-Guyana,Serbia,0.777777777777778,Undirected
 Guyana,Suriname,0.963636363636364,Undirected
 Guyana,Slovakia,0.644736842105263,Undirected
 Guyana,Slovenia,0.692982456140351,Undirected
@@ -8456,7 +8211,6 @@ Honduras,Saudi Arabia,0.844036697247706,Undirected
 Honduras,Senegal,0.902912621359223,Undirected
 Honduras,Singapore,0.918181818181818,Undirected
 Honduras,El Salvador,0.944444444444444,Undirected
-Honduras,Serbia,0.801136363636364,Undirected
 Honduras,Suriname,0.966981132075472,Undirected
 Honduras,Slovakia,0.686363636363636,Undirected
 Honduras,Slovenia,0.718181818181818,Undirected
@@ -8564,7 +8318,6 @@ Croatia,Sierra Leone,0.618811881188119,Undirected
 Croatia,El Salvador,0.625,Undirected
 Croatia,San Marino,0.899122807017544,Undirected
 Croatia,Somalia,0.577464788732394,Undirected
-Croatia,Serbia,0.783333333333333,Undirected
 Croatia,South Sudan,0.7,Undirected
 Croatia,Suriname,0.645454545454546,Undirected
 Croatia,Slovakia,0.964912280701754,Undirected
@@ -8642,7 +8395,6 @@ Haiti,Romania,0.603260869565217,Undirected
 Haiti,Saudi Arabia,0.857142857142857,Undirected
 Haiti,Singapore,0.929347826086957,Undirected
 Haiti,El Salvador,0.934065934065934,Undirected
-Haiti,Serbia,0.783783783783784,Undirected
 Haiti,Slovakia,0.630434782608696,Undirected
 Haiti,Slovenia,0.646739130434783,Undirected
 Haiti,Sweden,0.625,Undirected
@@ -8739,7 +8491,6 @@ Hungary,Sierra Leone,0.52970297029703,Undirected
 Hungary,El Salvador,0.544642857142857,Undirected
 Hungary,San Marino,0.820175438596491,Undirected
 Hungary,Somalia,0.485915492957746,Undirected
-Hungary,Serbia,0.727777777777778,Undirected
 Hungary,South Sudan,0.68,Undirected
 Hungary,Suriname,0.581818181818182,Undirected
 Hungary,Slovakia,0.929824561403509,Undirected
@@ -8853,7 +8604,6 @@ Indonesia,Sierra Leone,0.945544554455445,Undirected
 Indonesia,El Salvador,0.900900900900901,Undirected
 Indonesia,San Marino,0.65929203539823,Undirected
 Indonesia,Somalia,0.97887323943662,Undirected
-Indonesia,Serbia,0.744444444444444,Undirected
 Indonesia,South Sudan,0.74,Undirected
 Indonesia,Sao Tome and Principe,0.851351351351351,Undirected
 Indonesia,Suriname,0.9,Undirected
@@ -8965,7 +8715,6 @@ India,Sierra Leone,0.806930693069307,Undirected
 India,El Salvador,0.803571428571429,Undirected
 India,San Marino,0.653508771929825,Undirected
 India,Somalia,0.816901408450704,Undirected
-India,Serbia,0.772222222222222,Undirected
 India,South Sudan,0.82,Undirected
 India,Sao Tome and Principe,0.756756756756757,Undirected
 India,Suriname,0.795454545454545,Undirected
@@ -9071,7 +8820,6 @@ Ireland,Sierra Leone,0.722772277227723,Undirected
 Ireland,El Salvador,0.71875,Undirected
 Ireland,San Marino,0.991228070175439,Undirected
 Ireland,Somalia,0.704225352112676,Undirected
-Ireland,Serbia,0.811111111111111,Undirected
 Ireland,South Sudan,0.64,Undirected
 Ireland,Sao Tome and Principe,0.783783783783784,Undirected
 Ireland,Suriname,0.740909090909091,Undirected
@@ -9155,7 +8903,6 @@ Iran,Qatar,0.840909090909091,Undirected
 Iran,Romania,0.45,Undirected
 Iran,Senegal,0.859223300970874,Undirected
 Iran,Singapore,0.8,Undirected
-Iran,Serbia,0.674418604651163,Undirected
 Iran,Slovakia,0.440909090909091,Undirected
 Iran,Slovenia,0.490909090909091,Undirected
 Iran,Sweden,0.459090909090909,Undirected
@@ -9211,7 +8958,6 @@ Iraq,Saudi Arabia,0.945454545454545,Undirected
 Iraq,Senegal,0.971153846153846,Undirected
 Iraq,Singapore,0.918918918918919,Undirected
 Iraq,El Salvador,0.917431192660551,Undirected
-Iraq,Serbia,0.744444444444444,Undirected
 Iraq,Slovakia,0.545045045045045,Undirected
 Iraq,Slovenia,0.594594594594595,Undirected
 Iraq,Sweden,0.563063063063063,Undirected
@@ -9290,7 +9036,6 @@ Iceland,Senegal,0.637254901960784,Undirected
 Iceland,Singapore,0.706422018348624,Undirected
 Iceland,El Salvador,0.686915887850467,Undirected
 Iceland,Somalia,0.654929577464789,Undirected
-Iceland,Serbia,0.82183908045977,Undirected
 Iceland,Slovakia,0.935779816513762,Undirected
 Iceland,Slovenia,0.967889908256881,Undirected
 Iceland,Sweden,0.954128440366973,Undirected
@@ -9391,7 +9136,6 @@ Israel,Sierra Leone,0.305263157894737,Undirected
 Israel,El Salvador,0.330188679245283,Undirected
 Israel,San Marino,0.564814814814815,Undirected
 Israel,Somalia,0.23134328358209,Undirected
-Israel,Serbia,0.482142857142857,Undirected
 Israel,South Sudan,0.421052631578947,Undirected
 Israel,Sao Tome and Principe,0.342857142857143,Undirected
 Israel,Suriname,0.355769230769231,Undirected
@@ -9493,7 +9237,6 @@ Italy,Sierra Leone,0.633663366336634,Undirected
 Italy,El Salvador,0.638392857142857,Undirected
 Italy,San Marino,0.912280701754386,Undirected
 Italy,Somalia,0.598591549295775,Undirected
-Italy,Serbia,0.788888888888889,Undirected
 Italy,South Sudan,0.68,Undirected
 Italy,Sao Tome and Principe,0.621621621621622,Undirected
 Italy,Suriname,0.659090909090909,Undirected
@@ -9569,7 +9312,6 @@ Jamaica,Saudi Arabia,0.884259259259259,Undirected
 Jamaica,Senegal,0.916666666666667,Undirected
 Jamaica,Singapore,0.958715596330275,Undirected
 Jamaica,El Salvador,0.921296296296296,Undirected
-Jamaica,Serbia,0.784883720930233,Undirected
 Jamaica,Suriname,0.976415094339623,Undirected
 Jamaica,Slovakia,0.642201834862385,Undirected
 Jamaica,Slovenia,0.674311926605505,Undirected
@@ -9637,7 +9379,6 @@ Jordan,Saudi Arabia,0.933035714285714,Undirected
 Jordan,Senegal,0.976415094339623,Undirected
 Jordan,Singapore,0.911504424778761,Undirected
 Jordan,El Salvador,0.936936936936937,Undirected
-Jordan,Serbia,0.764044943820225,Undirected
 Jordan,Suriname,0.922018348623853,Undirected
 Jordan,Slovakia,0.570796460176991,Undirected
 Jordan,Slovenia,0.619469026548673,Undirected
@@ -9724,7 +9465,6 @@ Japan,Solomon Isds,0.685897435897436,Undirected
 Japan,Sierra Leone,0.702970297029703,Undirected
 Japan,El Salvador,0.700892857142857,Undirected
 Japan,Somalia,0.661971830985915,Undirected
-Japan,Serbia,0.827777777777778,Undirected
 Japan,South Sudan,0.6,Undirected
 Japan,Sao Tome and Principe,0.689189189189189,Undirected
 Japan,Suriname,0.722727272727273,Undirected
@@ -9809,7 +9549,6 @@ Kazakhstan,Senegal,0.961111111111111,Undirected
 Kazakhstan,Singapore,0.902061855670103,Undirected
 Kazakhstan,El Salvador,0.947368421052632,Undirected
 Kazakhstan,Somalia,0.971830985915493,Undirected
-Kazakhstan,Serbia,0.798850574712644,Undirected
 Kazakhstan,Slovakia,0.603092783505155,Undirected
 Kazakhstan,Slovenia,0.639175257731959,Undirected
 Kazakhstan,Sweden,0.603092783505155,Undirected
@@ -9899,7 +9638,6 @@ Kenya,Singapore,0.927272727272727,Undirected
 Kenya,Sierra Leone,0.963917525773196,Undirected
 Kenya,El Salvador,0.925925925925926,Undirected
 Kenya,Somalia,0.977611940298508,Undirected
-Kenya,Serbia,0.808139534883721,Undirected
 Kenya,South Sudan,0.928571428571429,Undirected
 Kenya,Sao Tome and Principe,0.945945945945946,Undirected
 Kenya,Suriname,0.929245283018868,Undirected
@@ -9980,7 +9718,6 @@ Kyrgyzstan,Senegal,0.96551724137931,Undirected
 Kyrgyzstan,Singapore,0.920212765957447,Undirected
 Kyrgyzstan,El Salvador,0.951086956521739,Undirected
 Kyrgyzstan,San Marino,0.664893617021277,Undirected
-Kyrgyzstan,Serbia,0.786585365853659,Undirected
 Kyrgyzstan,Slovakia,0.553191489361702,Undirected
 Kyrgyzstan,Slovenia,0.601063829787234,Undirected
 Kyrgyzstan,Sweden,0.563829787234043,Undirected
@@ -10068,7 +9805,6 @@ Cambodia,Singapore,0.927884615384615,Undirected
 Cambodia,Sierra Leone,0.958762886597938,Undirected
 Cambodia,El Salvador,0.970588235294118,Undirected
 Cambodia,Somalia,0.964285714285714,Undirected
-Cambodia,Serbia,0.808988764044944,Undirected
 Cambodia,Slovakia,0.605769230769231,Undirected
 Cambodia,Slovenia,0.639423076923077,Undirected
 Cambodia,Sweden,0.605769230769231,Undirected
@@ -10111,7 +9847,6 @@ Kiribati,Philippines,0.882716049382716,Undirected
 Kiribati,Poland,0.611111111111111,Undirected
 Kiribati,Saudi Arabia,0.80625,Undirected
 Kiribati,Singapore,0.864197530864197,Undirected
-Kiribati,Serbia,0.743055555555556,Undirected
 Kiribati,Slovakia,0.654320987654321,Undirected
 Kiribati,Sweden,0.654320987654321,Undirected
 Kiribati,Seychelles,0.912162162162162,Undirected
@@ -10152,7 +9887,6 @@ Saint Kitts and Nevis,Romania,0.611111111111111,Undirected
 Saint Kitts and Nevis,Saudi Arabia,0.893258426966292,Undirected
 Saint Kitts and Nevis,Singapore,0.961111111111111,Undirected
 Saint Kitts and Nevis,El Salvador,0.910112359550562,Undirected
-Saint Kitts and Nevis,Serbia,0.773972602739726,Undirected
 Saint Kitts and Nevis,Slovakia,0.633333333333333,Undirected
 Saint Kitts and Nevis,Slovenia,0.666666666666667,Undirected
 Saint Kitts and Nevis,Sweden,0.633333333333333,Undirected
@@ -10229,7 +9963,6 @@ Rep. of Korea,Sierra Leone,0.643564356435644,Undirected
 Rep. of Korea,El Salvador,0.662162162162162,Undirected
 Rep. of Korea,San Marino,0.898230088495575,Undirected
 Rep. of Korea,Somalia,0.619718309859155,Undirected
-Rep. of Korea,Serbia,0.811111111111111,Undirected
 Rep. of Korea,South Sudan,0.66,Undirected
 Rep. of Korea,Sao Tome and Principe,0.594594594594595,Undirected
 Rep. of Korea,Suriname,0.659090909090909,Undirected
@@ -10313,7 +10046,6 @@ Kuwait,Singapore,0.914414414414414,Undirected
 Kuwait,Sierra Leone,0.934343434343434,Undirected
 Kuwait,El Salvador,0.931192660550459,Undirected
 Kuwait,Somalia,0.97887323943662,Undirected
-Kuwait,Serbia,0.752873563218391,Undirected
 Kuwait,Suriname,0.911214953271028,Undirected
 Kuwait,Slovakia,0.563063063063063,Undirected
 Kuwait,Slovenia,0.612612612612613,Undirected
@@ -10390,7 +10122,6 @@ Lao People's Dem. Rep.,Romania,0.570093457943925,Undirected
 Lao People's Dem. Rep.,Saudi Arabia,0.905660377358491,Undirected
 Lao People's Dem. Rep.,Singapore,0.906542056074766,Undirected
 Lao People's Dem. Rep.,El Salvador,0.919047619047619,Undirected
-Lao People's Dem. Rep.,Serbia,0.781609195402299,Undirected
 Lao People's Dem. Rep.,Suriname,0.902912621359223,Undirected
 Lao People's Dem. Rep.,Slovakia,0.602803738317757,Undirected
 Lao People's Dem. Rep.,Slovenia,0.630841121495327,Undirected
@@ -10457,7 +10188,6 @@ Lebanon,Sierra Leone,0.935643564356436,Undirected
 Lebanon,El Salvador,0.922018348623853,Undirected
 Lebanon,San Marino,0.657657657657658,Undirected
 Lebanon,Somalia,0.97887323943662,Undirected
-Lebanon,Serbia,0.761111111111111,Undirected
 Lebanon,Sao Tome and Principe,0.891891891891892,Undirected
 Lebanon,Suriname,0.911214953271028,Undirected
 Lebanon,Slovakia,0.563063063063063,Undirected
@@ -10520,7 +10250,6 @@ Liberia,Paraguay,0.817073170731707,Undirected
 Liberia,Romania,0.602409638554217,Undirected
 Liberia,Saudi Arabia,0.835365853658537,Undirected
 Liberia,Singapore,0.867469879518072,Undirected
-Liberia,Serbia,0.710144927536232,Undirected
 Liberia,Slovakia,0.608433734939759,Undirected
 Liberia,Slovenia,0.644578313253012,Undirected
 Liberia,Sweden,0.632530120481928,Undirected
@@ -10571,7 +10300,6 @@ Libya,Romania,0.53960396039604,Undirected
 Libya,Saudi Arabia,0.935,Undirected
 Libya,Senegal,0.968085106382979,Undirected
 Libya,Singapore,0.915841584158416,Undirected
-Libya,Serbia,0.727272727272727,Undirected
 Libya,Slovakia,0.54950495049505,Undirected
 Libya,Slovenia,0.603960396039604,Undirected
 Libya,Sweden,0.569306930693069,Undirected
@@ -10607,7 +10335,6 @@ Saint Lucia,Romania,0.599056603773585,Undirected
 Saint Lucia,Saudi Arabia,0.904761904761905,Undirected
 Saint Lucia,Singapore,0.966981132075472,Undirected
 Saint Lucia,El Salvador,0.927884615384615,Undirected
-Saint Lucia,Serbia,0.8,Undirected
 Saint Lucia,Suriname,0.961538461538462,Undirected
 Saint Lucia,Slovakia,0.622641509433962,Undirected
 Saint Lucia,Slovenia,0.655660377358491,Undirected
@@ -10677,7 +10404,6 @@ Sri Lanka,Sierra Leone,0.955445544554455,Undirected
 Sri Lanka,El Salvador,0.910714285714286,Undirected
 Sri Lanka,San Marino,0.671052631578947,Undirected
 Sri Lanka,Somalia,0.97887323943662,Undirected
-Sri Lanka,Serbia,0.777777777777778,Undirected
 Sri Lanka,Suriname,0.927272727272727,Undirected
 Sri Lanka,Slovakia,0.578947368421053,Undirected
 Sri Lanka,Slovenia,0.609649122807018,Undirected
@@ -10742,7 +10468,6 @@ Lesotho,Saudi Arabia,0.89,Undirected
 Lesotho,Singapore,0.95049504950495,Undirected
 Lesotho,Sierra Leone,0.973404255319149,Undirected
 Lesotho,El Salvador,0.929292929292929,Undirected
-Lesotho,Serbia,0.8,Undirected
 Lesotho,Slovakia,0.623762376237624,Undirected
 Lesotho,Slovenia,0.658415841584158,Undirected
 Lesotho,Sweden,0.623762376237624,Undirected
@@ -10820,7 +10545,6 @@ Lithuania,Sierra Leone,0.594059405940594,Undirected
 Lithuania,El Salvador,0.602678571428571,Undirected
 Lithuania,San Marino,0.87280701754386,Undirected
 Lithuania,Somalia,0.549295774647887,Undirected
-Lithuania,Serbia,0.761111111111111,Undirected
 Lithuania,Suriname,0.622727272727273,Undirected
 Lithuania,Slovakia,0.956140350877193,Undirected
 Lithuania,Slovenia,0.934210526315789,Undirected
@@ -10899,7 +10623,6 @@ Luxembourg,Sierra Leone,0.648514851485149,Undirected
 Luxembourg,El Salvador,0.65625,Undirected
 Luxembourg,San Marino,0.929824561403509,Undirected
 Luxembourg,Somalia,0.612676056338028,Undirected
-Luxembourg,Serbia,0.794444444444444,Undirected
 Luxembourg,South Sudan,0.66,Undirected
 Luxembourg,Suriname,0.672727272727273,Undirected
 Luxembourg,Slovakia,0.951754385964912,Undirected
@@ -10981,7 +10704,6 @@ Latvia,Sierra Leone,0.613861386138614,Undirected
 Latvia,El Salvador,0.620535714285714,Undirected
 Latvia,San Marino,0.890350877192982,Undirected
 Latvia,Somalia,0.570422535211268,Undirected
-Latvia,Serbia,0.761111111111111,Undirected
 Latvia,South Sudan,0.66,Undirected
 Latvia,Sao Tome and Principe,0.594594594594595,Undirected
 Latvia,Suriname,0.640909090909091,Undirected
@@ -11054,7 +10776,6 @@ Morocco,Singapore,0.919047619047619,Undirected
 Morocco,Sierra Leone,0.973118279569892,Undirected
 Morocco,El Salvador,0.923076923076923,Undirected
 Morocco,Somalia,0.992857142857143,Undirected
-Morocco,Serbia,0.789156626506024,Undirected
 Morocco,Sao Tome and Principe,1.0,Undirected
 Morocco,Suriname,0.946078431372549,Undirected
 Morocco,Slovakia,0.59047619047619,Undirected
@@ -11128,7 +10849,6 @@ Rep. of Moldova,Singapore,0.706140350877193,Undirected
 Rep. of Moldova,Sierra Leone,0.693069306930693,Undirected
 Rep. of Moldova,El Salvador,0.6875,Undirected
 Rep. of Moldova,Somalia,0.661971830985915,Undirected
-Rep. of Moldova,Serbia,0.805555555555556,Undirected
 Rep. of Moldova,Slovakia,0.885964912280702,Undirected
 Rep. of Moldova,Slovenia,0.916666666666667,Undirected
 Rep. of Moldova,Sweden,0.912280701754386,Undirected
@@ -11202,7 +10922,6 @@ Madagascar,Sudan,0.901098901098901,Undirected
 Madagascar,Senegal,0.938202247191011,Undirected
 Madagascar,Singapore,0.905263157894737,Undirected
 Madagascar,El Salvador,0.946236559139785,Undirected
-Madagascar,Serbia,0.794871794871795,Undirected
 Madagascar,Slovakia,0.589473684210526,Undirected
 Madagascar,Slovenia,0.610526315789474,Undirected
 Madagascar,Sweden,0.58421052631579,Undirected
@@ -11254,7 +10973,6 @@ Maldives,Romania,0.582568807339449,Undirected
 Maldives,Russian Federation,0.614678899082569,Undirected
 Maldives,Saudi Arabia,0.907407407407407,Undirected
 Maldives,Singapore,0.954128440366973,Undirected
-Maldives,Serbia,0.766666666666667,Undirected
 Maldives,Slovakia,0.610091743119266,Undirected
 Maldives,Slovenia,0.642201834862385,Undirected
 Maldives,Sweden,0.610091743119266,Undirected
@@ -11339,7 +11057,6 @@ Mexico,Saudi Arabia,0.831818181818182,Undirected
 Mexico,Senegal,0.899038461538462,Undirected
 Mexico,Singapore,0.896396396396396,Undirected
 Mexico,El Salvador,0.931192660550459,Undirected
-Mexico,Serbia,0.816091954022989,Undirected
 Mexico,Suriname,0.939252336448598,Undirected
 Mexico,Slovakia,0.671171171171171,Undirected
 Mexico,Slovenia,0.702702702702703,Undirected
@@ -11383,7 +11100,6 @@ Marshall Isds,Portugal,0.851063829787234,Undirected
 Marshall Isds,Paraguay,0.707446808510638,Undirected
 Marshall Isds,Romania,0.821052631578947,Undirected
 Marshall Isds,Singapore,0.815789473684211,Undirected
-Marshall Isds,Serbia,0.807692307692308,Undirected
 Marshall Isds,Slovakia,0.805263157894737,Undirected
 Marshall Isds,Slovenia,0.857894736842105,Undirected
 Marshall Isds,Sweden,0.842105263157895,Undirected
@@ -11438,7 +11154,6 @@ North Macedonia,Senegal,0.595,Undirected
 North Macedonia,Singapore,0.658878504672897,Undirected
 North Macedonia,El Salvador,0.650943396226415,Undirected
 North Macedonia,San Marino,0.901869158878505,Undirected
-North Macedonia,Serbia,0.797619047619048,Undirected
 North Macedonia,Suriname,0.663461538461538,Undirected
 North Macedonia,Slovakia,0.948598130841122,Undirected
 North Macedonia,Slovenia,0.962616822429907,Undirected
@@ -11498,7 +11213,6 @@ Mali,Saudi Arabia,0.840909090909091,Undirected
 Mali,Senegal,0.889423076923077,Undirected
 Mali,Singapore,0.828828828828829,Undirected
 Mali,El Salvador,0.857798165137615,Undirected
-Mali,Serbia,0.744318181818182,Undirected
 Mali,Slovakia,0.490990990990991,Undirected
 Mali,Slovenia,0.522522522522523,Undirected
 Mali,Sweden,0.490990990990991,Undirected
@@ -11551,7 +11265,6 @@ Malta,Sierra Leone,0.732673267326733,Undirected
 Malta,El Salvador,0.727678571428571,Undirected
 Malta,San Marino,0.991228070175439,Undirected
 Malta,Somalia,0.711267605633803,Undirected
-Malta,Serbia,0.811111111111111,Undirected
 Malta,South Sudan,0.66,Undirected
 Malta,Slovakia,0.890350877192982,Undirected
 Malta,Slovenia,0.93859649122807,Undirected
@@ -11614,7 +11327,6 @@ Myanmar,Senegal,0.922680412371134,Undirected
 Myanmar,Singapore,0.956730769230769,Undirected
 Myanmar,Solomon Isds,0.946666666666667,Undirected
 Myanmar,El Salvador,0.946078431372549,Undirected
-Myanmar,Serbia,0.779761904761905,Undirected
 Myanmar,Sao Tome and Principe,0.918918918918919,Undirected
 Myanmar,Slovakia,0.644230769230769,Undirected
 Myanmar,Slovenia,0.697115384615385,Undirected
@@ -11670,7 +11382,6 @@ Montenegro,Senegal,0.61214953271028,Undirected
 Montenegro,Singapore,0.675438596491228,Undirected
 Montenegro,Sierra Leone,0.653465346534653,Undirected
 Montenegro,El Salvador,0.65625,Undirected
-Montenegro,Serbia,0.8,Undirected
 Montenegro,Suriname,0.677272727272727,Undirected
 Montenegro,Slovakia,0.960526315789474,Undirected
 Montenegro,Slovenia,0.991228070175439,Undirected
@@ -11722,7 +11433,6 @@ Mongolia,Saudi Arabia,0.902777777777778,Undirected
 Mongolia,Senegal,0.970588235294118,Undirected
 Mongolia,Singapore,0.935779816513762,Undirected
 Mongolia,El Salvador,0.94392523364486,Undirected
-Mongolia,Serbia,0.810344827586207,Undirected
 Mongolia,Suriname,0.94811320754717,Undirected
 Mongolia,Slovakia,0.619266055045872,Undirected
 Mongolia,Slovenia,0.646788990825688,Undirected
@@ -11762,7 +11472,6 @@ Mozambique,Saudi Arabia,0.875,Undirected
 Mozambique,Senegal,0.92156862745098,Undirected
 Mozambique,Singapore,0.90952380952381,Undirected
 Mozambique,El Salvador,0.932038834951456,Undirected
-Mozambique,Serbia,0.804878048780488,Undirected
 Mozambique,Slovakia,0.6,Undirected
 Mozambique,Slovenia,0.623809523809524,Undirected
 Mozambique,Sweden,0.595238095238095,Undirected
@@ -11828,7 +11537,6 @@ Mauritania,Senegal,0.984536082474227,Undirected
 Mauritania,Singapore,0.951456310679612,Undirected
 Mauritania,Sierra Leone,0.969387755102041,Undirected
 Mauritania,El Salvador,0.935643564356436,Undirected
-Mauritania,Serbia,0.752941176470588,Undirected
 Mauritania,Suriname,0.925742574257426,Undirected
 Mauritania,Slovakia,0.563106796116505,Undirected
 Mauritania,Slovenia,0.616504854368932,Undirected
@@ -11883,7 +11591,6 @@ Mauritius,Singapore,0.956730769230769,Undirected
 Mauritius,Sierra Leone,0.983870967741935,Undirected
 Mauritius,El Salvador,0.916666666666667,Undirected
 Mauritius,Somalia,0.985074626865672,Undirected
-Mauritius,Serbia,0.80625,Undirected
 Mauritius,Suriname,0.95049504950495,Undirected
 Mauritius,Slovakia,0.634615384615385,Undirected
 Mauritius,Slovenia,0.677884615384615,Undirected
@@ -11940,7 +11647,6 @@ Malawi,Senegal,0.877906976744186,Undirected
 Malawi,Singapore,0.893258426966292,Undirected
 Malawi,Sierra Leone,0.909638554216867,Undirected
 Malawi,El Salvador,0.879310344827586,Undirected
-Malawi,Serbia,0.73972602739726,Undirected
 Malawi,Slovakia,0.623595505617977,Undirected
 Malawi,Slovenia,0.646067415730337,Undirected
 Malawi,Sweden,0.651685393258427,Undirected
@@ -12001,7 +11707,6 @@ Malaysia,Sierra Leone,0.965346534653465,Undirected
 Malaysia,El Salvador,0.924107142857143,Undirected
 Malaysia,San Marino,0.675438596491228,Undirected
 Malaysia,Somalia,1.0,Undirected
-Malaysia,Serbia,0.766666666666667,Undirected
 Malaysia,South Sudan,0.74,Undirected
 Malaysia,Sao Tome and Principe,0.891891891891892,Undirected
 Malaysia,Suriname,0.918181818181818,Undirected
@@ -12061,7 +11766,6 @@ Namibia,Senegal,0.975,Undirected
 Namibia,Singapore,0.919811320754717,Undirected
 Namibia,Sierra Leone,0.96969696969697,Undirected
 Namibia,El Salvador,0.942307692307692,Undirected
-Namibia,Serbia,0.773255813953488,Undirected
 Namibia,Suriname,0.950980392156863,Undirected
 Namibia,Slovakia,0.584905660377358,Undirected
 Namibia,Slovenia,0.617924528301887,Undirected
@@ -12114,7 +11818,6 @@ Niger,Senegal,0.945652173913043,Undirected
 Niger,Singapore,0.914141414141414,Undirected
 Niger,Sierra Leone,0.956521739130435,Undirected
 Niger,El Salvador,0.918367346938776,Undirected
-Niger,Serbia,0.752941176470588,Undirected
 Niger,Suriname,0.901041666666667,Undirected
 Niger,Slovakia,0.51010101010101,Undirected
 Niger,Slovenia,0.565656565656566,Undirected
@@ -12166,7 +11869,6 @@ Nigeria,Senegal,0.96,Undirected
 Nigeria,Singapore,0.924528301886792,Undirected
 Nigeria,Sierra Leone,0.954081632653061,Undirected
 Nigeria,El Salvador,0.913461538461538,Undirected
-Nigeria,Serbia,0.761904761904762,Undirected
 Nigeria,South Sudan,0.770833333333333,Undirected
 Nigeria,Suriname,0.932038834951456,Undirected
 Nigeria,Slovakia,0.589622641509434,Undirected
@@ -12217,7 +11919,6 @@ Nicaragua,Senegal,0.838095238095238,Undirected
 Nicaragua,Singapore,0.758928571428571,Undirected
 Nicaragua,Sierra Leone,0.833333333333333,Undirected
 Nicaragua,El Salvador,0.786363636363636,Undirected
-Nicaragua,Serbia,0.7,Undirected
 Nicaragua,Suriname,0.773148148148148,Undirected
 Nicaragua,Slovakia,0.441964285714286,Undirected
 Nicaragua,Slovenia,0.464285714285714,Undirected
@@ -12277,7 +11978,6 @@ Netherlands,Sierra Leone,0.63,Undirected
 Netherlands,El Salvador,0.638392857142857,Undirected
 Netherlands,San Marino,0.911504424778761,Undirected
 Netherlands,Somalia,0.598591549295775,Undirected
-Netherlands,Serbia,0.792134831460674,Undirected
 Netherlands,South Sudan,0.7,Undirected
 Netherlands,Sao Tome and Principe,0.635135135135135,Undirected
 Netherlands,Suriname,0.655963302752294,Undirected
@@ -12336,7 +12036,6 @@ Norway,Sierra Leone,0.727722772277228,Undirected
 Norway,El Salvador,0.723214285714286,Undirected
 Norway,San Marino,0.899122807017544,Undirected
 Norway,Somalia,0.669014084507042,Undirected
-Norway,Serbia,0.833333333333333,Undirected
 Norway,South Sudan,0.62,Undirected
 Norway,Suriname,0.745454545454545,Undirected
 Norway,Slovakia,0.894736842105263,Undirected
@@ -12385,7 +12084,6 @@ Nepal,Romania,0.605504587155963,Undirected
 Nepal,Saudi Arabia,0.884259259259259,Undirected
 Nepal,Singapore,0.912844036697248,Undirected
 Nepal,El Salvador,0.934579439252336,Undirected
-Nepal,Serbia,0.810344827586207,Undirected
 Nepal,Slovakia,0.623853211009174,Undirected
 Nepal,Slovenia,0.642201834862385,Undirected
 Nepal,Sweden,0.623853211009174,Undirected
@@ -12411,7 +12109,6 @@ Nauru,Saudi Arabia,0.574074074074074,Undirected
 Nauru,Senegal,0.63,Undirected
 Nauru,Singapore,0.638888888888889,Undirected
 Nauru,El Salvador,0.641509433962264,Undirected
-Nauru,Serbia,0.568181818181818,Undirected
 Nauru,Slovakia,0.509259259259259,Undirected
 Nauru,Slovenia,0.472222222222222,Undirected
 Nauru,Sweden,0.481481481481481,Undirected
@@ -12447,7 +12144,6 @@ New Zealand,Solomon Isds,0.717948717948718,Undirected
 New Zealand,Sierra Leone,0.727722772277228,Undirected
 New Zealand,El Salvador,0.725225225225225,Undirected
 New Zealand,Somalia,0.711267605633803,Undirected
-New Zealand,Serbia,0.788888888888889,Undirected
 New Zealand,Sao Tome and Principe,0.77027027027027,Undirected
 New Zealand,Suriname,0.745454545454545,Undirected
 New Zealand,Slovakia,0.876106194690266,Undirected
@@ -12496,7 +12192,6 @@ Oman,Saudi Arabia,0.9375,Undirected
 Oman,Senegal,0.94811320754717,Undirected
 Oman,Singapore,0.889380530973451,Undirected
 Oman,El Salvador,0.892857142857143,Undirected
-Oman,Serbia,0.747191011235955,Undirected
 Oman,Slovakia,0.548672566371681,Undirected
 Oman,Slovenia,0.570796460176991,Undirected
 Oman,Sweden,0.548672566371681,Undirected
@@ -12535,7 +12230,6 @@ Pakistan,Sierra Leone,0.875,Undirected
 Pakistan,El Salvador,0.830357142857143,Undirected
 Pakistan,San Marino,0.623893805309734,Undirected
 Pakistan,Somalia,0.908450704225352,Undirected
-Pakistan,Serbia,0.758426966292135,Undirected
 Pakistan,South Sudan,0.72,Undirected
 Pakistan,Sao Tome and Principe,0.72972972972973,Undirected
 Pakistan,Suriname,0.830275229357798,Undirected
@@ -12583,7 +12277,6 @@ Panama,Senegal,0.822115384615385,Undirected
 Panama,Singapore,0.851351351351351,Undirected
 Panama,El Salvador,0.86697247706422,Undirected
 Panama,Somalia,0.845070422535211,Undirected
-Panama,Serbia,0.758620689655172,Undirected
 Panama,Suriname,0.906542056074766,Undirected
 Panama,Slovakia,0.68018018018018,Undirected
 Panama,Slovenia,0.684684684684685,Undirected
@@ -12619,7 +12312,6 @@ Peru,Saudi Arabia,0.858407079646018,Undirected
 Peru,Senegal,0.91588785046729,Undirected
 Peru,Singapore,0.929824561403509,Undirected
 Peru,El Salvador,0.941964285714286,Undirected
-Peru,Serbia,0.816666666666667,Undirected
 Peru,Suriname,0.977272727272727,Undirected
 Peru,Slovakia,0.662280701754386,Undirected
 Peru,Slovenia,0.692982456140351,Undirected
@@ -12672,7 +12364,6 @@ Philippines,Solomon Isds,0.974358974358974,Undirected
 Philippines,Sierra Leone,0.955445544554455,Undirected
 Philippines,El Salvador,0.90625,Undirected
 Philippines,Somalia,0.950704225352113,Undirected
-Philippines,Serbia,0.8,Undirected
 Philippines,Slovakia,0.649122807017544,Undirected
 Philippines,Slovenia,0.679824561403509,Undirected
 Philippines,Sweden,0.649122807017544,Undirected
@@ -12730,7 +12421,6 @@ Papua New Guinea,Romania,0.591743119266055,Undirected
 Papua New Guinea,Saudi Arabia,0.666666666666667,Undirected
 Papua New Guinea,Senegal,0.691176470588235,Undirected
 Papua New Guinea,Singapore,0.761467889908257,Undirected
-Papua New Guinea,Serbia,0.61046511627907,Undirected
 Papua New Guinea,Slovakia,0.600917431192661,Undirected
 Papua New Guinea,Slovenia,0.587155963302752,Undirected
 Papua New Guinea,Sweden,0.591743119266055,Undirected
@@ -12760,7 +12450,6 @@ Poland,Sierra Leone,0.613861386138614,Undirected
 Poland,El Salvador,0.620535714285714,Undirected
 Poland,San Marino,0.890350877192982,Undirected
 Poland,Somalia,0.577464788732394,Undirected
-Poland,Serbia,0.772222222222222,Undirected
 Poland,South Sudan,0.66,Undirected
 Poland,Sao Tome and Principe,0.594594594594595,Undirected
 Poland,Suriname,0.640909090909091,Undirected
@@ -12828,7 +12517,6 @@ Portugal,Sierra Leone,0.655,Undirected
 Portugal,El Salvador,0.666666666666667,Undirected
 Portugal,San Marino,0.938053097345133,Undirected
 Portugal,Somalia,0.621428571428571,Undirected
-Portugal,Serbia,0.803370786516854,Undirected
 Portugal,South Sudan,0.66,Undirected
 Portugal,Sao Tome and Principe,0.635135135135135,Undirected
 Portugal,Suriname,0.678899082568807,Undirected
@@ -12872,7 +12560,6 @@ Paraguay,Singapore,0.756637168141593,Undirected
 Paraguay,Sierra Leone,0.77,Undirected
 Paraguay,El Salvador,0.788288288288288,Undirected
 Paraguay,Somalia,0.721428571428571,Undirected
-Paraguay,Serbia,0.719101123595506,Undirected
 Paraguay,Suriname,0.781818181818182,Undirected
 Paraguay,Slovakia,0.646017699115044,Undirected
 Paraguay,Slovenia,0.641592920353982,Undirected
@@ -12908,7 +12595,6 @@ Qatar,Senegal,0.939252336448598,Undirected
 Qatar,Singapore,0.934210526315789,Undirected
 Qatar,Sierra Leone,0.955445544554455,Undirected
 Qatar,El Salvador,0.915178571428571,Undirected
-Qatar,Serbia,0.766666666666667,Undirected
 Qatar,Slovakia,0.587719298245614,Undirected
 Qatar,Slovenia,0.635964912280702,Undirected
 Qatar,Sweden,0.605263157894737,Undirected
@@ -12941,7 +12627,6 @@ Romania,Sierra Leone,0.603960396039604,Undirected
 Romania,El Salvador,0.611607142857143,Undirected
 Romania,San Marino,0.881578947368421,Undirected
 Romania,Somalia,0.563380281690141,Undirected
-Romania,Serbia,0.772222222222222,Undirected
 Romania,South Sudan,0.7,Undirected
 Romania,Suriname,0.631818181818182,Undirected
 Romania,Slovakia,0.947368421052632,Undirected
@@ -12977,7 +12662,6 @@ Russian Federation,Saudi Arabia,0.663716814159292,Undirected
 Russian Federation,Senegal,0.663551401869159,Undirected
 Russian Federation,Singapore,0.605263157894737,Undirected
 Russian Federation,El Salvador,0.620535714285714,Undirected
-Russian Federation,Serbia,0.638888888888889,Undirected
 Russian Federation,Suriname,0.595454545454545,Undirected
 Russian Federation,Slovakia,0.460526315789474,Undirected
 Russian Federation,Slovenia,0.464912280701754,Undirected
@@ -13000,7 +12684,6 @@ Russian Federation,Zimbabwe,0.747619047619048,Undirected
 Rwanda,Saudi Arabia,0.887096774193548,Undirected
 Rwanda,Singapore,0.925531914893617,Undirected
 Rwanda,El Salvador,0.923913043478261,Undirected
-Rwanda,Serbia,0.794871794871795,Undirected
 Rwanda,Slovakia,0.574468085106383,Undirected
 Rwanda,Slovenia,0.611702127659574,Undirected
 Rwanda,Sweden,0.585106382978723,Undirected
@@ -13025,7 +12708,6 @@ Saudi Arabia,Singapore,0.893805309734513,Undirected
 Saudi Arabia,Sierra Leone,0.905,Undirected
 Saudi Arabia,El Salvador,0.891891891891892,Undirected
 Saudi Arabia,Somalia,0.95,Undirected
-Saudi Arabia,Serbia,0.730337078651685,Undirected
 Saudi Arabia,South Sudan,0.72,Undirected
 Saudi Arabia,Suriname,0.871559633027523,Undirected
 Saudi Arabia,Slovakia,0.535398230088496,Undirected
@@ -13065,7 +12747,6 @@ Saudi Arabia,Vanuatu,0.854838709677419,Undirected
 Sudan,Senegal,0.898058252427185,Undirected
 Sudan,Singapore,0.854545454545454,Undirected
 Sudan,El Salvador,0.861111111111111,Undirected
-Sudan,Serbia,0.741379310344828,Undirected
 Sudan,Slovakia,0.504545454545455,Undirected
 Sudan,Slovenia,0.536363636363636,Undirected
 Sudan,Sweden,0.504545454545455,Undirected
@@ -13087,7 +12768,6 @@ Senegal,Singapore,0.925233644859813,Undirected
 Senegal,Sierra Leone,0.979166666666667,Undirected
 Senegal,El Salvador,0.933333333333333,Undirected
 Senegal,Somalia,0.985294117647059,Undirected
-Senegal,Serbia,0.765060240963855,Undirected
 Senegal,Suriname,0.927184466019418,Undirected
 Senegal,Slovakia,0.570093457943925,Undirected
 Senegal,Slovenia,0.616822429906542,Undirected
@@ -13119,7 +12799,6 @@ Singapore,Solomon Isds,0.961538461538462,Undirected
 Singapore,Sierra Leone,0.965346534653465,Undirected
 Singapore,El Salvador,0.915178571428571,Undirected
 Singapore,Somalia,0.943661971830986,Undirected
-Singapore,Serbia,0.788888888888889,Undirected
 Singapore,South Sudan,0.78,Undirected
 Singapore,Suriname,0.931818181818182,Undirected
 Singapore,Slovakia,0.635964912280702,Undirected
@@ -13156,7 +12835,6 @@ Singapore,Zimbabwe,0.852380952380952,Undirected
 Singapore,San Marino,0.728070175438597,Undirected
 Singapore,Sao Tome and Principe,0.891891891891892,Undirected
 Solomon Isds,El Salvador,0.935064935064935,Undirected
-Solomon Isds,Serbia,0.765151515151515,Undirected
 Solomon Isds,Slovakia,0.615384615384615,Undirected
 Solomon Isds,Slovenia,0.653846153846154,Undirected
 Solomon Isds,Sweden,0.628205128205128,Undirected
@@ -13169,7 +12847,6 @@ Solomon Isds,Samoa,0.944444444444444,Undirected
 Solomon Isds,South Africa,0.948717948717949,Undirected
 Solomon Isds,Zambia,0.939393939393939,Undirected
 Sierra Leone,El Salvador,0.954545454545455,Undirected
-Sierra Leone,Serbia,0.797619047619048,Undirected
 Sierra Leone,Slovakia,0.608910891089109,Undirected
 Sierra Leone,Slovenia,0.663366336633663,Undirected
 Sierra Leone,Sweden,0.628712871287129,Undirected
@@ -13186,7 +12863,6 @@ Sierra Leone,Uzbekistan,0.946428571428571,Undirected
 Sierra Leone,South Africa,0.965346534653465,Undirected
 Sierra Leone,Zambia,0.973333333333333,Undirected
 Sierra Leone,Togo,0.89247311827957,Undirected
-El Salvador,Serbia,0.784090909090909,Undirected
 El Salvador,Suriname,0.940366972477064,Undirected
 El Salvador,Slovakia,0.616071428571429,Undirected
 El Salvador,Slovenia,0.665178571428571,Undirected
@@ -13214,7 +12890,6 @@ El Salvador,Togo,0.892156862745098,Undirected
 El Salvador,Tajikistan,0.911111111111111,Undirected
 El Salvador,Vanuatu,0.918478260869565,Undirected
 El Salvador,Yemen,0.919642857142857,Undirected
-San Marino,Serbia,0.816666666666667,Undirected
 San Marino,Slovakia,0.890350877192982,Undirected
 San Marino,Slovenia,0.93859649122807,Undirected
 San Marino,Sweden,0.907894736842105,Undirected
@@ -13227,7 +12902,6 @@ San Marino,Uruguay,0.763157894736842,Undirected
 San Marino,USA,0.63716814159292,Undirected
 San Marino,Uzbekistan,0.676136363636364,Undirected
 San Marino,South Africa,0.701754385964912,Undirected
-Somalia,Serbia,0.792307692307692,Undirected
 Somalia,Slovakia,0.577464788732394,Undirected
 Somalia,Slovenia,0.633802816901408,Undirected
 Somalia,Sweden,0.591549295774648,Undirected
@@ -13243,38 +12917,6 @@ Somalia,USA,0.242857142857143,Undirected
 Somalia,South Africa,0.992957746478873,Undirected
 Somalia,Zimbabwe,0.957746478873239,Undirected
 Somalia,Zambia,0.962962962962963,Undirected
-Serbia,South Sudan,0.840909090909091,Undirected
-Serbia,Sao Tome and Principe,0.833333333333333,Undirected
-Serbia,Suriname,0.78735632183908,Undirected
-Serbia,Slovakia,0.794444444444444,Undirected
-Serbia,Slovenia,0.811111111111111,Undirected
-Serbia,Sweden,0.783333333333333,Undirected
-Serbia,Seychelles,0.802631578947368,Undirected
-Serbia,Syria,0.694444444444444,Undirected
-Serbia,Chad,0.783950617283951,Undirected
-Serbia,Togo,0.76219512195122,Undirected
-Serbia,Thailand,0.8,Undirected
-Serbia,Tajikistan,0.782051282051282,Undirected
-Serbia,Turkmenistan,0.8,Undirected
-Serbia,Trinidad and Tobago,0.783333333333333,Undirected
-Serbia,Tunisia,0.761363636363636,Undirected
-Serbia,TÃ¼rkiye,0.555555555555556,Undirected
-Serbia,United Rep. of Tanzania,0.791139240506329,Undirected
-Serbia,Uganda,0.76219512195122,Undirected
-Serbia,Ukraine,0.769662921348315,Undirected
-Serbia,Uruguay,0.805555555555556,Undirected
-Serbia,USA,0.51123595505618,Undirected
-Serbia,Uzbekistan,0.7875,Undirected
-Serbia,Viet Nam,0.791666666666667,Undirected
-Serbia,Yemen,0.75,Undirected
-Serbia,South Africa,0.766666666666667,Undirected
-Serbia,Zambia,0.75,Undirected
-Serbia,Zimbabwe,0.770588235294118,Undirected
-Serbia,Eswatini,0.77,Undirected
-Serbia,Timor-Leste,0.83125,Undirected
-Serbia,Tonga,0.647887323943662,Undirected
-Serbia,Tuvalu,0.758333333333333,Undirected
-Serbia,Samoa,0.793103448275862,Undirected
 South Sudan,Slovakia,0.76,Undirected
 South Sudan,Slovenia,0.66,Undirected
 South Sudan,Sweden,0.68,Undirected
