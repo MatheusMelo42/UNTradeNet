@@ -1,4 +1,6 @@
-"""Phase 5: Double semi-partialing MRQAP (dyadic trade weight on vote + gravity)."""
+"""Phase 5: Double semi-partialing MRQAP (dyadic trade weight on vote + gravity).
+
+Older specification, kept for comparison. The regressions reported in the thesis are in src/regressions/thesis/."""
 
 from __future__ import annotations
 
@@ -46,6 +48,12 @@ def _partial_corr(y: np.ndarray, x: np.ndarray, z: np.ndarray) -> float:
     return float(np.corrcoef(ry, rx)[0, 1])
 
 
+def _t_stat(r: float, n_obs: int, n_controls: int) -> float:
+    """Pivotal statistic for a partial correlation."""
+    df = n_obs - n_controls - 2
+    return r * np.sqrt(df / max(1.0 - r * r, 1e-15))
+
+
 def _permute_matrix_values(y_mat: np.ndarray, perm: np.ndarray) -> np.ndarray:
     return y_mat[np.ix_(perm, perm)]
 
@@ -76,8 +84,8 @@ def mrqap_year(
         x_mat[i, j] = r[x_col]
         for zc in z_cols:
             z_mats[zc][i, j] = r[zc]
-    mask = np.triu(np.ones((n, n), dtype=bool), k=1)
-    valid = mask.copy()
+    # All ordered pairs: the outcome (export reliance) is directed.
+    valid = ~np.eye(n, dtype=bool)
     for arr in [y_mat, x_mat] + list(z_mats.values()):
         valid &= ~np.isnan(arr)
     y = y_mat[valid]
@@ -86,14 +94,25 @@ def mrqap_year(
     beta_obs = _partial_corr(y, x, z)
     if np.isnan(beta_obs):
         return {"year": year, "beta_partial": beta_obs, "p_value": float("nan"), "n_dyads": int(valid.sum())}
-    ge = 0
+
+    # Double semi-partialing (Dekker, Krackhardt & Snijders 2007): residualise x on
+    # the controls, permute those residuals by node, and re-estimate.
+    z_ = np.column_stack([np.ones(len(x)), z])
+    e_mat = np.full((n, n), np.nan)
+    e_mat[valid] = x - z_ @ np.linalg.lstsq(z_, x, rcond=None)[0]
+    t_obs = abs(_t_stat(beta_obs, len(y), z.shape[1]))
+    ge = done = 0
     for _ in range(n_perm):
         perm = rng.permutation(n)
-        y_p = _permute_matrix_values(y_mat, perm)[valid]
-        b = _partial_corr(y_p, x, z)
-        if not np.isnan(b) and abs(b) >= abs(beta_obs):
+        e_p = _permute_matrix_values(e_mat, perm)[valid]
+        keep = ~np.isnan(e_p)  # permutation can move a missing pair onto an observed one
+        b = _partial_corr(y[keep], e_p[keep], z[keep])
+        if np.isnan(b):
+            continue
+        done += 1
+        if abs(_t_stat(b, int(keep.sum()), z.shape[1])) >= t_obs:
             ge += 1
-    p = (1 + ge) / (n_perm + 1)
+    p = (1 + ge) / (done + 1)
     return {"year": year, "beta_partial": beta_obs, "p_value": p, "n_dyads": int(valid.sum())}
 
 

@@ -1,0 +1,30 @@
+base Bp -0.0708 pair 0.0169 0.0168 dyad 0.0202 p 0.0006 ci half 0.0398
+base t -0.0093 pair 0.0021 0.0021 dyad 0.0031 p 0.003 ci half 0.0061
+base tpost -0.0027 pair 0.0038 0.0038 dyad 0.0056 p 0.6307 ci half 0.011
+big Bp -0.0475 pair 0.0102 0.0101 dyad 0.0166 p 0.0047 ci half 0.0327
+big t -0.0134 pair 0.0027 0.0027 dyad 0.0051 p 0.0088 ci half 0.01
+big tpost 0.0117 pair 0.0038 0.0037 dyad 0.0073 p 0.1107 ci half 0.0143
+to2023 Bp -0.0629 pair 0.0155 0.0153 dyad 0.0174 p 0.0004 ci half 0.0344
+to2023 t -0.01 pair 0.002 0.002 dyad 0.003 p 0.0009 ci half 0.0059
+to2023 tpost -0.0008 pair 0.004 0.0039 dyad 0.0047 p 0.8651 ci half 0.0093
+years long B2003 0.0692 pair 0.0146 0.0145 dyad 0.0257 p 0.0077 ci half 0.0507
+years long B2004 0.067 pair 0.0146 0.0145 dyad 0.0246 p 0.007 ci half 0.0485
+years long B2005 0.0742 pair 0.0144 0.0143 dyad 0.0226 p 0.0012 ci half 0.0446
+years long B2006 0.0679 pair 0.0133 0.0132 dyad 0.0196 p 0.0007 ci half 0.0388
+years long B2007 0.0511 pair 0.013 0.0129 dyad 0.018 p 0.0049 ci half 0.0354
+years long B2008 0.0682 pair 0.0128 0.0127 dyad 0.0195 p 0.0006 ci half 0.0386
+years long B2009 0.0626 pair 0.0112 0.0111 dyad 0.0138 p 0.0 ci half 0.0273
+years long B2010 0.0673 pair 0.0105 0.0105 dyad 0.0128 p 0.0 ci half 0.0252
+years long B2011 0.0632 pair 0.0103 0.0102 dyad 0.01 p 0.0 ci half 0.0197
+years long B2012 0.0487 pair 0.0093 0.0092 dyad 0.0131 p 0.0003 ci half 0.0258
+years long B2013 0.04 pair 0.0084 0.0084 dyad 0.0137 p 0.0039 ci half 0.0269
+years long B2014 0.0222 pair 0.0076 0.0076 dyad 0.0117 p 0.0598 ci half 0.0231
+years long B2015 -0.0012 pair 0.0063 0.0063 dyad 0.007 p 0.8694 ci half 0.0139
+years long B2016 0.0072 pair 0.0048 0.0048 dyad 0.0062 p 0.2448 ci half 0.0122
+years long B2018 -0.0016 pair 0.0053 0.0053 dyad 0.0033 p 0.6208 ci half 0.0066
+years long B2019 -0.0342 pair 0.0128 0.0127 dyad 0.0119 p 0.0044 ci half 0.0234
+years long B2020 -0.0357 pair 0.0145 0.0144 dyad 0.0115 p 0.0023 ci half 0.0228
+years long B2021 -0.0399 pair 0.0147 0.0146 dyad 0.0133 p 0.003 ci half 0.0262
+years long B2022 -0.0457 pair 0.0189 0.0188 dyad 0.0182 p 0.0127 ci half 0.0359
+years long B2023 -0.0749 pair 0.023 0.0228 dyad 0.0296 p 0.0123 ci half 0.0584
+years long B2024 -0.0911 pair 0.0247 0.0245 dyad 0.0362 p 0.0128 ci half 0.0715

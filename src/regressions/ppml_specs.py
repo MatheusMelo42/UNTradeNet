@@ -1,4 +1,6 @@
-"""PPML gravity specifications and multi-column estimation grid."""
+"""PPML gravity specifications and multi-column estimation grid.
+
+Older specification, kept for comparison. The regressions reported in the thesis are in src/regressions/thesis/."""
 
 from __future__ import annotations
 
