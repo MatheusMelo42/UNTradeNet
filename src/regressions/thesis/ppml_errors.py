@@ -1,22 +1,87 @@
-"""Standard errors robust to any shared country (Aronow, Samii, Assenova 2015) for every specification in ppml.py.
-Run: python ppml_errors.py <out folder> <group 0-4> <text in the specification name>. Writes out/dyad_<group><text>.csv."""
-import sys
-O_,k_,only_=sys.argv[1],sys.argv[2],sys.argv[3]
-import os; exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'ppml.py')).read().split("for n,f,d in jobs:")[0])
-from scipy.stats import t as T_
-for n,f,d in jobs:
-    fe=f.split('|')[1].split('+') if '|' in f else []; xs=f.split('|')[0].split('~')[1].split('+'); d=d.dropna(subset=xs)
-    while fe:  # drop groups with one observation or without trade, as pyfixest does
-        n0=len(d)
-        for q in ['pair']*('pair' in fe)+['ey','my']: d=d[(d.groupby(q).v.transform('size')>1)&(d.groupby(q).v.transform('sum')>0)]
-        if len(d)==n0: break
-    d=d.reset_index(drop=True); kw={'demeaner':MapDemeaner(backend='rust')} if 'zeros' in n else {}
-    fit=pf.fepois(f,data=d,vcov={'CRV1':'up'},**kw); assert fit._N==len(d),(fit._N,len(d))
-    t=fit.tidy(); d['mu']=np.asarray(fit.predict(type='response')); d=d[d.mu>0]; R=[]
-    for x in xs:
-        o=[c for c in xs if c!=x]; g=f'{x}~'+('+'.join(o) or '1')+('|'+'+'.join(fe) if fe else '')
-        r=pf.feols(g,data=d,weights='mu',**kw); u=np.asarray(d[x]-np.asarray(r.predict())); s=u*(d.v-d.mu).values; H=np.sum(d.mu.values*u*u)
-        S=pd.Series(s); C_=S.groupby(d.e.values).sum().add(S.groupby(d.m.values).sum(),fill_value=0); up=S.groupby(d.up.values).sum(); G=len(C_)
-        b=t.loc[x,'Estimate']; se=np.sqrt((C_**2).sum()-(up**2).sum())/H*np.sqrt(G/(G-1))
-        R.append(dict(spec=n,term=x,b=b,se_pair_pkg=t.loc[x,'Std. Error'],se_pair=np.sqrt((up**2).sum())/H,se_dyad=se,p_dyad=2*T_.sf(abs(b/se),G-1),G=G,n=len(d)))
-    pd.DataFrame(R).to_csv(f"{O}/dyad_{k}{n.replace(' ','_')}.csv",index=False); print(n,flush=True)
+"""Inference for directional PPML with errors allowed to share either country."""
+
+import numpy as np
+import pandas as pd
+import pyfixest as pf
+from scipy.stats import t
+
+
+def identifiers(data):
+    """Country codes are three characters. Reverse flows share up but not pair."""
+    data = data.copy()
+    data["ey"] = data.e + data.year.astype(str)
+    data["my"] = data.m + data.year.astype(str)
+    data["pair"] = data.e + data.m
+    data["up"] = np.where(data.e < data.m, data.pair, data.m + data.e)
+    return data
+
+
+def dyad_covariance(scores, bread, exporters, importers):
+    """Form the shared-country and uncorrected pair sandwiches.
+
+    Summing scores at both endpoints counts rows involving the same unordered
+    pair twice, including a pair in reverse. Subtract one copy of each pair.
+    See Aronow, Samii & Assenova (2015), extended here to PPML scores.
+    """
+    s = pd.DataFrame(scores)
+    e, m = np.asarray(exporters), np.asarray(importers)
+    if len(e) != len(s) or len(m) != len(s) or (e == m).any():
+        raise ValueError("Expected two distinct countries per score row")
+    if pd.isna(e).any() or pd.isna(m).any():
+        raise ValueError("Missing country in estimation sample")
+
+    country = s.groupby(e).sum().add(s.groupby(m).sum(), fill_value=0).to_numpy()
+    pair = s.groupby([np.where(e < m, e, m), np.where(e < m, m, e)]).sum().to_numpy()
+    g = len(country)
+    pair_meat = pair.T @ pair
+    meat = country.T @ country - pair_meat
+    return bread @ meat @ bread.T * g / (g - 1), bread @ pair_meat @ bread.T, g
+
+
+def informative_rows(data, effects):
+    """Iterate because removing singletons or all-zero groups can create others."""
+    if effects:
+        while True:
+            before = len(data)
+            for key in effects:
+                group = data.groupby(key, observed=True).v
+                data = data[(group.transform("size") > 1) & (group.transform("sum") > 0)]
+            if len(data) == before:
+                break
+    return data.reset_index(drop=True)
+
+
+def estimate(data, terms, effects):
+    """Fit once. Use the scores after absorption of the weighted fixed effects."""
+    data = informative_rows(data.dropna(subset=["v", *terms, *effects]), effects)
+    formula = "v ~ " + " + ".join(terms)
+    if effects:
+        formula += " | " + " + ".join(effects)
+    fit = pf.fepois(formula, data=data, vcov={"CRV1": "up"},
+                    demeaner=pf.MapDemeaner(backend="rust"))
+    if not fit.convergence:
+        raise RuntimeError(f"PPML failed to converge for {formula}")
+    scores = fit.sandwich.scores
+    if len(scores) != len(data) or not fit.model_matrix.dependent.index.equals(data.index):
+        raise ValueError("PPML changed the estimation sample. Check separation and missing data.")
+    coef = fit.coef()
+    if set(terms) - set(coef.index):
+        raise ValueError(f"Collinear regressor in {formula}")
+    cov, pair, g = dyad_covariance(scores, fit.sandwich.bread, data.e, data.m)
+    if not np.isfinite(cov).all() or (cov.diagonal() <= 0).any():
+        raise ValueError(f"Invalid shared-country variance for {formula}")
+    se = np.sqrt(cov.diagonal())
+    # Share of Poisson deviance explained relative to a constant-only mean.
+    positive = data.loc[data.v > 0, "v"]
+    null = 2 * (positive * np.log(positive / data.v.mean())).sum()
+    out = pd.DataFrame({
+        "b": coef,
+        "se_pair_pkg": fit.se(),
+        "se_pair": np.sqrt(pair.diagonal()),
+        "se_dyad": se,
+        "p_dyad": 2 * t.sf(np.abs(coef / se), g - 1),
+        "G": g,
+        "n": len(data),
+        "r2": 1 - float(np.sum(fit.deviance)) / null,
+    })
+    return out.rename_axis("term"), fit
