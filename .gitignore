@@ -614,3 +614,9 @@ thesis/experiments/votes.csv.gz
 thesis/experiments/ideal.csv.gz
 thesis/experiments/trade_pairs.csv.gz
 data/interim/.baci_year_staging/
+
+# Local review copies, derivatives and Python caches
+/Bachelor_Thesis_*.pdf
+/thesis/private/
+/data/processed/thesis_review/
+**/__pycache__/

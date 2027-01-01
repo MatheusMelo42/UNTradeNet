@@ -1,40 +1,148 @@
-"""Standard errors robust to any shared country for the yearly effects (Figure event). Run: python event.py <base|big|to2023|years long> <repository root>"""
-import sys; w=sys.argv[1]
-import numpy as np,pandas as pd,pyfixest as pf,warnings; warnings.filterwarnings('ignore')
-D=sys.argv[2]+'/data/interim/'; I=pd.read_parquet(D+'unga_country_year.parquet').drop_duplicates(['iso3','year']); Z=I.pivot(index='iso3',columns='year',values='ideal_point_fp')
-T=pd.read_parquet(D+'master_dyad_year.parquet',columns=['iso3_exporter','iso3_importer','year','exports_usd']).set_axis(['e','m','year','v'],axis=1); T=T[(T.v>0)&(T.e!=T.m)&(T.year>=2003)]
-T=T[~T.e.isin(['SRB','SCG'])&~T.m.isin(['SRB','SCG'])&~(((T.e=='CIV')|(T.m=='CIV'))&(T.year==2024))]
-g=pd.read_parquet(D+'gravity_dyad_static.parquet').drop_duplicates(['iso3_o','iso3_d']).rename(columns=dict(iso3_o='e',iso3_d='m'))[['e','m','distw_harmonic','contig','comlang_off']].dropna()
-T=T.merge(g,on=['e','m']); T['ld']=np.log(T.distw_harmonic.clip(lower=1))
-early='early' in w; b=Z[list(range(2003,2012) if early else range(2012,2018))].mean(axis=1)
-T['D0']=np.abs(b.reindex(T.e).to_numpy()-b.reindex(T.m).to_numpy()); T=T[T.D0.notna()]
-if 'opecx' in w: T=T[~T.e.isin('RUS IRN VEN SAU ARE KWT QAT IRQ DZA LBY NGA AGO GAB GNQ COG'.split())]
-if 'opecboth' in w:
-    F='RUS IRN VEN SAU ARE KWT QAT IRQ DZA LBY NGA AGO GAB GNQ COG'.split(); T=T[~T.e.isin(F)&~T.m.isin(F)]
-if 'big' in w: T=T[~T.e.isin(['CHN','USA','RUS','UKR'])&~T.m.isin(['CHN','USA','RUS','UKR'])]
-if 'fuel' in w:
-    F='RUS IRN VEN SAU ARE KWT QAT IRQ OMN DZA LBY NGA AGO NOR KAZ AZE BHR TKM GAB GNQ COG BRN TTO ECU COL'.split(); T=T[~T.e.isin(F)&~T.m.isin(F)]
-if 'to2023' in w: T=T[T.year<2024]
-if 'long' not in w: T=T[T.year>=2012]
-T['v']/=1e6; T['ey']=T.e+T.year.astype(str); T['my']=T.m+T.year.astype(str); T['pair']=T.e+T.m; T['up']=[min(a,b)+max(a,b) for a,b in zip(T.e,T.m)]
-ys=sorted(T.year.unique()); 
-for y in ys: T[f'B{y}']=T.D0*(T.year==y); T[f'g{y}']=T.ld*(T.year==y)
-T['post']=(T.year>=2018).astype(int); T['Bp']=T.D0*T.post; T['t']=T.D0*(T.year-2017); T['tpost']=T.t*T.post
-c=('+'+'+'.join(f'g{y}' for y in ys if y!=2017)) if 'dist' in w else ''
-from scipy.stats import t as T_
-def run(rhs):
-    d=T; 
-    while True:
-        n0=len(d)
-        for q in ('pair','ey','my'): d=d[d.groupby(q).v.transform('size')>1]
-        if len(d)==n0: break
-    d=d.reset_index(drop=True); fit=pf.fepois(f'v~{rhs}|ey+my+pair',data=d,vcov={'CRV1':'up'}); assert fit._N==len(d),(fit._N,len(d)); t=fit.tidy()
-    d['mu']=np.asarray(fit.predict(type='response')); xs=rhs.split('+')
-    U=np.column_stack([np.asarray(d[x]-np.asarray(pf.feols(f'{x}~1|ey+my+pair',data=d,weights='mu').predict())) for x in xs])
-    H=np.linalg.inv((U*d.mu.values[:,None]).T@U); S=pd.DataFrame(U*(d.v-d.mu).values[:,None]); g=lambda k: S.groupby(k).sum()
-    C=g(d.e.values).add(g(d.m.values),fill_value=0).values; P=g(d.up.values).values; G=len(C)
-    V=H@(C.T@C-P.T@P)@H*G/(G-1); Vp=H@(P.T@P)@H
-    for j,x in enumerate(xs):
-        b=t.loc[x,'Estimate']; s=V[j,j]**.5; print(w,x,round(b,4),'pair',round(t.loc[x,'Std. Error'],4),round(Vp[j,j]**.5,4),'dyad',round(s,4),'p',round(2*T_.sf(abs(b/s),G-1),4),'ci half',round(T_.ppf(.975,G-1)*s,4),flush=True)
-if 'years' in w: run('+'.join(f'B{y}' for y in ys if y!=2017))
-else: run('Bp'); run('t+tpost')
+"""Figure 12 and sensitivity checks for the relative change in the trade gradient."""
+
+import argparse
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+from scipy.stats import t
+
+from .ppml_errors import estimate, identifiers
+from .prep import point_distance, primary
+
+ROOT = Path(__file__).resolve().parents[3]
+BIG = {"CHN", "USA", "RUS", "UKR"}
+# The author selected this list after seeing the results. It is not a product filter.
+FUEL = set("RUS IRN VEN SAU ARE KWT QAT IRQ OMN DZA LBY NGA AGO NOR KAZ AZE BHR TKM GAB GNQ COG BRN TTO ECU COL".split())
+
+
+def load(root, hs27=None):
+    folder = root / "data/interim"
+    keys = ["iso3_exporter", "iso3_importer", "year"]
+    data = pd.read_parquet(folder / "master_dyad_year.parquet", columns=keys + ["exports_usd"])
+    if hs27:
+        split = pd.read_parquet(hs27)
+        data = data.merge(split, how="left", on=keys, validate="1:1", suffixes=("", "_check"))
+        if not np.allclose(data.exports_usd, data.exports_usd_check, rtol=0, atol=0.01):
+            raise ValueError("The HS27 split must come from the same BACI release")
+        data["non27"] = (data.exports_usd_check - data.hs27_usd) / 1e6
+    data = data.rename(columns=dict(iso3_exporter="e", iso3_importer="m", exports_usd="v"))
+    data = data[(data.v > 0) & (data.e != data.m) & data.year.between(2003, 2024)]
+    data = primary(data)
+    gravity = pd.read_parquet(folder / "gravity_dyad_static.parquet")
+    gravity = gravity.rename(columns=dict(iso3_o="e", iso3_d="m"))
+    controls = ["distw_harmonic", "contig", "comlang_off"]
+    data = data.merge(gravity[["e", "m", *controls]].dropna(), on=["e", "m"], validate="m:1")
+    data["v"] /= 1e6
+    data["ld"] = np.log(data.distw_harmonic)
+    points = pd.read_parquet(folder / "unga_country_year.parquet")
+    data["D1"] = point_distance(data, points.set_index(["iso3", "year"]).ideal_point_fp, 1)
+    for name, start, end in [("Dbar", 2012, 2017), ("early", 2003, 2011)]:
+        means = points[points.year.between(start, end)].groupby("iso3").ideal_point_fp.mean()
+        data[name] = (data.e.map(means) - data.m.map(means)).abs()
+    return data
+
+
+def exclude(data, countries):
+    return data[~data.e.isin(countries) & ~data.m.isin(countries)]
+
+
+def design(data, model, *, distance_controls=False):
+    """2017 is the reference. The linear spline is continuous at 2017."""
+    data = identifiers(data)
+    post = data.year >= 2018
+    if model == "years":
+        terms = []
+        for year in sorted(data.year.unique()):
+            if year != 2017:
+                terms.append(f"B{year}")
+                data[terms[-1]] = data.Dbar * (data.year == year)
+    elif model in ("period", "moving", "joint"):
+        data["Bp"] = data.Dbar * post
+        terms = {"period": ["Bp"], "moving": ["D1"], "joint": ["Bp", "D1"]}[model]
+    elif model in ("trend", "break"):
+        terms = ["t", "tpost"]
+        data["t"] = data.Dbar * (data.year - 2017)
+        data["tpost"] = data.t * post
+        if model == "break":
+            # Let Bp measure the 2018 gap from the projected pre-2018 line.
+            data["tpost"] = data.Dbar * (data.year - 2018) * post
+            terms.append("Bp")
+            data["Bp"] = data.Dbar * post
+    else:
+        raise ValueError(f"Unknown model {model}")
+    if distance_controls:
+        for year in sorted(data.year.unique()):
+            if year != 2017:
+                terms.append(f"g{year}")
+                data[terms[-1]] = data.ld * (data.year == year)
+    return data, terms
+
+
+def fit_model(data, model, *, distance_controls=False):
+    data, terms = design(data, model, distance_controls=distance_controls)
+    result, _ = estimate(data, terms, ["ey", "my", "pair"])
+    result = result.loc[~result.index.str.startswith("g")].copy()
+    half = t.ppf(0.975, result.G - 1) * result.se_dyad
+    result["low"] = result.b - half
+    result["high"] = result.b + half
+    return result
+
+
+def zero_flows(window):
+    """Fill gaps only while both endpoints are active in the relevant roles.
+
+    With directed pair effects, pairs with no exports in *any* year would
+    drop out of PPML. Construct only pairs that appear at least once.
+    """
+    active = window.dropna(subset=["Dbar"])
+    pairs = active[["e", "m", "Dbar"]].drop_duplicates()
+    years = pd.DataFrame({"year": sorted(active.year.unique())})
+    grid = pairs.merge(years, how="cross")
+    for role in ("e", "m"):
+        grid = grid.merge(active[[role, "year"]].drop_duplicates(), on=[role, "year"], validate="m:1")
+    keys = ["e", "m", "year"]
+    grid = grid.merge(active[[*keys, "v"]], on=keys, how="left", validate="1:1")
+    return grid.fillna({"v": 0})
+
+
+def results(panel):
+    window = panel[panel.year >= 2012]
+    samples = {
+        "base": window,
+        "big": exclude(window, BIG),
+        "to2023": window[window.year < 2024],
+        "fuel": exclude(window, FUEL),
+        "fuelbig": exclude(window, FUEL | BIG),
+        "early": window.assign(Dbar=window.early),
+        "dist": window,
+        "zeros": zero_flows(window),
+    }
+    if "non27" in window:
+        other = window[window.non27 > 0]
+        samples["non27"] = other.assign(v=other.non27)
+        samples["matched"] = other
+    frames = []
+    for sample, data in samples.items():
+        for model in ["period", "trend"]:
+            result = fit_model(data, model, distance_controls=sample == "dist")
+            frames.append(result.assign(sample=sample, model=model))
+    # Compare the two political measures on exactly the same support.
+    common = window.dropna(subset=["D1", "Dbar"])
+    for sample, data in [("shared", common), ("shared_no4", exclude(common, BIG))]:
+        for model in ["period", "moving", "joint"]:
+            frames.append(fit_model(data, model).assign(sample=sample, model=model))
+    frames.append(fit_model(window, "break").assign(sample="base", model="break"))
+    frames.append(fit_model(panel, "years").assign(sample="long", model="years"))
+    return pd.concat(frames).reset_index()
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("out", type=Path, help="Output CSV")
+    parser.add_argument("--hs27", type=Path, help="Parquet produced by hs27.py")
+    args = parser.parse_args()
+    frame = results(load(ROOT, args.hs27))
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    frame.to_csv(args.out, index=False)
+    print(frame[["sample", "term", "b", "se_dyad", "p_dyad", "n"]].round(5).to_string(index=False))

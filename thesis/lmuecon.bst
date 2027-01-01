@@ -1,4 +1,5 @@
-%% File: `plainnat.bst'
+%% File: `lmuecon.bst', local adaptation of `plainnat.bst'
+%% Show article identifiers separately from page ranges, and report DOIs.
 %% A modification of `plain.bst' for use with natbib package 
 %%
 %% Copyright 1993-2007 Patrick W Daly
@@ -707,7 +708,10 @@ FUNCTION {add.year}
 FUNCTION {add.volpages}
 { volume empty$ 'skip$ { " " * volume * } if$
   number empty$ 'skip$ { "(" * number * ")" * } if$
-  pages empty$ 'skip$ { ", pp.~" * pages n.dashify * } if$
+  eid empty$
+    { pages empty$ 'skip$ { ", pp.~" * pages n.dashify * } if$ }
+    { ", art.~" * eid * }
+  if$
 }
 
 FUNCTION {article}
@@ -1013,6 +1017,7 @@ FUNCTION {techreport}
   institution "institution" output.check
   address output
   
+  format.doi output
   format.url output
   new.block
   note output

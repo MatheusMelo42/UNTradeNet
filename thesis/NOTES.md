@@ -1,4 +1,8 @@
-# Inconsistencies to resolve before writing results (found 2026-12-27)
+# Historical notes on the preliminary pipeline
+
+These notes refer to the preliminary report and exploratory scripts. The thesis uses separate code in `thesis/experiments/` and `src/regressions/thesis/`. See the [review](review/README.md) for the current estimates and [replication guide](review/replication.md) for the commands.
+
+## Inconsistencies to resolve before writing results (found 2026-12-27)
 
 Between `reports/preliminary_advisor_report.md`, `reports/tables/gravity_ppml_main.tex`, `config/analysis.yaml` and `README.md`:
 

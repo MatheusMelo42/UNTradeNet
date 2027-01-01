@@ -1,6 +1,14 @@
-import sys; sys.argv=['x','/mnt/user-data/uploads/UNTradeNet/thesis/experiments']
-exec(open(__file__.replace('nested.py','clusters.py')).read().split("if __name__")[0])
-import warnings; warnings.filterwarnings('ignore')
+"""Legacy hierarchical experiment. Run clusters.py first."""
+import sys
+from multiprocessing import Pool
+
+import numpy as np
+import pandas as pd
+from sklearn.metrics import adjusted_mutual_info_score as AMI
+
+from clusters import load_inputs, partitions, trade_nets, vote_sims
+
+T, V, I = load_inputs(sys.argv[1] if len(sys.argv) > 1 else None)
 R=pd.read_csv('/tmp/exp/grid_by_year.csv'); e=R[(R.year>=2012)&(R.side=='vote')].groupby(['net','gamma'])[['groups','alone','seed_stab','split_half','next_year']].mean()
 print(e.loc[['agree, above median','correlation net of resolution mean','correlation, 10 nearest','agree, 10 nearest']].query('gamma in [0.5,0.75,1.0,1.25,1.5,2.0]').round(2).to_string())
 
