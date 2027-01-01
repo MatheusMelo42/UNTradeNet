@@ -2,6 +2,14 @@
 
 Data pipeline and network analysis for the bachelor's thesis on **structural fragmentation of global trade** and geopolitical alignment (World Trade Network vs. UNGA voting).
 
+## Thesis results
+
+Start with the [three research questions and the revised results](thesis/review/README.md).
+The [page guide](thesis/review/revisions.md) connects corrections to the manuscript, sources and estimates.
+The [replication guide](thesis/review/replication.md) covers the ten-partner networks, annual tests and gravity regressions.
+It uses the checked-in interim files and writes to `data/processed/thesis_review/`.
+The [LaTeX tables](thesis/review/tables/), [figures](thesis/review/figures/) and [estimates](thesis/review/results/) are available without running any code.
+
 ## Scope
 
 - **Trade:** CEPII BACI bilateral flows (physical trade only).
@@ -10,7 +18,10 @@ Data pipeline and network analysis for the bachelor's thesis on **structural fra
 
 See [cursor_instructions.md](cursor_instructions.md) for the full phase pipeline (networks, NMI, QAP, PPML, Gephi). **No UN speech / NLP.**
 
-## Quick start
+## Exploratory pipeline
+
+The commands below cover the wider project, including earlier graph definitions and the preliminary report.
+Ingestion rebuilds the interim data and requires the raw downloads.
 
 ```bash
 pip install -r requirements.txt
@@ -40,7 +51,8 @@ See notebook **`09_eda_graph_topology_stats.ipynb`** for WTN vs UN graph statist
 
 Shared Phase-2 formulas live in [`src/features/weights.py`](src/features/weights.py) (`trade_weight`, `vote_align`).
 
-Primary UN vote graph edges: dyads with VoteAlign ≥ the yearly **`vote_edge_min_quantile`** (default **0.9** in `config/analysis.yaml`); robustness uses the full dyad panel.
+The exploratory configuration uses `agree_fp` and `vote_edge_min_quantile: 0.0`, keeping all non-missing dyads.
+The thesis separately constructs the voting network from individual ballots and each country's ten closest partners.
 
 ## Inference pipeline (Phases 2–8)
 
@@ -59,7 +71,9 @@ Optional robustness (longer):
 python scripts/run_inference.py --robustness full_panel,vote_full,core_unga,ppml_lags
 ```
 
-Outputs land in **`data/processed/`** (partitions, congruence NMI/ARI, Monte Carlo p-values, MRQAP, PPML). **`temporal_nmi_*`** = same-network stability; **`temporal_cross_nmi_*`** = cross-network lead–lag robustness (trade partition at *t* vs vote at *t−τ*). Regressions reported in the thesis: `python src/regressions/thesis/run_all.py`, output in **`data/processed/thesis_regressions/`**. The older PPML grid is in `reports/tables/gravity_ppml_main.tex` / `.csv` and is superseded. Notebooks **`10_inference_results.ipynb`** and **`11_gravity_regression_table.ipynb`** summarize CSVs.
+Outputs land in **`data/processed/`**. The `temporal_nmi_*` files measure stability within each network. The `temporal_cross_nmi_*` files compare trade at *t* with votes at *t−τ*. The notebooks **`10_inference_results.ipynb`** and **`11_gravity_regression_table.ipynb`** summarise earlier results.
+
+The original thesis regressions are preserved in `data/processed/thesis_regressions/`. The earlier PPML grid in `reports/tables/` belongs to the preliminary analysis. For the revised results, follow the [replication guide](thesis/review/replication.md).
 
 **Advisor preliminary report (TCC-style PDF):** `python scripts/build_advisor_report.py` → [`reports/preliminary_advisor_report.pdf`](reports/preliminary_advisor_report.pdf) (includes the full six-column PPML table and methodology formulas).
 

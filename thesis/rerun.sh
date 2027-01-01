@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Rebuild all results from data/raw. Run on the Mac:  bash thesis/rerun.sh
+# Earlier exploratory pipeline from data/raw. Rebuilds interim files and reports.
+# For the reviewed thesis tables and figures run bash thesis/review/reproduce.sh.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -31,7 +32,7 @@ done
   # The core_unga robustness run overwrites mrqap_coefficients_primary.csv: keep it, then rebuild the primary one.
   cp data/processed/mrqap_coefficients_primary.csv data/processed/mrqap_coefficients_core_unga.csv
   python -m src.regressions.mrqap --config config/analysis.yaml --panel primary
-  python src/regressions/thesis/run_all.py   # the regressions reported in the thesis (Tables 12, 13, 18, Figure 12)
+  python src/regressions/thesis/run_all.py   # Tables 12, 13 and 21, plus the estimates for Figure 12
   python scripts/export_gephi.py
   python scripts/export_leiden_resolution_sensitivity.py
   python scripts/export_similarity_sensitivity.py
