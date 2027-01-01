@@ -9,7 +9,7 @@ import pytest
 from src.regressions.thesis.event import design, zero_flows
 from src.regressions.thesis.hs27 import aggregate
 from src.regressions.thesis.mrqap import partial_test
-from src.regressions.thesis.ppml_errors import dyad_covariance, informative_rows
+from src.regressions.thesis.ppml_errors import dyad_covariance, estimate, identifiers, informative_rows
 from src.regressions.thesis.prep import calendar_agreement, features, primary
 from src.regressions.thesis.tables import holm, number
 
@@ -72,6 +72,46 @@ def test_shared_country_covariance_equals_explicit_row_pairs():
         mask = np.array([[rule(a, b) for b in endpoints] for a in endpoints])
         np.testing.assert_allclose(cov, scale * bread @ scores.T @ mask @ scores @ bread.T)
     assert g == 4
+
+
+@pytest.mark.parametrize("country_shock", [True, False])
+def test_absorbed_ppml_and_country_errors_match_full_dummy_model(country_shock):
+    # Construct positive flows whose score is exactly zero at a known coefficient.
+    # Full dummy columns and a row-by-row dependence matrix are feasible here.
+    rng = np.random.default_rng(16)
+    countries = list("ABCDEF")
+    panel = pd.MultiIndex.from_product([countries, countries, range(2016, 2020)],
+                                       names=["e", "m", "year"]).to_frame(index=False)
+    d = identifiers(panel[panel.e != panel.m].copy())
+    d["x"] = rng.normal(size=len(d))
+    effects = ["ey", "my", "pair"]
+    dummy = pd.get_dummies(d[effects], dtype=float).to_numpy()
+    design = np.column_stack([d.x, dummy])
+    mean = np.exp(.24 * d.x.to_numpy() + dummy @ rng.normal(0, .1, dummy.shape[1]))
+    noise = rng.normal(0, .015, len(d))
+    if country_shock:
+        noise += .04 * d.x.to_numpy() * np.where(d.e.isin(["A", "B", "C"]), 1, -1)
+    residual = noise - design @ np.linalg.lstsq(design, noise, rcond=None)[0]
+    d["v"] = mean + residual
+    assert d.v.min() > 0
+
+    # The dummy columns are redundant, but the slope is identified.
+    bread = np.linalg.pinv(design.T @ (mean[:, None] * design))
+    influence = residual * (design @ bread[:, 0])
+    endpoints = [set(pair) for pair in zip(d.e, d.m)]
+    share = np.array([[bool(a & b) for b in endpoints] for a in endpoints])
+    variance = (influence @ share @ influence) * 6 / 5
+    if not country_shock:
+        # With just six countries the dyadic estimate can be negative.
+        # The implementation should stop instead of reporting an invalid error.
+        assert variance < 0
+        with pytest.raises(ValueError, match="Invalid shared-country variance"):
+            estimate(d, ["x"], effects)
+        return
+    assert variance > 0
+    result, _ = estimate(d, ["x"], effects)
+    assert result.loc["x", "b"] == pytest.approx(.24, abs=1e-7)
+    assert result.loc["x", "se_dyad"] == pytest.approx(np.sqrt(variance), rel=1e-6)
 
 
 def test_recursive_singleton_and_zero_removal():
